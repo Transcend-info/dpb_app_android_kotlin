@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zero"
+        android:layout_weight="10" />
+
+    <ImageView
+        android:id="@+id/iv_product"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zero"
+        android:layout_weight="52"
+        android:src="@drawable/img_bluetooth_power_on_dpb30" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zero"
+        android:layout_weight="30"
+        android:gravity="center"
+        android:textSize="@dimen/ble_pairing_figure_text_size"
+        android:text="@string/string_power_on_device" />
+
+    <TextView
+        android:id="@+id/bottom_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zero"
+        android:layout_weight="8"
+        android:gravity="center"
+        android:text="@string/string_next"
+        android:textSize="@dimen/btn_bottom_text_size"
+        android:textColor="@color/white"
+        android:background="@color/light_gray"/>
+</LinearLayout>

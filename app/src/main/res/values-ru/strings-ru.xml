@@ -1,0 +1,496 @@
+<resources>
+    <string name="browser">Браузер</string>
+    <string name="settings">Установки</string>
+    <string name="playback">Воспроизведение</string>
+    <string name="about">Около</string>
+    <string name="storage">Хранение</string>
+    <string name="delete">Удаление</string>
+    <string name="information">Информация</string>
+    <string name="upload">Закачать</string>
+    <string name="download">Загрузить</string>
+    <string name="open_in">Открыть в</string>
+    <string name="video">Видео</string>
+    <string name="resolution">Разрешение</string>
+    <string name="video_length">Длина Видео</string>
+    <string name="video_stamp">Метка Видео</string>
+    <string name="video_label">Видео Этикетка</string>
+    <string name="video_loop">Запись по циклу</string>
+    <string name="video_looping">Запись по циклу</string>
+    <string name="device">Устройство</string>
+    <string name="microphone">Mикрофон</string>
+    <string name="date_time">Дата / Время</string>
+    <string name="wifi_band">Канал Wi-Fi</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="system">Система</string>
+    <string name="format_sdcard">Форматирование Карты Памяти</string>
+    <string name="synctime">Время синхронизировано</string>
+    <string name="upgrade_firmware">Апгрейд Прошивки</string>
+    <string name="download_path">Директория Загрузки</string>
+    <string name="terms_of_use">Права на Использование</string>
+    <string name="firmware_version">Версия Прошивки</string>
+    <string name="free_space">Свободное место</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi Пароль</string>
+    <string name="light_frequency">Частота Света</string>
+    <string name="ssid">SSID</string>
+    <string name="pass">Пароль</string>
+    <string name="warning">Предупреждение</string>
+    <string name="share">Поделиться</string>
+
+    <string name="title_photo">Фото</string>
+    <string name="title_emr_video">Экстренный</string>
+    <string name="title_audio">Запись аудио</string>
+
+    <string name="media_selected">%1$d выбрано</string>
+
+    <string name="today">Сегодня</string>
+    <string name="yesterday">Вчера</string>
+
+    <string name="hr">Ч</string>
+    <string name="hour">%1$d Час</string>
+    <string name="hours">%1$d Часы</string>
+    <string name="min">Мин</string>
+    <string name="minute">%1$d Минута</string>
+    <string name="minutes">%1$d Минуты</string>
+    <string name="second">%1$d Секунда</string>
+    <string name="seconds">%1$d Секунды</string>
+
+    <string name="monday">Понедельник</string>
+    <string name="tuesday">Вторник</string>
+    <string name="wednesday">Среда</string>
+    <string name="thursday">Четверг</string>
+    <string name="friday">Пятница</string>
+    <string name="saturday">Суббота</string>
+    <string name="sunday">Воскресенье</string>
+
+    <string name="ok">OK</string>
+    <string name="apply">Применить</string>
+    <string name="cancel">Отмена</string>
+    <string name="edit">Редактировать</string>
+    <string name="back">Назад</string>
+    <string name="parent">Назад</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="show">Показать</string>
+    <string name="hide">Скрывать</string>
+    <string name="never">Никогда</string>
+    <string name="enable">Включить</string>
+    <string name="disable">Отключить</string>
+    <string name="on">Вкл</string>
+    <string name="off">Выкл</string>
+    <string name="retry">Еще раз</string>
+    <string name="ignore">Игнорировать</string>
+    <string name="postpone">Откладывать</string>
+
+    <string name="upgrade">Обновление прошивки</string>
+
+    <string name="local">Местный</string>
+    <string name="remote">Удаленный</string>
+
+    <string name="high">Высокая</string>
+    <string name="medium">Средняя</string>
+    <string name="low">Низкая</string>
+
+    <string name="ten_seconds">10\nСекунды</string>
+    <string name="thirty_seconds">30\nСекунды</string>
+
+    <string name="power_saving_mode_1080P">1080P 30FPS (Энергосбережение)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (Энергосбережение)</string>
+    <string name="auto_mode_note1">Поддерживается только разрешение 1440P 30 кадров в секунду (FPS)</string>
+    <string name="auto_mode_note2">Автоматический режим включает стабилизацию изображения или HDR в зависимости от движения сцены.</string>
+    <string name="auto_mode_setting">Этот параметр нельзя настроить, пока включен автоматический режим.</string>
+    <string name="auto_mode">Энергосбережение</string>
+
+    <string name="one_minute">1\nМинута</string>
+    <string name="three_minutes">3\nМинуты</string>
+    <string name="five_minutes">5\nМинуты</string>
+    <string name="ten_minutes">10\nМинуты</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string>
+    <string name="dimension_medium">1080P\n+\n720P</string>
+    <string name="dimension_low">720P\n+\n720P</string>
+
+    <string name="sdcard_used">Использовано&#160;</string>
+    <string name="sdcard_available">Свободное место&#160;</string>
+    <string name="sdcard_capacity">Объем карты&#160;</string>
+    <string name="sdcard_remove">Пожалуйста, вставьте карту памяти</string>
+    <string name="sdcard_error">Ошибка формата карты памяти</string>
+
+    <string name="please_wait">Пожалуйста, подождите…</string>
+    <string name="please_check_connection">Пожалуйста, проверьте Wi-Fi соединение снова</string>
+    <string name="disconnect_device">Не удается подключиться к устройству!</string>
+    <string name="connecting_device">Подключение к устройству…</string>
+    <string name="sync_with_phone">Синхронизация…</string>
+    <string name="getting_list">Считывается список…</string>
+    <string name="uploading">Закачать…</string>
+    <string name="downloading">Загрузка…</string>
+    <string name="start_recording">Начало записи…</string>
+    <string name="stop_recording">Запись остановлена…</string>
+
+    <string name="limit_length_name">Длина имя находится между 1 и 32</string>
+    <string name="limit_length_ssid">Длина SSID находится между 1 и 32</string>
+    <string name="limit_length_pass">Длина пароля находится между 8 и 26</string>
+
+    <string name="ask_exit_app">Выйти из приложения?</string>
+    <string name="ask_refresh">Обновление?</string>
+    <string name="ask_delete">Вы уверены, что хотите удалить?</string>
+    <string name="ask_download">Загрузить?</string>
+    <string name="ask_format_sdcard">Формат?</string>
+    <string name="ask_upgrade_firmware">Обновить?</string>
+
+    <string name="confirm_exit_app">Устройство продолжит запись после выхода из приложения</string>
+    <string name="confirm_refresh">Все записи будут загружены</string>
+    <string name="confirm_format_sdcard">Все записи будут удалены</string>
+    <string name="confirm_upgrade_firmware">Пожалуйста, не отключайте устройство во время апгрейда</string>
+
+    <string name="get_list_failed">Ошибка считывания списка</string>
+    <string name="get_list_canceled">Считывание списка отменено</string>
+
+    <string name="delete_done">Файл был удален</string>
+    <string name="delete_failed">Удаление не выполнено</string>
+    <string name="delete_canceled">Удаление прервано</string>
+
+    <string name="upload_failed">Закачать не выполнена</string>
+    <string name="upload_canceled">Закачать прервана</string>
+
+    <string name="download_failed">Загрузить не выполнена</string>
+    <string name="download_canceled">Загрузить прервана</string>
+
+    <string name="settings_failed">Установка не выполнена</string>
+    <string name="settings_canceled">Удаление прервано</string>
+
+    <string name="format_sdcard_ok">Формат карты успешно</string>
+    <string name="format_sdcard_failed">Формат карты не удалось</string>
+    <string name="format_sdcard_canceled">Формат карты отменяется</string>
+
+    <string name="upgrade_firmware_ok">Обновление микропрограммы завершено</string>
+    <string name="upgrade_firmware_failed">Отмена обновления микропрограммы</string>
+    <string name="upgrade_firmware_canceled">Отмена обновления микропрограммы</string>
+    <string name="upgrade_firmware_available">Сейчас доступна последняя версия %1$s</string>
+    <string name="upgraded_firmware">Это последняя версия микропрограммы</string>
+    <string name="upgrading_firmware">Обновление микропрограммы…</string>
+
+    <string name="epo_download_description_title">Обновите DrivePro Body последними файлами EPO для улучшения приема сигнала GPS.</string>
+    <string name="epo_upgrade_description_title">Загрузите последние файлы EPO в DrivePro Body.</string>
+    <string name="epo_upgrade_description_content">Файлы EPO позволяют DrivePro Body предсказывать местоположение GPS-спутников, ускоряя позиционирование.</string>
+    <string name="epo_upgrade_title">Загрузка файлов EPO</string>
+    <string name="epo_download_title">Загрузите последние файлы EPO</string>
+
+    <string name="empty_list">Список пуст</string>
+    <string name="select_a_folder">Выберите папку</string>
+    <string name="use_default">Значение по умолчанию</string>
+    <string name="not_enough_space">Карта памяти заполнена!</string>
+
+    <string name="battery_is_charging">Аккумулятор заряжается…</string>
+    <string name="battery_is_exhausted">Аккумулятор разряжен…</string>
+    <string name="battery_is_low">Низкий уровне заряда аккумулятора.</string>
+    <string name="battery_is_exhausted_and_disconnect">@string/battery_is_low</string>
+
+    <string name="please_turn_off_dpb_wifi">Пожалуйста, отключите Wi-Fi на камере DrivePro Body.</string>
+
+    <string name="memory_is_exhausted">Память исчерпаны…</string>
+    <string name="memory_is_low">Мало памяти…</string>
+
+
+    <string name="snapshot">снимок</string>
+    <string name="filter">фильтр</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">Нажмите и удерживайте кнопку, пока не начнет мигать синий световой индикатор</string>
+    <string name="press_and_hold_button">Нажмите кнопку.</string>
+    <string name="press_and_hold_the_side_button">Нажмите и удерживайте кнопку сбоку на корпусе DrivePro Body.</string>
+    <string name="please_start_connection">КОММУНИКАЦИИ</string>
+
+    <string name="home">Домой</string>
+    <string name="download_storage">Мой накопитель</string>
+    <string name="live_streaming">Просмотр текущего изображения</string>
+    <string name="help">Помощь</string>
+    <string name="feedback">обратная связь</string>
+
+    <string name="name">Имя</string>
+    <string name="email">Электронная почта</string>
+    <string name="region">Регион</string>
+    <string name="deviceinfo">Информация об устройстве</string>
+    <string name="question">Описание проблемы</string>
+    <string name="required">обязательный</string>
+    <string name="send">Отправить</string>
+    <string name="checkbox_license">Я прочитал, ознакомился и подтверждаю свое согласие с «Примечанием к правилам использования» из «Политики конфиденциальности» компании Transcend.</string>
+    <string name="terms_of_use_notice">Примечанием к правилам использования</string>
+    <string name="privacy_policy">Политики конфиденциальности</string>
+
+    <string name="auto_connect">Автоматическое подключение</string>
+    <string name="make_sure_internet">Пожалуйста, убедитесь в наличии Интернет-соединения.</string>
+    <string name="version_app">Версия приложения</string>
+    <string name="oss">Заявление о программном обеспечении с открытым кодом\n</string>
+
+    <string name="select_your_camera">Пожалуйста, выберите Ваше устройство</string>
+    <string name="select_your_camera_wifi">Выберите сеть под названием DrivePro Body</string>
+    <string name="power_on_device">Включить устройство</string>
+    <string name="config_work_after_next_reboot">Настройки будут работать после следующей перезагрузки</string>
+    <string name="press_btn_to_pair_device">Нажмите и удерживайте кнопку, пока не услишите звуковой сигнал</string>
+
+    <string name="connect">ПОДКЛЮЧИТЬСЯ</string> 
+     <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string> 
+     <string name="copyright_lower_line">All rights reserved.</string> 
+     <string name="date">Дата</string> 
+     <string name="done">Готово</string> 
+
+    <string name="buffered_video_length">Длина буферизированного видео</string>
+    <string name="image_stabilization">Стабилизация изображения</string>
+    <string name="default_recording_mode">Режим записи по умолчанию</string>
+    <string name="plug_in_dpb">Подключите DrivePro Body 10 к мобильному устройству.</string>
+
+    <string name="infrared_led">Инфракрасный светодиод</string> 
+     <string name="watermark">Водяной знак</string> 
+     <string name="stealth_mode">Скрытный режим</string>
+
+    <string name="photo">Фото</string>
+     <string name="please_check_internet">Проверьте Интернет-соединение</string>
+     <string name="str24hr">24 ч</string>
+     <string name="str50hz">50 Гц</string>
+     <string name="str60hz">60 Гц</string>
+
+    <string name="all">Все</string>
+     <string name="am_pm">AM/PM</string>
+     <string name="auto">Автоматически</string>
+     <string name="close">Закрыть</string>
+     <string name="complete">Резервная копия завершено</string>
+     <string name="confirm">Подтвердить</string>
+
+    <string name="date_format">Формат даты</string>
+     <string name="device_settings">Настройки устройства</string>
+     <string name="d_m_y">Д/М/Г</string>
+     <string name="fhd">FHD</string>
+     <string name="hd">HD</string>
+     <string name="license">Лицензия</string>
+
+    <string name="manual">Вручную</string>
+     <string name="m_d_y">М/Д/Г</string>
+     <string name="mins">мин</string>
+     <string name="success">Успешно</string>
+     <string name="time_format">Формат времени</string>
+     <string name="version">Версия</string>
+     <string name="video_settings">Настройки видео</string>
+     <string name="y_m_d">Г/М/Д</string>
+
+    <string name="time_stamp">Отметка времени</string>
+     <string name="msg_thanks">Спасибо за Ваше мнение</string>
+     <string name="msg_send_email_later">Ошибка сети, Ваш отзыв будет отправлен по электронной почте</string> 
+    <string name="scan">Сканировать</string> 
+    <string name="ble_not_supported">Ваше устройство не поддерживает Bluetooth Low Energy</string>
+
+    <string name="led_indicator">LED Indicator</string>
+     <string name="buzzer">Зуммер</string>
+     <string name="ble_device_name">Имя устройства Bluetooth</string>
+     <string name="gps_data">GPS данные</string>
+     <string name="scan_ble_device">Подключиться к Bluetooth</string>
+     <string name="battery">Батарея</string>
+     <string name="seconds_text">Секунды</string>
+
+    <string name="connecting">Подключение...</string>
+     <string name="pairing_your_camera">Подключаем Вашу камеру</string>
+    <string name="connecting_your_camera">Подключение к DrivePro Body</string>
+     <string name="please_connect_to_wifi_ssid">Пожалуйста, подключитесь к DrivePro Body WiFi</string>
+     <string name="buffering_mode">Режим буферизации</string>
+     <string name="recording_mode">Режим записи</string>
+
+    <string name="add_new_device">Добавить новое устройство</string>
+    <string name="add_your_device_manually">Добавить устройство вручную</string>
+    <string name="my_device">Мое устройство</string>
+    <string name="next">След.</string>
+
+    <string name="wifi_ssid_connected">Подключено к Wi-Fi SSID</string>
+     <string name="invalid_mail_address">Неправильный email адрес</string>
+     <string name="disconnect_ble_device">Отключить Bluetooth</string>
+     <string name="ble_device_disconnected">Bluetooth отключен</string>
+     <string name="connected_to_pc">Подключено к компьютеру</string>
+
+    <string name="invalid_email">Неверный адрес электронной почты</string>
+    <string name="invalid_message">Этот раздел для комментариев должен быть заполнен</string>
+    <string name="invalid_name">Неверное имя</string>
+
+    <string name="opening_wifi">Включение Wi- Fi…</string>
+    <string name="scanning_dpb_around">Поиск устройства DrivePro Body</string>
+
+    <string name="gps_disable">GPS-приемник должен быть включен!</string>
+    <string name="check_gps">Пожалуйста</string>
+    <string name="saving_file">Сохранение</string>
+
+    <string name="file_exist">Файл уже существует</string>
+
+    <string name="deleting_file">Удаление</string>
+
+     <string name="download_done">Загрузка завершена</string> 
+
+    <string name="ask_sync_time">Синхронизация времени устройства с моим телефоном</string>
+
+    <string name="please_update_wifi_ssid_pass">Пожалуйста, обновите SSID и пароль Wi-Fi</string>
+    <string name="update_new_pass">Использовать новый пароль?</string>
+    <string name="set_default_device_title">Установить как устройство по умолчанию</string>
+    <string name="set_default_device_detail">После запуска приложения устройство по умолчанию будет подключено автоматически.</string>
+
+    <string name="make_sure_dpb_wifi_connect">Проверить подключение DrivePro Body по Wi-Fi</string>
+    <string name="ask_upgrade_firmware_and_show_cur_ver">Вы используете версию %1$s. Выполнить обновление прямо сейчас?</string>
+
+    <string name="check_self_internet">Проверьте Интернет-соединение перед обновлением</string>
+
+    <string name="maximum_number_of_devices_reached_please_remove_some_devices">Уже подключено максимальное количество устройств. Пожалуйста, отключите другое устройство.</string>
+
+    <string name="please_enter_wifi_ssid_and_password">Пожалуйста, введите SSID и пароль Wi-Fi</string>
+    <string name="please_enter_wifi_password">Пожалуйста, введите пароль Wi-Fi (По-умолчанию: %1$s)</string>
+
+    <string name="notification_enter_wifi_password_title">Пожалуйста, введите пароль Wi-Fi</string>
+    <string name="notification_enter_wifi_password_content">По-умолчанию: %1$s</string>
+
+    <string name="updating">Обновление…</string>
+    <string name="update_failed">Ошибка обновления</string>
+    <string name="update_done">Обновление завершено</string>
+    <string name="update_later">Обновить позже</string>
+
+    <string name="connected">Подключение установлено</string>
+    <string name="status_connected">Подключение установлено</string>
+
+    <string name="update_database">Обновление базы данных</string>
+    <string name="update_database_date_time">Обновить дату</string>
+    <string name="whether_update_database">Загрузить последнюю версию?</string>
+    <string name="confirm_update_database_with_cloud">Не отключайте соединение с Интернет во время выполнения обновления</string>
+
+    <string name="return_to_the_drive_pro_body">3. Вернитесь к DrivePro Body</string>
+    <string name="open_bluetooth_settings_menu">Нажмите "Bluetooth" в "Настройках"</string>
+
+    <string name="not_now">Не сейчас</string>
+    <string name="more">Больше</string>
+    <string name="firmware_update_slogan">Новая прошивка улучшит опыт использования</string>
+    <string name="fw_remind_title">Уведомление</string>
+    <string name="fw_download_description_title">Обновить информацию</string>
+    <string name="fw_download_description_content">Загрузить из Интернет последнюю информацию и прошивку для DrivePro.</string>
+    <string name="fw_download_remind_content">Для загрузки обновлений рекомендуется использование Wi-Fi во всех случаях, когда это возможно. Использование мобильной передачи данных для загрузки (в том числе при подключении в роуминге) может повлечь дополнительные расходы — в случае возникновения сомнений, проконсультируйтесь со своим оператором</string>
+    <string name="fw_download_size_title">Объем загружаемых данных</string>
+    <string name="fw_download_downloading">@string/downloading</string>
+    <string name="fw_download_button">Загрузка файлов</string>
+
+    <string name="fw_upgrade_version_title">@string/version</string>
+    <string name="fw_upgrade_info_title">Что нового</string>
+    <string name="fw_upgrade_remind_content">Использование мобильной передачи данных не требуется. Не выключайте адаптер Wi-Fi или питание DrivePro Body во время процесса обновления прошивки.</string>
+    <string name="fw_upgrade_button">Обновить</string>
+    <string name="fw_upgrade_complete">Обновление микропрограммы завершено. Пожалуйста, еще раз включите DrivePro Body, а затем Wi-Fi.</string>
+
+    <string name="msg_please_enable_wifi">Включите адаптер Wi-Fi</string>
+    <string name="rate_dialog_title">Вам нравится использовать DriveProBody?</string>
+    <string name="rate_dialog_ask_rate_title">Поставьте оценку данному приложению в Google Play Store!</string>
+    <string name="rate_dialog_store">Поставьте оценку прямо сейчас!</string>
+    <string name="rate_dialog_later">Позже</string>
+    <string name="settings_video_label_subtitle">Допускается ввод только букв и цифр</string>
+
+    <string name="recording">Запись…</string>
+    <string name="buffering">буферизации…</string><!--Need formal translation-->
+
+    <string name="auto_shutdown">DrivePro Body будет автоматически выключен</string>
+    <string name="battery_is_exhausted_wifi_disconnect">Wi-fi DrivePro Body будет выключен</string>
+
+    <string name="select">Выбрать</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="deselect_all">Снять выделение со всех</string>
+
+    <string name="memory_is_exhausted_no_liveview">Просмотр текущего изображения не доступен.</string>
+    <string name="memory_is_exhausted_stop_recording">Места больше нет. Запись прекращена.</string>
+    <string name="msg_memory_is_exhausted">Места больше нет.</string>
+
+    <string name="sdcard">SD карта</string>
+    <string name="msg_new_folder">Новая папка</string>
+    <string name="untitled_folder">Безымянная папка</string>
+    <string name="toast_invalid_name">Неправильный символ</string>
+    <string name="duplicate_name">Повторяющееся имя</string>
+    <string name="dialog_request_write_permission">Пожалуйста, выберите самый внешний слой SD-карты и разрешите доступ.</string>
+    <string name="new_folder_name">Имя</string>
+
+    <string name="not_supported_pid_title">Обновите ваше приложение или свяжитесь с нами</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">Обратная связь</string>
+
+
+    <string name="feedback_wifi_problem_category">Проблемы с Wi-Fi</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">Не удается найти Wi-Fi</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">Невозможно установить соединение</string>
+
+    <string name="feedback_live_view_category">Live View</string>
+    <string name="feedback_live_view_black_screen">Черный экран</string>
+
+    <string name="feedback_browse_file_category">Браузер файлов</string>
+    <string name="feedback_browse_file_no_files">Нет файлов</string>
+    <string name="feedback_browse_file_playback_issue">Проблема с воспроизведением</string>
+    <string name="feedback_browse_file_download_issue">Проблема с загрузкой</string>
+    <string name="feedback_browse_file_share_file">Поделиться файлом</string>
+
+    <string name="feedback_device_settings_category">Настройки устройства</string>
+    <string name="feedback_device_settings_unable_to_store_settings">Невозможно сохранить настройки</string>
+    <string name="feedback_device_settings_firmware_upgrade">Обновление прошивки</string>
+    <string name="feedback_device_settings_date_time_issues">Проблемы с датой / временем</string>
+
+    <string name="feedback_others_issues_category">Другие проблемы</string>
+    <string name="feedback_others_issues_memory_card">Карта памяти</string>
+    <string name="feedback_others_issues_file_issues">Проблемы с файлами</string>
+    <string name="feedback_others_issues_battery_issues">Проблемы с аккумулятором</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">Невозможно включить / выключить</string>
+    <string name="feedback_others_issues_image_quality">Качество изображения</string>
+
+    <string name="feedback_others">Другие</string>
+
+    <string name="driveprobody_model">Модель DrivePro Body</string>
+    <string name="feedback_title_category">Категория</string>
+    <string name="feedback_title_features">Характеристики</string>
+
+    <string name="refresh">Обновить</string>
+    <string name="default_password">Пароль по умолчанию: %1$s</string>
+    <string name="loading">загрузка</string>
+    <string name="internal_storage">Устройство</string>
+
+    <string name="toast_not_support_share">Этот файл не поддерживает функцию «Поделиться»</string>
+
+    <string name="framework_welcome_title">Добро пожаловать в DrivePro Body</string>
+    <string name="framework_welcome_content">"Чтобы продолжить, вы должны принять наше &lt;a href="">Пользовательское соглашение&lt;/a>"</string>
+
+    <string name="connect_from_system_wifi_setting">Чтобы обеспечить стабильное соединение Wi-Fi, осуществите подключение через настройки Wi-Fi вашего телефона.</string>
+    <string name="please_connect_to_ssid">Пожалуйста, подключитесь к%1$s</string>
+    <string name="to_reset_bluetooth">Сброс Bluetooth</string>
+    <string name="tap_bluetooth_in_settings">1. Нажмите «Bluetooth» в «Настройках»</string>
+    <string name="forget_bluetooth_pairing_with_the_camera">2. Нажмите на подключенную камеру, чтобы ее отключить или забыть.</string>
+    <string name="vpn_warning">Если вы используете VPN, отключите его и попробуйте снова подключиться.</string>
+
+    <string name="trim_video_mute">Вы хотите удалить звуковые дорожки?</string>
+    <string name="trim_video_10s">10 Cек</string>
+    <string name="trim_video_20s">20 Cек</string>
+    <string name="trim_video_30s">30 Cек</string>
+
+    <string name="view_as_list">Просмотр в виде списка</string>
+    <string name="view_as_icons">Просмотр в виде иконок</string>
+
+    <string name="turnoffcellular">Попробуйте отключить мобильный интернет перед подключением DrivePro Body к Wi-Fi.</string>
+    <string name="upgrade_fw_by_toolbox">Не удалось обновить прошивку. Обновите нательную камеру с помощью DrivePro Body Toolbox.</string>
+    <string name="for_search_around_device_request_location_permission">Поиск ближайших устройств...Подключитесь к сети Wi-Fi, пожалуйста</string>
+
+    <string name="about_enduser">Пользовательское соглашение EULA</string>
+
+    <string name="wifi_tutorial_power_on">1. Включите питание DrivePro™ Body</string>
+    <string name="wifi_tutorial_open_wifi">2. Для включения интерфейса Wi-Fi нажмите и удерживайте кнопку. Включится синий светодиод.</string>
+
+    <string name="please_enable_bluetooth">Пожалуйста, включите Bluetooth</string> <!--Need formal translation-->
+    <string name="framework_agree">Согласен</string> <!--Need formal translation-->
+
+    <string name="rename_file">Переименовать</string>
+    <string name="location_history">История местоположений</string>
+    <string name="location_history_datetime">Последнее подключение:</string>
+
+    <string name="sync_gps_dialog_title">Синхронизация GPS</string>
+    <string name="sync_gps_dialog_content">Включение GPS Sync передаст местоположение вашего мобильного устройства в DrivePro Body через Bluetooth.</string>
+    <string name="sync_gps_dialog_not_show_again">Больше не показывать</string> <!--Need formal translation-->
+    <string name="sync_gps_dialog_enable">Включить</string>
+
+    <string name="q_otg_permission_remind">DrivePro Body App еще не получила разрешения на этот USB. Пожалуйста, выберите самый внешний слой USB и разрешите доступ.</string>
+
+    <string name="incorrect_password">Неверный пароль</string>
+    <string name="unlock_device">Разблокировать устройство</string>
+    <string name="password_hint">От 8 до 16 символов без пробела</string>
+
+    <string name="eis_note">Использование стабилизации на основе акселерометра обнаруженная вибрация камеры корректируется путем перемещения изображения в противоположном направлении, обеспечивая более плавные видео с уменьшением размытия. Однако эта настройка может повлиять на качество изображения из-за перепозиционирования, увеличения или обрезки.</string>
+    <string name="eis_support">Поддерживаются только 1440P/30FPS и 1080P/30FPS.</string>
+</resources>

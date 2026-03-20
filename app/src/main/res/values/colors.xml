@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#960014</color>
+    <color name="purple_500">#960014</color>
+    <color name="purple_700">#960014</color>
+    <color name="teal_200">#960014</color>
+    <color name="teal_700">#960014</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#FF2096da</color>
+    <color name="colorTsRedLightBlue">@color/transcend_red</color>
+    <color name="colorDialogBtnDisable">@color/colorLightGray</color>
+    <color name="colorButton">#0584ff</color>
+    <color name="colorBlackWhite">#000000</color>
+    <color name="eula_background">#ffffff</color>
+
+    <color name="colorPrimary">#960014</color>
+    <color name="colorPrimaryDark">#960014</color>
+    <color name="dialogTextColor">#960014</color>
+    <color name="colorAccent">#960014</color>
+    <color name="textColorPrimary">#FFFFFF</color>
+    <color name="windowBackground">#FFFFFF</color>
+    <color name="navigationBarColor">#000000</color>
+    <color name="textColorSecondary">#DFDFDF</color>
+    <color name="colorLightLightGray">#F3F3F3</color>
+    <color name="colorLightGray">#DDDDDD</color>
+    <color name="mcolorPrimaryDark">#BDBDBD</color>
+    <color name="mcolorPrimaryDark2">#D5D5D5</color>
+    <color name="mcolorPrimary">#FFFFFF</color>
+    <color name="mcolorAccent">#960014</color>
+    <color name="mtextColorPrimary">#424242</color>
+    <color name="gray">#7F000000</color>
+    <color name="multi_device_list_item_background">#595959</color>
+    <color name="multi_device_list_item_division_line">#1a1a1a</color>
+
+    <color name="color_dark">#272727</color>
+
+    <color name="textColor">#000000</color>
+    <color name="menuItemDisableColor">#B5B5B5</color>
+    <color name="alertDialogBackgroundColor">#F3F3F3</color>
+    <color name="feedbackBackgroundColor">#efeff4</color>
+    <color name="feedbackEditTextColor">#ffffff</color>
+    <color name="cardBackgroundColor">#efeff4</color>
+    <color name="wifiListBackgroundColor">#F3F3F3</color>
+    <color name="menuIconColor">#000000</color>
+
+    <color name="aboutTextColor">@color/mtextColorPrimary</color>
+    <color name="tutorialTextColor">#4d4d4d</color>
+    <color name="tutorialTextLightColor">#8e8e93</color>
+    <color name="syncTextLightColor">@color/mtextColorPrimary</color>
+    <color name="itemTextColor">#4d4d4d</color>
+    <color name="itemTextLightColor">#8e8e93</color>
+    <color name="colorControlActivated">@color/colorPrimary</color>
+    <color name="colorSwitchThumbNormal">@color/colorLightLightGray</color>
+    <color name="colorSwitchForeground">@color/color_dark</color>
+    <color name="splashBackground">#ffffff</color>
+    <color name="itemSelectedColor">#efeff4</color>
+    <color name="dialogPrimaryColor">#000000</color>
+    <color name="homepageTextColor">#000000</color>
+    <color name="ssidTextColor">#8e8e93</color>
+    <color name="transcend_red">#960014</color>
+    <color name="ic_launcher_background">#565656</color>
+    <color name="drawerTextColor">#8e8e93</color>
+    <color name="drawerBackgroundTint">#FFFFFF</color>
+    <color name="transparency">#00000000</color>
+    <color name="feedbackTextColor">#4d4d4d</color>
+    <color name="ratingViewSubtitleColor">#8e8e93</color>
+    <color name="timeLapseColor">#E4E4E4</color>
+    <color name="light_gray_background">#939393</color>
+    <color name="light_gray">#999999</color>
+    <color name="gray_home_divider">#444444</color>
+    <color name="clip_gray">#999999</color>
+    <color name="clip_text_gray">#E4E4E4</color>
+
+    <!--Framework-->
+    <color name="c_04_transparency">#75ceced2</color>
+    <color name="colorBlack_dark_transparency">#90000000</color>
+    <color name="c_01">#960014</color>
+    <color name="c_02">#4d4d4d</color>
+    <color name="c_03">#8e8e93</color>
+    <color name="c_04">#ceced2</color>
+    <color name="c_05">#efeff4</color>
+    <color name="c_06">#0074ff</color>
+    <color name="colorWhite">#ffffff</color>
+    <color name="color_select">#4db8b8b8</color>
+    <color name="transcend_dark_red">#610000</color>
+
+    <color name="fab_material_grey_500">#9e9e9e</color>
+    <color name="settingsSectionColor">#DDDDDD</color>
+    <color name="syncTimeBackgroundColor">@color/colorLightGray</color>
+    <color name="powerSettingBackgroundColor">@color/colorLightGray</color>
+
+    <color name="trim_video_shadow">#7F000000</color>
+
+    <color name="model_list_background">#e6e6eb</color>
+    <color name="model_list_text_color">#4d4d4d</color>
+
+    <color name="cardBackground">#e6e6eb</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="settingsIconColor">#000000</color>
+
+    <color name="settingsTextColor">#000000</color>
+    <color name="lightBlue">#5ac8fa</color>
+    <color name="gray_background">#333333</color>
+
+    <color name="resolutionBackground">#FFFFFFFF</color>
+    <color name="fwVersion">#960014</color>
+</resources>

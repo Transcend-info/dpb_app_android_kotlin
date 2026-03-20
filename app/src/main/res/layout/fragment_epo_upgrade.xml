@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+        <variable name="viewModel"
+            type="com.transcend.bcr.epo.EpoUpgradeViewModel" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical" >
+        <RelativeLayout
+            android:id="@+id/content_view_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_above="@+id/action_view_container"
+            android:orientation="vertical">
+
+            <ScrollView
+                android:id="@+id/content_view_container_scroll_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="@dimen/full_dialog_item_padding"
+                android:paddingTop="@dimen/full_dialog_item_padding"
+                android:paddingRight="@dimen/full_dialog_item_padding"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/info_text_one_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="@dimen/full_dialog_text_info_layout_height"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/info_text_one_layout_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="center"
+                            android:text="@string/information"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_fw_version"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginLeft="@dimen/full_dialog_item_detail_left_padding"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="left"
+                            android:lineSpacingExtra="@dimen/fw_content_line_space"
+                            android:text="@string/epo_upgrade_description_title"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/info_text_two_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                        android:minHeight="@dimen/full_dialog_text_info_layout_height"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_fw_release_note_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="center"
+                            android:text="@string/fw_upgrade_info_title"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_fw_release_note"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginLeft="@dimen/full_dialog_item_detail_left_padding"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="left"
+                            android:lineSpacingExtra="@dimen/fw_content_line_space"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/info_text_three_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                        android:minHeight="@dimen/full_dialog_text_info_layout_height"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/info_text_three_layout_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="center"
+                            android:text="@string/fw_remind_title"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/info_text_three_layout_content"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginLeft="@dimen/full_dialog_item_detail_left_padding"
+                            android:layout_marginTop="@dimen/full_dialog_subtext_padding"
+                            android:gravity="left"
+                            android:lineSpacingExtra="@dimen/fw_content_line_space"
+                            android:text="@string/fw_upgrade_remind_content"
+                            android:textColor="@color/textColor"
+                            android:textSize="18dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/action_view_container"
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:layout_alignParentBottom="true"
+            android:orientation="vertical" >
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:visible="@{!viewModel.isUpgrading() &amp;&amp; !viewModel.isUpgradeDone}">
+
+                <Button
+                    android:id="@+id/btn_upgrade"
+                    android:layout_width="@dimen/full_dialog_button_width"
+                    android:layout_height="@dimen/full_dialog_button_height"
+                    android:layout_above="@id/btn_not_now"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="28dp"
+                    android:background="@color/transcend_red"
+                    android:text="@string/upgrade"
+                    android:textAllCaps="false"
+                    android:textColor="#ffffff"
+                    android:textSize="22dp" />
+
+                <TextView
+                    android:id="@+id/btn_not_now"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="3dp"
+                    android:text="@string/string_not_now"
+                    android:textColor="@color/fwVersion"
+                    android:textSize="18dp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@+id/action_view_failed_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:visibility="gone"
+                android:orientation="vertical"
+                app:visible="@{viewModel.isFailed()}">
+                <TextView
+                    android:id="@+id/action_fail_hint_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="@dimen/full_dialog_not_now_bottom_padding"
+                    android:gravity="center"
+                    android:text="@string/upgrade_epo_fail"
+                    android:textColor="@color/transcend_red"
+                    android:textSize="18dp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:visibility="gone"
+                android:orientation="vertical"
+                app:visible="@{viewModel.isUpgrading()}">
+                <TextView
+                    android:id="@+id/action_doing_hint_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="@dimen/full_dialog_not_now_bottom_padding"
+                    android:layout_above="@id/linear_progress_bar"
+                    android:gravity="center"
+                    android:text="@string/upgrading_firmware"
+                    android:textColor="@color/transcend_red"
+                    android:textSize="18dp" />
+
+                <ProgressBar
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:id="@+id/linear_progress_bar"
+                    android:layout_width="@dimen/full_dialog_button_width"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:indeterminate="true" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="35dp"
+                android:layout_marginRight="35dp"
+                android:visibility="gone"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:visible="@{viewModel.isUpgradeDone()}">
+                <TextView
+                    android:id="@+id/tv_upgrade_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@{viewModel.hintText}"
+                    android:textColor="@color/transcend_red"
+                    android:textSize="16dp" />
+                <TextView
+                    android:id="@+id/tv_upgrade_hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/tv_upgrade_status"
+                    android:text="@string/upgrade_epo_success"
+                    android:textColor="@color/transcend_red"
+                    android:textSize="16dp"
+                    app:visible="@{!viewModel.isUpgradeFail()}"/>
+                <Button
+                    android:id="@+id/btn_upgrade_done"
+                    android:layout_width="@dimen/full_dialog_button_width"
+                    android:layout_height="@dimen/full_dialog_button_height"
+                    android:layout_below="@+id/tv_upgrade_hint"
+                    android:layout_marginTop="10dp"
+                    android:layout_centerHorizontal="true"
+                    android:textAllCaps="false"
+                    android:background="@color/transcend_red"
+                    android:text="@string/ok"
+                    android:textColor="#ffffff"
+                    android:textSize="22dp" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,1696 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <string name="NULL" translatable="false"></string>
+    <string name="app_name" translatable="false">DrivePro Body</string>
+
+    <string name="dpb52_title" translatable="false">DrivePro Body 52</string>
+    <string name="dpb20_title" translatable="false">DrivePro Body 20</string>
+    <string name="dpb30_title" translatable="false">DrivePro Body 30</string>
+    <string name="dpb60_title" translatable="false">DrivePro Body 60</string>
+    <string name="dpb70_title" translatable="false">DrivePro Body 70</string>
+    <string name="dpb10_title" translatable="false">DrivePro Body 10</string>
+    <string name="dpb40_title" translatable="false">DrivePro Body 40</string>
+
+    <string name="quick_setting_brightness" translatable="false">Brightness</string>
+    <string name="quick_setting_contrast" translatable="false">Contrast</string>
+    <string name="quick_setting_saturate" translatable="false">Saturate</string>
+    <string name="quick_setting_sharpness" translatable="false">Sharpness</string>
+    <string name="quick_setting_gray" translatable="false">Gray</string>
+    <string name="quick_setting_face_detect" translatable="false">Face Detect</string>
+    <string name="quick_setting_face_detect_area" translatable="false">FD Area</string>
+
+    <string name="face_detect_area_full" translatable="false">Full</string>
+    <string name="face_detect_area_center" translatable="false">Center</string>
+    <string name="face_detect_area_custom_rectangle" translatable="false">Custom</string>
+    <string name="face_detect_area_left" translatable="false">Left</string>
+    <string name="face_detect_area_right" translatable="false">Right</string>
+    <string name="face_detect_area_upper" translatable="false">Upper</string>
+    <string name="face_detect_area_lower" translatable="false">Lower</string>
+
+    <string name="image_processing" translatable="false">Image processing...</string>
+
+    <string name="dialog_install_android_system_web_view" translatable="false">Install Android System WebView</string>
+    <string name="dialog_update_android_system_web_view" translatable="false">Update Android System WebView</string>
+
+    <string name="title_app_default_header" translatable="false">DrivePro™ Body</string>
+
+    <string name="opening_wifi">Enabling Wi-Fi…</string>
+    <string name="scanning_dpb_around">Searching for a DrivePro Body device</string>
+
+    <string name="gps_disable">Please enable GPS!</string>
+    <string name="check_gps">Please check if GPS is enabled</string>
+    <string name="saving_file">Saving…</string>
+
+    <string name="string_n_a" translatable="false">N/A</string>
+
+    <string name="file_exist">This file already exists</string>
+
+    <string name="deleting_file">Deleting…</string>
+
+    <!-- Default translation start -->
+    <string name="live_streaming">Live View</string>
+    <string name="browser">Browser</string>
+    <string name="settings">Settings</string>
+    <string name="playback">Playback</string>
+    <string name="help">Help</string>
+    <string name="feedback">Feedback</string>
+
+    <string name="about">About</string>
+    <string name="storage">Storage</string>
+    <string name="delete">Delete</string>
+    <string name="information">Information</string>
+    <string name="download">Download</string>
+    <string name="upload">Upload</string>
+    <string name="share">Share</string>
+    <string name="select">Select</string>
+    <string name="select_all">Select all</string>
+    <string name="deselect_all">Deselect</string>
+    <string name="open_in">Open-in</string>
+
+    <string name="media_selected">%1$d selected</string>
+
+    <string name="local">Local</string>
+    <string name="remote">Remote</string>
+
+    <string name="ssid">SSID</string>
+    <string name="pass">Password</string>
+
+    <string name="use_default">Default</string>
+
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="drawer_feedback">Feedback</string>
+
+    <string name="select_your_camera">Select your camera</string>
+    <string name="select_your_camera_wifi">Select Wi-Fi of your camera</string>
+
+    <string name="limit_length_name">Name: 1-32 characters</string>
+    <string name="limit_length_ssid">SSID: 1-32 characters</string>
+    <string name="limit_length_pass">Password: 8-26 characters</string>
+
+    <string name="get_list_failed">Failed to get list</string>
+    <string name="get_list_canceled">List retrieval canceled</string>
+    <string name="delete_done">File has been deleted</string>
+    <string name="delete_failed">Failed to delete</string>
+    <string name="delete_canceled">Deletion canceled</string>
+    <string name="upload_failed">Upload failed</string>
+    <string name="upload_canceled">Upload canceled</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_canceled">Download canceled</string>
+
+    <string name="settings_failed">Settings failed</string>
+    <string name="settings_canceled">Settings canceled</string>
+
+    <string name="format_sdcard_ok">Format completed</string>
+    <string name="format_sdcard_failed">Failed to format card</string>
+    <string name="format_sdcard_canceled">Card formatting canceled</string>
+
+    <string name="upgrade_firmware_ok">Firmware upgrade completed</string>
+    <string name="upgrade_firmware_failed">Firmware upgrade failed</string>
+    <string name="upgrade_firmware_canceled">Firmware upgrade canceled</string>
+    <string name="upgrade_firmware_available">New version %1$s available\nGo to Settings to upgrade firmware</string>
+    <string name="upgraded_firmware">Your DrivePro Body is up-to-date.</string>
+    <string name="upgrading_firmware">Updating…\nDon\'t quit App when updating.</string>
+
+    <string name="please_wait">Please wait…</string>
+    <string name="empty_list">Empty List</string>
+    <string name="select_a_folder">Please select a folder</string>
+    <string name="not_enough_space">Storage space full!</string>
+
+    <string name="please_turn_off_dpb_wifi">Please turn off your DrivePro Body Wi-Fi.</string>
+
+    <string name="device_not_found">Device not found</string>
+    <string name="device_not_found_detail">Please power on your device, and make sure that the device is near your
+        phone.</string>
+
+    <string name="battery_is_charging">Charging battery…</string>
+    <string name="battery_is_exhausted">Exhausted battery…</string>
+    <string name="battery_is_low">Low battery on DrivePro Body.</string>
+    <string name="battery_is_exhausted_and_disconnect">Your DrivePro Body\'s battery is exhausted</string>
+    <!--Need formal translation-->
+    <string name="battery_is_exhausted_wifi_disconnect">DrivePro Body Wi-Fi will be turned off</string>
+
+    <string name="memory_is_exhausted">Exhausted memory…</string>
+    <string name="msg_memory_is_exhausted">Full storage.</string>
+    <string name="memory_is_low">Low memory…</string>
+    <string name="memory_is_exhausted_no_liveview">Live View streaming is unavailable.</string>
+    <string name="memory_is_exhausted_stop_recording">Full storage. Recording has been terminated.</string>
+    <string name="auto_shutdown">DrivePro Body will shut down automatically</string>
+
+    <string name="title_photo">Photo</string>
+    <string name="title_emr_video">Emergency</string>
+    <string name="title_audio">Audio Recording</string>
+
+    <string name="home_browser" translatable="false">DrivePro Body</string>
+
+    <string name="device">Device</string>
+    <string name="video">Video</string>
+    <string name="resolution">Resolution</string>
+    <string name="video_length">Video Length</string>
+    <string name="video_stamp">Video Stamp</string>
+    <string name="video_label">Video Label</string>
+    <string name="video_loop">Loop Recording</string>
+    <string name="video_looping">Loop Recording</string>
+    <string name="buffered_video_length">Buffered Video Length</string>
+    <string name="image_stabilization">Image Stabilization</string>
+    <string name="default_recording_mode">Default Recording Mode</string>
+    <string name="watermark">Watermark</string>
+    <string name="infrared_led">Infrared LED</string>
+    <string name="stealth_mode">Stealth Mode</string>
+    <string name="light_frequency">Light Frequency</string>
+    <string name="microphone">Microphone</string>
+    <string name="date_time">Date / Time</string>
+    <string name="wifi_band">Wi-Fi band</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="led">LED Indicator</string>
+    <string name="reset">Format</string>
+    <string name="time_lapse">Time-Lapse</string>
+    <string name="time_lapse_mode">Time-Lapse Video</string>
+    <string name="shake">Power Management</string>
+    <string name="framework_name">Name</string>
+    <string name="framework_required">Required</string>
+    <string name="framework_email">Email</string>
+    <string name="framework_sn_number">S/N</string>
+    <string name="framework_feedback_message">Message</string>
+    <string name="framework_send">Send</string>
+    <string name="framework_error">Error</string>
+    <string name="framework_invalid_sn">Invalid serial number</string>
+    <string name="framework_confirm">Confirm</string>
+    <string name="framework_feedback_send_error">Please check your network, or try again later</string>
+    <string name="framework_feedback_send_success">Thank you for your feedback</string>
+    <string name="framework_done">Done</string>
+    <string name="framework_product_intro_dp">Body Cameras</string>
+    <string name="framework_product_intro_title">Serial Number Location</string>
+    <string name="framework_end_user_license">End-User License Agreement</string>
+    <string name="framework_agree">Agree</string>
+    <string name="about_enduser">End-User License Agreement</string>
+
+    <string name="system">System</string>
+    <string name="format_sdcard">Format Card</string>
+    <string name="upgrade_firmware">Firmware Upgrade</string>
+    <string name="synctime">Time Synchronized</string>
+
+    <string name="download_path">Download Path</string>
+    <string name="terms_of_use">Terms of Use</string>
+    <string name="led_indicator">LED Indicator</string>
+    <string name="buzzer">Buzzer</string>
+
+    <string name="normal">Normal</string>
+    <string name="emergency">Emergency</string>
+    <string name="snapshot">Snapshot</string>
+    <string name="filter">filter</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">Please hold down the button until the device flashes blue
+        light</string>
+    <string name="press_and_hold_button">Hold Button</string>
+    <string name="press_and_hold_the_side_button">Hold down the side button on the DrivePro Body.</string>
+    <string name="please_start_connection">Connect</string>
+
+    <string name="home">Home</string>
+    <string name="download_storage">Download</string>
+
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="region">Region</string>
+    <string name="deviceinfo">Device Information</string>
+    <string name="question">Problem Description</string>
+    <string name="required">Required</string>
+    <string name="send">Send</string>
+    <string name="checkbox_license">I have read, understood, and agree to Transcend\'s \"Terms of Use Notice\" and
+        \"Privacy Policy\"</string>
+    <string name="terms_of_use_notice">Terms of Use Notice</string>
+    <string name="privacy_policy">Privacy Policy</string>
+
+    <string name="auto_connect">Auto connecting</string>
+    <string name="make_sure_internet">Please check your internet connection.</string>
+    <string name="make_sure_dpb_wifi_connect">Check DrivePro Body Wi-Fi connection</string>
+
+    <string name="version_app">App Version</string>
+    <string name="oss">Open Source Statement</string>
+    <string name="stop_recording_mode">Recording Stopped</string>
+
+    <string name="storage_full">Storage is full</string>
+    <string name="storage_full_note">You can enable loop recording or delete files in \"Browser\"</string>
+    <string name="open_loop">Enable loop recording</string>
+
+    <string name="add_new_device">Add New Device</string>
+    <string name="add_your_device_manually">Add your device manually</string>
+    <string name="my_device">My device</string>
+    <string name="next">Next</string>
+    <string name="power_on_device">Power on the device</string>
+    <string name="config_work_after_next_reboot">Settings will be applied after reboot</string>
+    <string name="press_btn_to_pair_device">Press and hold the button until you hear a beep</string>
+    <string name="refresh">Refresh</string>
+
+    <string name="connect">CONNECT</string>
+    <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string>
+    <string name="copyright_lower_line">All rights reserved.</string>
+    <string name="date">Date</string>
+    <string name="done">Done</string>
+
+    <string name="download_done">Download Complete</string>
+
+    <string name="auto_mode_note1">Only 1440P/30FPS is supported</string>
+    <string name="auto_mode_note2">Auto Mode automatically activates image stabilization or HDR based on scene motion.
+    </string>
+    <string name="auto_mode_setting">This setting cannot be adjusted while Auto Mode is on.</string>
+    <string name="power_saving_mode_1080P">1080P 30FPS (Power Saving)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (Power Saving)</string>
+    <string name="auto_mode">Auto Mode</string>
+
+    <string name="photo">Photo</string>
+
+    <string name="str24hr">24 hr</string>
+    <string name="str50hz">50 Hz</string>
+    <string name="str60hz">60 Hz</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="str5G" translatable="false">5G</string>
+    <string name="str2_4G" translatable="false">2.4G</string>
+
+    <string name="all">All</string>
+    <string name="auto">Auto</string>
+    <string name="close">Close</string>
+    <string name="complete">Backup is completed</string>
+    <string name="confirm">OK</string>
+    <string name="firmware_version">Firmware Version</string>
+    <string name="free_space">Free Space</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi Password</string>
+
+    <string name="video_settings">Video Settings</string>
+    <string name="device_settings">Device Settings</string>
+
+    <string name="fhd">FHD</string>
+    <string name="hd">HD</string>
+    <string name="license">License</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+
+    <string name="date_format">Date Format</string>
+    <string name="time_format">Time Format</string>
+    <string name="am_pm">AM/PM</string>
+    <string name="d_m_y">D/M/Y</string>
+    <string name="m_d_y">M/D/Y</string>
+    <string name="y_m_d">Y/M/D</string>
+
+    <string name="manual">Manual</string>
+    <string name="success">Success</string>
+    <string name="version">Version</string>
+
+    <string name="mins">mins</string>
+    <string name="seconds_text">Seconds</string>
+    <string name="short_hour" translatable="false"> Hr</string>
+    <string name="short_minute" translatable="false"> Min</string>
+    <string name="hr"> h</string>
+    <string name="hour">%1$d hour</string>
+    <string name="hours">%1$d hours</string>
+    <string name="min"> m</string>
+    <string name="minute">%1$d minute</string>
+    <string name="minutes">%1$d minutes</string>
+    <string name="second">%1$d s</string>
+    <string name="seconds">%1$d seconds</string>
+
+    <string name="time_stamp">Time Stamp</string>
+    <string name="msg_thanks">Thank you for your feedback</string>
+    <string name="msg_send_email_later">Network error. Your feedback will be sent later via email.</string>
+
+    <string name="battery">Battery</string>
+
+    <string name="scan">Scan</string>
+    <string name="ble_not_supported">Your device does not support Bluetooth Low Energy</string>
+    <string name="ble_device_name">Bluetooth Device Name</string>
+    <string name="gps_data">GPS data</string>
+    <string name="scan_ble_device">Connect to Bluetooth</string>
+    <string name="please_check_internet">Check internet connection</string>
+
+    <string name="connecting">Connecting...</string>
+    <string name="pair">Connect</string>
+    <string name="pair_to_device">Connect to %1$s</string>
+    <string name="pairing_your_camera">Pairing Your Camera</string>
+    <string name="connecting_your_camera">Connecting Your Camera</string>
+    <string name="please_connect_to_wifi_ssid">Please connect to DrivePro Body WiFi</string>
+    <string name="buffering_mode">Buffering mode</string>
+    <string name="recording_mode">Recording mode</string>
+
+    <string name="plug_in_dpb">Plug DrivePro Body 10 into the mobile device.</string>
+
+    <string name="wifi_ssid_connected">WiFi SSID XXX Connected</string>
+    <string name="invalid_mail_address">Invalid email address</string>
+    <string name="disconnect_ble_device">Disconnect Bluetooth</string>
+    <string name="ble_device_disconnected">Bluetooth Disconnected</string>
+    <string name="connected_to_pc">Connected to computer</string>
+
+    <string name="apply">Apply</string>
+
+    <string name="ask_exit_app">Exit App?</string>
+    <string name="ask_refresh">Refresh?</string>
+    <string name="ask_delete">Are you sure you want to delete?</string>
+    <string name="ask_download">Download?</string>
+    <string name="ask_format_sdcard">Format?</string>
+    <string name="ask_upgrade_firmware">Upgrade?</string>
+    <string name="ask_sync_time">Sync device time with phone</string>
+
+    <string name="please_update_wifi_ssid_pass">Please update Wi-Fi SSID and password</string>
+    <string name="update_new_pass">Change password?</string>
+    <string name="set_default_device_title">Set as default device</string>
+    <string name="set_default_device_detail">Default device will be connected automatically after launching the App.
+    </string>
+
+    <string name="confirm_exit_app">The device will continue to record after exiting App</string>
+    <string name="confirm_refresh">All recordings will be reloaded</string>
+    <string name="confirm_format_sdcard">All recordings will be removed</string>
+    <string name="confirm_upgrade_firmware">Please do not turn off device during upgrading</string>
+
+    <string name="edit">Edit</string>
+    <string name="back">Back</string>
+
+    <string name="high">High</string>
+    <string name="medium">Medium</string>
+    <string name="low">Low</string>
+
+    <string name="ten_seconds">10\ns</string>
+    <string name="thirty_seconds">30\ns</string>
+
+    <string name="one_minute">1\nmin</string>
+    <string name="three_minutes">3\nmin</string>
+    <string name="five_minutes">5\nmin</string>
+    <string name="ten_minutes">10\nmin</string>
+    <string name="ten2_minutes">20\nmin</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string> <!-- 1920x1080, 720x480 -->
+    <string name="dimension_medium">1080P\n+\n720P</string> <!-- 1440x1080, 1280x720 -->
+    <string name="dimension_low">720P\n+\n720P</string> <!-- 1280x720, 1280x720 -->
+
+    <string name="sdcard_used">Used&#160;</string>
+    <string name="sdcard_available">Free Space&#160;</string>
+    <string name="sdcard_capacity">Card Capacity&#160;</string>
+    <string name="sdcard_remove">Please insert memory card</string>
+    <string name="sdcard_error">Card error</string>
+    <string name="no_sdcard">No Memory Card</string>
+
+    <string name="please_check_connection">Please check your Wi-Fi connection again</string>
+    <string name="disconnect_device">Are you sure you want to disconnect the device?</string>
+    <string name="connecting_device">Connecting to the device…</string>
+    <string name="sync_with_phone">Syncing with the phone…</string>
+    <string name="getting_list">Getting list…</string>
+    <string name="uploading">Uploading…</string>
+    <string name="downloading">Downloading…</string>
+    <string name="start_recording">Start recording…</string>
+    <string name="stop_recording">Stop recording…</string>
+
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+
+    <string name="ok">OK</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="parent">Parent</string>
+
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="never">Never</string>
+    <string name="enable">Enable</string>
+    <string name="disable">Disable</string>
+
+    <string name="retry">Retry</string>
+    <string name="ignore">Ignore</string>
+    <string name="postpone">Postpone</string>
+
+    <string name="upgrade" translatable="false">Upgrade</string>
+
+    <string name="warning">Warning</string>
+
+    <string name="invalid_email">Invalid email address</string>
+    <string name="invalid_message">Comment field cannot be empty</string>
+    <string name="invalid_name">Invalid name</string>
+    <!-- Default translation end -->
+
+    <string name="sync_with_cloud" translatable="false">Syncing Data…</string>
+    <string name="sync_with_cloud_ok" translatable="false">Data Sync Complete</string>
+    <string name="sync_with_cloud_failed" translatable="false">Data Sync Failed</string>
+
+    <string name="update_database">Data Update</string>
+    <string name="update_database_date_time">Update the date</string>
+
+    <string name="whether_update_database">Update to the latest database?</string>
+    <string name="confirm_update_database_with_cloud">Do not disconnect from the Internet during the update</string>
+    <string name="ask_upgrade_firmware_and_show_cur_ver">You are running version %1$s. Update now?</string>
+    <string name="check_self_internet">Please check your Internet connection before updating</string>
+
+    <string name="maximum_number_of_devices_reached_please_remove_some_devices">The maximum number of devices has been
+        reached. Please remove some devices.</string>
+
+    <string name="please_enter_wifi_ssid_and_password">Please enter Wi-Fi SSID and password</string>
+    <string name="please_enter_wifi_password">Please enter the Wi-Fi password\n(Default: %1$s)</string>
+
+    <string name="notification_enter_wifi_password_title">Please enter the Wi-Fi password</string>
+    <string name="notification_enter_wifi_password_content">Default: %1$s</string>
+
+    <string name="updating">Updating…</string>
+    <string name="update_failed">Update failed</string>
+    <string name="update_done">Update completed</string>
+    <string name="update_later">Update later</string>
+
+    <string name="connected">Connected</string>
+    <string name="status_connected">@string/connected</string>
+
+    <string name="to_reset_bluetooth" translatable="false">To reset Bluetooth:</string>
+    <string name="tap_bluetooth_in_settings" translatable="false">1. Tap "Bluetooth" in "Settings"</string>
+    <string name="forget_bluetooth_pairing_with_the_camera" translatable="false">2. Tap the paired camera to unpair or
+        forget.</string>
+    <string name="return_to_the_drive_pro_body">3. Return to the DrivePro Body</string>
+    <string name="open_bluetooth_settings_menu">Tap "Bluetooth" in "Settings"</string>
+
+    <string name="not_now">Not now</string>
+    <string name="more">More</string>
+    <string name="firmware_update_slogan">Update to the latest firmware for a better experience.</string>
+    <string name="fw_remind_title">Notification</string>
+    <string name="fw_download_description_title">Update Information</string>
+    <string name="fw_download_description_content">Download the latest information and your DrivePro Body firmware from
+        the Internet.</string>
+    <string name="fw_download_remind_content">Download updates using Wi-Fi whenever possible. Using a cellular network,
+        especially while roaming, may result in additional charges—check with your provider.</string>
+    <string name="fw_download_size_title">Download Size</string>
+    <string name="fw_download_downloading">Downloading…</string>
+    <string name="fw_download_button">Download</string>
+
+    <string name="fw_upgrade_version_title">Version</string>
+    <string name="fw_upgrade_info_title">What\'s new</string>
+    <string name="fw_upgrade_remind_content">Cellular Mobile Network is not required. Do not turn off the Wi-Fi or
+        remove the power from DrivePro Body when upgrading the firmware.</string>
+    <string name="fw_upgrade_button">Upgrade</string>
+    <string name="fw_upgrade_complete">Firmware upgrade completed.\nPlease power on your DrivePro Body and turn on the
+        Wi-Fi again.</string>
+
+    <string name="epo_download_description_title">Update DrivePro Body with the latest EPO files to enhance GPS signal
+        reception time.</string>
+    <string name="epo_upgrade_description_title">Upload the latest EPO files to DrivePro Body.</string>
+    <string name="epo_upgrade_description_content">Extended Prediction Orbit (EPO) files enable DrivePro Body to predict
+        GPS satellite locations, speeding up positioning.</string>
+    <string name="epo_upgrade_title">EPO File Upload</string>
+    <string name="epo_download_title">Download the latest EPO files</string>
+    <string name="change_password">When connecting for the first time, change the DrivePro Body Wi-Fi password for
+        future use.</string>
+    <string name="eis_note">With accelerometer-based stabilization, detected camera shake is corrected by moving the
+        image in the opposite direction, ensuring smoother videos with reduced blur. However, this adjustment may affect
+        image quality due to repositioning, zooming, or cropping.</string>
+    <string name="eis_support">Only 1440P/30FPS and 1080P/30FPS are supported.</string>
+
+    <string name="title_switch_wifi_band" translatable="false">Can not find Wi-Fi of DrivePro Body</string>
+    <string name="ask_switch_wifi_band" translatable="false">Switch band to 2.4GHz and retry connection</string>
+
+    <string name="msg_please_enable_wifi">Please enable Wifi</string>
+    <string name="rate_dialog_title">Enjoy DrivePro Body?</string>
+    <string name="rate_dialog_ask_rate_title">Rate this app on Google Play Store!</string>
+    <string name="rate_dialog_store">Rate Now!</string>
+    <string name="rate_dialog_later">Later</string>
+    <string name="settings_video_label_subtitle">Only letters and numbers are allowed.</string>
+    <string name="not_supported_content">Device not supported.</string>
+
+    <string name="loading">Loading…</string>
+
+
+    <string name="toast_not_support_share">This File does not support Share function</string>
+
+    <string name="view_as_list">View by List</string>
+    <string name="view_as_icons">View by Icons</string>
+
+    <string name="trim_video_mute">Mute the Video?</string>
+    <string name="trim_video_10s">10 s</string>
+    <string name="trim_video_20s">20 s</string>
+    <string name="trim_video_30s">30 s</string>
+
+    <string name="for_search_around_device_request_location_permission">Search for nearby devices, please enable
+        location permission</string>
+
+    <string name="title_live_streaming" translatable="false">@string/live_streaming</string>
+    <string name="title_download_storage" translatable="false">@string/download_storage</string>
+    <string name="title_browser" translatable="false">@string/browser</string>
+    <string name="title_home_browser" translatable="false">@string/home_browser</string>
+    <!--No use-->
+    <string name="title_settings" translatable="false">@string/settings</string>
+    <string name="title_help" translatable="false">@string/help</string>
+    <string name="title_feedback" translatable="false">"@string/feedback"</string>
+
+    <string name="title_menu_about" translatable="false">@string/about</string>
+    <string name="title_menu_storage" translatable="false">@string/storage</string>
+    <string name="title_menu_delete" translatable="false">@string/delete</string>
+    <string name="title_menu_information" translatable="false">@string/information</string>
+    <string name="title_menu_download" translatable="false">@string/download</string>
+    <string name="title_menu_share" translatable="false">@string/share</string>
+    <string name="title_menu_open_in" translatable="false">@string/open_in</string>
+
+    <string name="title_tab_local" translatable="false">@string/local</string>
+    <string name="title_tab_remote" translatable="false">@string/remote</string>
+
+    <string name="title_edit_name" translatable="false">(e.g., My Transcend)</string>
+    <string name="title_edit_ssid" translatable="false">@string/ssid</string>
+    <string name="title_edit_pass" translatable="false">@string/pass</string>
+
+    <string name="title_checkbox_use_default" translatable="false">@string/use_default</string>
+
+    <string name="title_today" translatable="false">@string/today</string>
+    <string name="title_yesterday" translatable="false">@string/yesterday</string>
+
+    <string name="title_select_your_camera" translatable="false">@string/select_your_camera</string>
+
+    <string name="msg_edit_name" translatable="false">@string/limit_length_name</string>
+    <string name="msg_edit_ssid" translatable="false">@string/limit_length_ssid</string>
+    <string name="msg_edit_pass" translatable="false">@string/limit_length_pass</string>
+
+    <string name="msg_get_list_failed" translatable="false">@string/get_list_failed</string>
+    <string name="msg_get_list_canceled" translatable="false">@string/get_list_canceled</string>
+    <string name="msg_delete_done" translatable="false">@string/delete_done</string>
+    <string name="msg_delete_failed" translatable="false">@string/delete_failed</string>
+    <string name="msg_delete_canceled" translatable="false">@string/delete_canceled</string>
+    <string name="msg_upload_failed" translatable="false">@string/upload_failed</string>
+    <string name="msg_upload_canceled" translatable="false">@string/upload_canceled</string>
+    <string name="msg_download_failed" translatable="false">@string/download_failed</string>
+    <string name="msg_download_canceled" translatable="false">@string/download_canceled</string>
+
+    <string name="msg_settings_failed" translatable="false">@string/settings_failed</string>
+    <string name="msg_settings_canceled" translatable="false">@string/settings_canceled</string>
+
+    <string name="msg_format_sdcard_ok" translatable="false">@string/format_sdcard_ok</string>
+    <string name="msg_format_sdcard_failed" translatable="false">@string/format_sdcard_failed</string>
+    <string name="msg_format_sdcard_canceled" translatable="false">@string/format_sdcard_canceled</string>
+
+    <string name="msg_upgrade_firmware_ok" translatable="false">@string/upgrade_firmware_ok</string>
+    <string name="msg_upgrade_firmware_failed" translatable="false">@string/upgrade_firmware_failed</string>
+    <string name="msg_upgrade_firmware_canceled" translatable="false">@string/upgrade_firmware_canceled</string>
+    <string name="msg_upgrading_firmware" translatable="false">@string/upgrading_firmware</string>
+
+    <string name="msg_please_wait" translatable="false">@string/please_wait</string>
+    <string name="msg_empty_list" translatable="false">@string/empty_list</string>
+    <string name="msg_not_enough_space" translatable="false">@string/not_enough_space</string>
+
+    <string name="title_memory_is_exhausted" translatable="false">@string/memory_is_exhausted</string>
+    <string name="msg_battery_is_charging" translatable="false">@string/battery_is_charging</string>
+    <string name="msg_battery_is_exhausted" translatable="false">@string/battery_is_exhausted</string>
+    <string name="msg_battery_is_low" translatable="false">@string/battery_is_low</string>
+    <string name="title_battery_is_exhausted_wifi_disconnect" translatable="false">
+        @string/battery_is_exhausted_wifi_disconnect</string>
+
+    <string name="msg_please_turn_off_dpb_wifi" translatable="false">@string/please_turn_off_dpb_wifi</string>
+
+    <string name="msg_device_not_found" translatable="false">@string/device_not_found</string>
+
+    <string name="msg_memory_is_low" translatable="false">@string/memory_is_low</string>
+    <string name="title_memory_is_exhausted_no_liveview" translatable="false">@string/memory_is_exhausted_no_liveview
+    </string>
+    <string name="msg_memory_is_exhausted_no_liveview" translatable="false">@string/memory_is_exhausted_stop_recording
+    </string>
+    <string name="title_memory_is_exhausted_auto_shutdown" translatable="false">@string/auto_shutdown</string>
+    <string name="msg_memory_is_exhausted_auto_shutdown" translatable="false">@string/msg_memory_is_exhausted</string>
+
+    <string name="settings_section_device" translatable="false">@string/device</string>
+    <string name="settings_section_video" translatable="false">@string/video</string>
+    <string name="settings_section_video_stamp" translatable="false">@string/video_stamp</string>
+    <string name="settings_entry_resolution" translatable="false">@string/resolution</string>
+    <string name="settings_entry_video_length" translatable="false">@string/video_length</string>
+    <string name="settings_entry_video_stamp" translatable="false">@string/video_stamp</string>
+    <string name="settings_entry_video_label" translatable="false">@string/video_label</string>
+    <string name="settings_entry_video_looping" translatable="false">@string/video_looping</string>
+    <string name="settings_entry_buffer_length" translatable="false">@string/buffered_video_length</string>
+    <string name="settings_entry_eis" translatable="false">@string/image_stabilization</string>
+    <string name="settings_entry_boot_and_rec" translatable="false">@string/default_recording_mode</string>
+    <string name="settings_entry_watermark" translatable="false">@string/watermark</string>
+    <string name="settings_entry_infrared_led" translatable="false">@string/infrared_led</string>
+    <string name="settings_entry_stealth_mode" translatable="false">@string/stealth_mode</string>
+    <string name="settings_entry_light_frequency" translatable="false">@string/light_frequency</string>
+    <string name="settings_entry_microphone" translatable="false">@string/microphone</string>
+    <string name="settings_entry_date_time_format" translatable="false">@string/date_time</string>
+    <string name="settings_entry_wifi_band" translatable="false">@string/wifi_band</string>
+    <string name="settings_entry_wifi_pass_ssid" translatable="false">@string/wifi</string>
+
+    <string name="settings_section_system" translatable="false">@string/system</string>
+    <string name="settings_entry_format_sdcard" translatable="false">@string/format_sdcard</string>
+    <string name="settings_entry_upgrade_firmware" translatable="false">@string/upgrade_firmware</string>
+    <string name="settings_entry_synctime" translatable="false">@string/synctime</string>
+
+    <string name="settings_section_native" translatable="false">@string/app_name</string>
+    <string name="settings_entry_download_path" translatable="false">@string/download_path</string>
+    <string name="settings_entry_terms_of_use" translatable="false">@string/terms_of_use</string>
+    <string name="settings_entry_about" translatable="false">@string/about</string>
+    <string name="settings_entry_led_indicator" translatable="false">@string/led_indicator</string>
+    <string name="settings_entry_buzzer" translatable="false">@string/buzzer</string>
+    <string name="settings_entry_update_database" translatable="false">@string/update_database</string>
+    <string name="settings_entry_led" translatable="false">@string/led</string>
+    <string name="settings_reset" translatable="false">@string/reset</string>
+    <string name="settings_time_lapse" translatable="false">@string/time_lapse</string>
+    <string name="settings_shake_stare" translatable="false">@string/shake</string>
+
+    <string name="action_delete" translatable="false">@string/delete</string>
+    <!-- Need translate start -->
+    <string name="action_share" translatable="false">@string/share</string>
+    <string name="action_select" translatable="false">@string/select</string>
+    <string name="action_select_all" translatable="false">@string/select_all</string>
+    <string name="action_deselect_all" translatable="false">@string/deselect_all</string>
+
+    <string name="string_media_selected" translatable="false">@string/media_selected</string>
+
+    <string name="fab_filter" translatable="false">@string/filter</string>
+
+    <string name="make_sure_connect_with_device_wifi" translatable="false">
+        @string/please_make_sure_connect_with_device_wifi</string>
+    <string name="hold_button" translatable="false">@string/press_and_hold_button</string>
+    <string name="hold_the_side_button" translatable="false">@string/press_and_hold_the_side_button</string>
+    <string name="start_connection" translatable="false">@string/please_start_connection</string>
+
+    <string name="drawer_home" translatable="false">@string/home</string>
+
+    <string name="feedback_name" translatable="false">@string/name</string>
+    <string name="feedback_email" translatable="false">@string/email</string>
+    <string name="feedback_region" translatable="false">@string/region</string>
+    <string name="feedback_deviceinfo" translatable="false">@string/deviceinfo</string>
+    <string name="feedback_question" translatable="false">@string/question</string>
+    <string name="feedback_required" translatable="false">@string/required</string>
+    <string name="feedback_send" translatable="false">@string/send</string>
+    <string name="feedback_checkbox_license" translatable="false">@string/checkbox_license</string>
+    <string name="feedback_checkbox_license_terms_of_use_notice" translatable="false">@string/terms_of_use_notice
+    </string>
+    <string name="feedback_checkbox_license_privacy_policy" translatable="false">@string/privacy_policy</string>
+
+    <string name="try_auto_connect" translatable="false">@string/auto_connect</string>
+    <string name="please_make_sure_internet" translatable="false">@string/make_sure_internet</string>
+    <string name="please_make_sure_dpb_wifi_connect" translatable="false">@string/make_sure_dpb_wifi_connect</string>
+
+    <string name="app_version" translatable="false">@string/version_app</string>
+    <string name="open_source_statement" translatable="false">@string/oss</string>
+    <string name="string_add_new_device" translatable="false">@string/add_new_device</string>
+    <string name="string_add_your_device_manually" translatable="false">@string/add_your_device_manually</string>
+    <string name="string_my_device" translatable="false">@string/my_device</string>
+    <string name="string_next" translatable="false">@string/next</string>
+    <string name="string_power_on_device" translatable="false">@string/power_on_device</string>
+    <string name="string_config_work_after_next_reboot" translatable="false">@string/config_work_after_next_reboot
+    </string>
+    <string name="string_press_button_to_pair" translatable="false">@string/press_btn_to_pair_device</string>
+
+    <string name="string_connect" translatable="false">@string/connect</string>
+    <string name="string_copyright_upper_line" translatable="false">@string/copyright_upper_line</string>
+    <string name="string_copyright_lower_line" translatable="false">@string/copyright_lower_line</string>
+    <string name="string_date" translatable="false">@string/date</string>
+    <string name="string_done" translatable="false">@string/done</string>
+
+    <string name="string_download_done" translatable="false">@string/download_done</string>
+
+    <string name="string_password" translatable="false">@string/pass</string>
+    <string name="string_ssid" translatable="false">@string/ssid</string>
+    <string name="string_photo" translatable="false">@string/photo</string>
+
+    <string name="string_24hr" translatable="false">@string/str24hr</string>
+    <string name="string_50hz" translatable="false">@string/str50hz</string>
+    <string name="string_60hz" translatable="false">@string/str60hz</string>
+    <string name="string_cancel" translatable="false">@string/cancel</string>
+
+
+
+    <string name="string_5G" translatable="false">@string/str5G</string>
+    <string name="string_2_4G" translatable="false">@string/str2_4G</string>
+
+    <string name="string_all" translatable="false">@string/all</string>
+    <string name="string_auto" translatable="false">@string/auto</string>
+    <string name="string_close" translatable="false">@string/close</string>
+    <string name="string_complete" translatable="false">@string/complete</string>
+    <string name="string_confirm" translatable="false">@string/confirm</string>
+    <string name="string_firmware_version" translatable="false">@string/firmware_version</string>
+
+    <string name="string_video_settings" translatable="false">@string/video_settings</string>
+    <string name="string_device_settings" translatable="false">@string/device_settings</string>
+
+    <string name="string_off" translatable="false">@string/off</string>
+    <string name="string_on" translatable="false">@string/on</string>
+
+    <string name="string_date_format" translatable="false">@string/date_format</string>
+    <string name="string_time_format" translatable="false">@string/time_format</string>
+    <string name="string_am_pm" translatable="false">@string/am_pm</string>
+    <string name="string_d_m_y" translatable="false">@string/d_m_y</string>
+    <string name="string_m_d_y" translatable="false">@string/m_d_y</string>
+    <string name="string_y_m_d" translatable="false">@string/y_m_d</string>
+
+    <string name="string_manual" translatable="false">@string/manual</string>
+    <string name="string_success" translatable="false">@string/success</string>
+    <string name="string_version" translatable="false">@string/version</string>
+
+    <string name="string_mins_text" translatable="false">@string/mins</string>
+    <string name="string_seconds_text" translatable="false">@string/seconds_text</string>
+    <string name="string_hr" translatable="false">@string/hr</string>
+    <string name="string_hour" translatable="false">@string/hour</string>
+    <string name="string_hours" translatable="false">@string/hours</string>
+    <string name="string_min" translatable="false">@string/min</string>
+    <string name="string_minute" translatable="false">@string/minute</string>
+    <string name="string_minutes" translatable="false">@string/minutes</string>
+    <string name="string_second" translatable="false">@string/second</string>
+    <string name="string_seconds" translatable="false">@string/seconds</string>
+
+    <string name="string_time_stamp" translatable="false">@string/time_stamp</string>
+    <string name="msg_feedback_thanks" translatable="false">@string/msg_thanks</string>
+    <string name="msg_feedback_send_email_later" translatable="false">@string/msg_send_email_later</string>
+
+    <string name="string_storage" translatable="false">@string/storage</string>
+    <string name="string_battery" translatable="false">@string/battery</string>
+
+    <string name="string_bt_scan" translatable="false">@string/scan</string>
+    <string name="msg_ble_not_supported" translatable="false">@string/ble_not_supported</string>
+    <string name="string_press_btn_to_pair_device" translatable="false">@string/press_btn_to_pair_device</string>
+    <string name="string_ble_device_name" translatable="false">@string/ble_device_name</string>
+    <string name="string_gps_data" translatable="false">@string/gps_data</string>
+    <string name="string_scan_ble_device" translatable="false">@string/scan_ble_device</string>
+    <string name="msg_please_check_connection" translatable="false">@string/make_sure_connect_with_device_wifi</string>
+    <string name="msg_please_check_internet" translatable="false">@string/please_check_internet</string>
+
+    <string name="string_connecting" translatable="false">@string/connecting</string>
+    <string name="msg_pairing_your_camera" translatable="false">@string/pairing_your_camera</string>
+    <string name="msg_connecting_your_camera" translatable="false">@string/connecting_your_camera</string>
+    <string name="msg_please_connect_to_wifi_ssid" translatable="false">@string/please_connect_to_wifi_ssid</string>
+    <string name="string_buffering_mode" translatable="false">@string/buffering_mode</string>
+    <string name="string_recording_mode" translatable="false">@string/recording_mode</string>
+
+    <string name="msg_wifi_ssid_connected" translatable="false">@string/wifi_ssid_connected</string>
+    <string name="msg_invalid_mail_address" translatable="false">@string/invalid_mail_address</string>
+    <string name="msg_disconnect_ble_device" translatable="false">@string/disconnect_ble_device</string>
+    <string name="msg_ble_device_disconnected" translatable="false">@string/ble_device_disconnected</string>
+    <string name="msg_connected_to_pc" translatable="false">@string/connected_to_pc</string>
+
+    <string name="string_invalid_email" translatable="false">@string/invalid_email</string>
+    <string name="string_invalid_message" translatable="false">@string/invalid_message</string>
+    <string name="string_invalid_name" translatable="false">@string/invalid_name</string>
+
+    <string name="string_opening_wifi" translatable="false">@string/opening_wifi</string>
+
+    <string name="string_scanning_dpb_around" translatable="false">@string/scanning_dpb_around</string>
+
+    <string name="string_gps_disable" translatable="false">@string/gps_disable</string>
+    <string name="string_check_gps" translatable="false">@string/check_gps</string>
+
+    <string name="string_saving_file" translatable="false">@string/saving_file</string>
+    <string name="string_deleting_file" translatable="false">@string/deleting_file</string>
+    <string name="string_file_exist" translatable="false">@string/file_exist</string>
+
+    <string name="string_confirm_update_database_with_cloud" translatable="false">
+        @string/confirm_update_database_with_cloud</string>
+    <string name="string_whether_update_database" translatable="false">@string/whether_update_database</string>
+    <string name="string_update_database_date_time" translatable="false">@string/update_database_date_time</string>
+
+    <string name="string_upgrade" translatable="false">@string/upgrade</string> <!-- Wait translate (de) -->
+
+    <string name="string_please_update_wifi_ssid_pass" translatable="false">@string/please_update_wifi_ssid_pass
+    </string>
+    <string name="string_update_new_pass" translatable="false">@string/update_new_pass</string>
+    <string name="string_set_default_device_title" translatable="false">@string/set_default_device_title</string>
+    <string name="string_set_default_device_detail" translatable="false">@string/set_default_device_detail</string>
+
+    <string name="msg_updating" translatable="false">@string/updating</string>
+    <string name="msg_update_done" translatable="false">@string/update_done</string>
+    <string name="msg_update_failed" translatable="false">@string/update_failed</string>
+    <string name="msg_update_later" translatable="false">@string/update_later</string>
+    <string name="eis_not_supported">Image stabilization cannot be enabled at 60FPS</string>
+
+    <string name="msg_connected" translatable="false">@string/connected</string>
+
+    <string name="string_check_self_internet" translatable="false">@string/check_self_internet</string>
+
+    <string name="string_ask_upgrade_firmware_and_show_cur_ver" translatable="false">
+        @string/ask_upgrade_firmware_and_show_cur_ver</string>
+
+    <string name="string_sync_with_cloud" translatable="false">@string/sync_with_cloud</string>
+    <string name="string_sync_with_cloud_ok" translatable="false">@string/sync_with_cloud_ok</string>
+    <string name="string_sync_with_cloud_failed" translatable="false">@string/sync_with_cloud_failed</string>
+
+    <string name="string_maximum_number_of_devices_reached_please_remove_some_devices" translatable="false">
+        @string/maximum_number_of_devices_reached_please_remove_some_devices</string>
+
+    <string name="string_please_enter_wifi_ssid_and_password" translatable="false">
+        @string/please_enter_wifi_ssid_and_password</string>
+    <string name="string_please_enter_wifi_password" translatable="false">@string/please_enter_wifi_password</string>
+
+    <string name="string_to_reset_bluetooth" translatable="false">@string/to_reset_bluetooth</string>
+    <!-- Wait translate. Only tw, cn, de, es, fr, en, ja, ko -->
+    <string name="string_tap_bluetooth_in_settings" translatable="false">@string/tap_bluetooth_in_settings</string>
+    <!-- Wait translate. Only tw, cn, de, es, fr, en, ja, ko -->
+    <string name="string_forget_bluetooth_pairing_with_the_camera" translatable="false">
+        @string/forget_bluetooth_pairing_with_the_camera</string>
+    <!-- Wait translate. Only tw, cn, de, es, fr, en, ja, ko -->
+    <string name="string_return_to_the_drive_pro_body" translatable="false">@string/return_to_the_drive_pro_body
+    </string>
+    <string name="string_open_bluetooth_settings_menu" translatable="false">@string/open_bluetooth_settings_menu
+    </string> <!-- Wait translate. Only tw, cn, de, es, fr, en, ja, ko -->
+
+    <string name="string_not_now" translatable="false">@string/not_now</string>
+    <string name="string_more" translatable="false">@string/more</string>
+    <string name="string_firmware_update_slogan" translatable="false">@string/firmware_update_slogan</string>
+
+    <string name="wifi_connecting_tutorial_steps_title">Connect to DrivePro Body</string>
+
+    <string name="plug_in" translatable="false">@string/plug_in_dpb</string>
+
+    <string name="drawer_liveview">Live View</string>
+    <string name="q_otg_permission_remind">DrivePro Body App has not yet obtained permission. Please select the device’s
+        root folder and grant access.</string>
+    <string name="incorrect_password">Incorrect password</string>
+    <string name="unlock_device">Unlock device</string>
+    <string name="password_hint">8-16 characters, no spaces</string>
+
+    <string name="permission_disable">Go to System Settings > DrivePro Body > Turn off permission</string>
+    <string name="permission_bottom_title">DrivePro Body requires the following permissions</string>
+    <string name="permission_enter">Enter App</string>
+    <string name="permission_location_hint">Record the location when using the app</string>
+    <string name="permission_nearby">Search for nearby devices.</string>
+    <string name="permission_bluetooth">Bluetooth</string>
+    <string name="permission_location">Location</string>
+    <string name="permission_all">Agree to all permissions to use DrivePro Body.</string>
+    <string name="permission_dialog_location">Allow DrivePro Body App to access your location?</string>
+    <string name="permission_dialog_bluetooth">Please grant DrivePro Body App permission to scan for nearby devices.
+    </string>
+
+    <string name="delete_file_dialog">It is recommended to delete files larger than 3GB.</string>
+    <string name="already_delete">Delete: </string>
+    <string name="full_card">The card is full</string>
+    <string name="continue_recording">Recording can continue</string>
+
+    <string name="soft_decode">Currently using software decoding, which may cause playback to be choppy.</string>
+    <string name="reset_dialog">All data will be permanently erased. \n Are you sure you want to continue?</string>
+
+    <string name="s_sunday">Sun</string>
+    <string name="s_monday">Mon</string>
+    <string name="s_tuesday">Tue</string>
+    <string name="s_wednesday">Wed</string>
+    <string name="s_thursday">Thu</string>
+    <string name="s_friday">Fri</string>
+    <string name="s_saturday">Sat</string>
+
+    <string name="time_lapse_hint">Switch to Time-Lapse?\nSettings limited in Time-Lapse mode.</string>
+    <string name="normal_mode">Normal</string>
+    <string name="time_lapse_interval">Time-Lapse Interval</string>
+    <string name="time_range">Schedule</string>
+    <string name="next_day">Next Day</string>
+    <string name="transcoding">Transcoding...</string>
+    <string name="week_select">Please select at least one day.</string>
+    <string name="start">Start</string>
+    <string name="end">Stop</string>
+
+    <string-array name="title_week_days">
+        <item>@string/sunday</item>
+        <item>@string/monday</item>
+        <item>@string/tuesday</item>
+        <item>@string/wednesday</item>
+        <item>@string/thursday</item>
+        <item>@string/friday</item>
+        <item>@string/saturday</item>
+    </string-array>
+
+    <string-array name="dialog_image_processing">
+        <item>@string/NULL</item>
+        <item>@string/image_processing</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_please_wait">
+        <item>@string/NULL</item>
+        <item>@string/please_wait</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_launch">
+        <item>@string/NULL</item>
+        <item>@string/connecting_device</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_sync">
+        <item>@string/NULL</item>
+        <item>@string/sync_with_phone</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_start_recording">
+        <item>@string/NULL</item>
+        <item>@string/start_recording</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_stop_recording">
+        <item>@string/NULL</item>
+        <item>@string/stop_recording</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_disconnect">
+        <item>@string/disconnect_device</item>
+        <item>@string/please_check_connection</item>
+        <item>@string/retry</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_disconnect_and_check_wifi_connect">
+        <item>@string/disconnect_device</item>
+        <item>@string/please_check_connection</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_opening_wifi">
+        <item>@string/NULL</item>
+        <item>@string/string_opening_wifi</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_scanning_dpb_around">
+        <item>@string/NULL</item>
+        <item>@string/string_scanning_dpb_around</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_get_list">
+        <item>@string/NULL</item>
+        <item>@string/getting_list</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_uploading">
+        <item>@string/NULL</item>
+        <item>@string/uploading</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_uploading_with_cancel">
+        <item>@string/NULL</item>
+        <item>@string/uploading</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_downloading">
+        <item>@string/downloading</item>
+        <item>@string/NULL</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_deleting">
+        <item>@string/string_deleting_file</item>
+        <item>@string/NULL</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_exit_app">
+        <item>@string/ask_exit_app</item>
+        <item>@string/confirm_exit_app</item>
+        <item>@string/yes</item>
+        <item>@string/no</item>
+    </string-array>
+
+    <string-array name="dialog_refresh">
+        <item>@string/ask_refresh</item>
+        <item>@string/confirm_refresh</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_delete">
+        <item>@string/ask_delete</item>
+        <item>@string/NULL</item>
+        <item>@string/yes</item>
+        <item>@string/no</item>
+    </string-array>
+
+    <string-array name="dialog_download">
+        <item>@string/ask_download</item>
+        <item>@string/NULL</item>
+        <item>@string/yes</item>
+        <item>@string/no</item>
+    </string-array>
+
+    <string-array name="dialog_browse_info">
+        <item>@string/information</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_resolution">
+        <item>@string/resolution</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_buffer_length">
+        <item>@string/settings_entry_buffer_length</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_video_length">
+        <item>@string/video_length</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_edit_name">
+        <item>@string/video_label</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_date_time">
+        <item>@string/date_time</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_edit_wifi">
+        <item>@string/wifi</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_edit_wifi_password">
+        <item>@string/wifi_pass</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_enter_wifi_ssid_pass">
+        <item>@string/string_please_enter_wifi_ssid_and_password</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_enter_wifi_pass">
+        <item>@string/string_please_enter_wifi_password</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_light_frequency">
+        <item>@string/light_frequency</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_wifi_band">
+        <item>@string/wifi_band</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_format_sdcard">
+        <item>@string/ask_format_sdcard</item>
+        <item>@string/confirm_format_sdcard</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_upgrade_firmware">
+        <item>@string/string_ask_upgrade_firmware_and_show_cur_ver</item>
+        <item>@string/confirm_upgrade_firmware</item>
+        <item>@string/string_upgrade</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_sync_time">
+        <item>@string/ask_sync_time</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_update_wifi_ssid_pass">
+        <item>@string/string_please_update_wifi_ssid_pass</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_update_new_pass">
+        <item>@string/string_update_new_pass</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_check_gps_enable">
+        <item>@string/string_gps_disable</item>
+        <item>@string/string_check_gps</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_fast_pair">
+        <item>@string/string_set_default_device_title</item>
+        <item>@string/string_set_default_device_detail</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_upgrading_firmware">
+        <item>@string/NULL</item>
+        <item>@string/upgrading_firmware</item>
+        <item>@string/NULL</item>
+    </string-array>
+
+    <string-array name="dialog_upgraded_firmware">
+        <item>@string/upgraded_firmware</item>
+        <item>@string/NULL</item> <!-- firmware version here -->
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_instant_upgrade">
+        <item>@string/upgrade_firmware</item>
+        <item>@string/upgrade_firmware_available</item>
+        <item>@string/ok</item>
+        <item>@string/postpone</item>
+    </string-array>
+
+    <string-array name="dialog_update_database_with_network">
+        <item>@string/NULL</item>
+        <item>@string/string_whether_update_database</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_update_database_without_network">
+        <item>@string/NULL</item>
+        <item>@string/string_check_self_internet</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_update_database_from_firebase">
+        <item>@string/string_whether_update_database</item>
+        <item>@string/string_confirm_update_database_with_cloud</item>
+        <item>@string/yes</item>
+        <item>@string/msg_update_later</item>
+    </string-array>
+
+    <string-array name="dialog_download_path">
+        <item>@string/download_path</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_auto_record">
+        <item>@string/settings_entry_boot_and_rec</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_auto_ir">
+        <item>@string/infrared_led</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_edit_path">
+        <item>@string/select_a_folder</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+        <item>@string/parent</item>
+    </string-array>
+
+    <string-array name="dialog_settings_info">
+        <item>@string/information</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/firmware_version</item>
+        <item>@string/sdcard_capacity</item>
+        <item>@string/wifi_ssid</item>
+        <item>@string/wifi_pass</item>
+    </string-array>
+
+    <string-array name="dialog_not_support_bluetooth">
+        <item>@string/NULL</item>
+        <item>@string/msg_ble_not_supported</item>
+        <item>@string/NULL</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_warning_low_battery_to_disconnect_wifi">
+        <item>@string/msg_battery_is_low</item>
+        <item>@string/msg_please_turn_off_dpb_wifi</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_warning_low_battery">
+        <item>@string/msg_battery_is_low</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_exhausted_battery">
+        <item>@string/msg_battery_is_exhausted</item>
+        <item>@string/msg_disconnect_ble_device</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_exhausted_battery_wifi_disconnect">
+        <item>@string/title_battery_is_exhausted_wifi_disconnect</item>
+        <item>@string/battery_is_low</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_exhausted_storage">
+        <item>@string/title_memory_is_exhausted</item>
+        <item>@string/msg_disconnect_ble_device</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_exhausted_storage_no_liveview">
+        <item>@string/title_memory_is_exhausted_no_liveview</item>
+        <item>@string/msg_memory_is_exhausted_no_liveview</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_exhausted_storage_auto_shutdown">
+        <item>@string/title_memory_is_exhausted_auto_shutdown</item>
+        <item>@string/msg_memory_is_exhausted_auto_shutdown</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <!--    <string-array name="dialog_google_play_services">-->
+    <!--        <item >@string/common_google_play_services_update_title</item>-->
+    <!--        <item ></item>-->
+    <!--        <item >@string/common_google_play_services_update_button</item>-->
+    <!--        <item >@string/cancel</item>-->
+    <!--    </string-array>-->
+
+    <string-array name="dialog_install_android_system_web_view">
+        <item>@string/dialog_install_android_system_web_view</item>
+        <item></item>
+        <item>@string/apply</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_update_android_system_web_view">
+        <item>@string/dialog_update_android_system_web_view</item>
+        <item></item>
+        <item>@string/apply</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_device_not_found">
+        <item>@string/NULL</item>
+        <item>@string/msg_device_not_found</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_connecting">
+        <item>@string/NULL</item>
+        <item>@string/connecting_device</item>
+    </string-array>
+
+    <string-array name="dialog_saving_file">
+        <item>@string/NULL</item>
+        <item>@string/string_saving_file</item>
+    </string-array>
+
+    <string-array name="dialog_ble_reconnect">
+        <item>@string/disconnect_device</item>
+        <item>@string/NULL</item>
+        <item>@string/retry</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_make_sure_wifi_connect">
+        <item>@string/please_make_sure_dpb_wifi_connect</item>
+        <item>@string/NULL</item>
+        <item>@string/yes</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_check_wifi_connect">
+        <item>@string/string_ask_upgrade_firmware_and_show_cur_ver</item>
+        <item>@string/please_make_sure_dpb_wifi_connect</item>
+        <item>@string/yes</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_retry_get_list">
+        <item>@string/get_list_failed</item>
+        <item>@string/NULL</item>
+        <item>@string/retry</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_power_on_dpb_device">
+        <item>@string/string_power_on_device</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_configuration_work_after_next_reboot">
+        <item>@string/string_config_work_after_next_reboot</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_beyond_maximum_number_device">
+        <item>@string/string_maximum_number_of_devices_reached_please_remove_some_devices</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string-array name="dialog_switch_wifi_band">
+        <item>@string/title_switch_wifi_band</item>
+        <item>@string/ask_switch_wifi_band</item>
+        <item>@string/yes</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_remove_device">
+        <item>@string/ask_delete</item>
+        <item>@string/NULL</item>
+        <item>@string/delete</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <string-array name="dialog_not_supported_pid">
+        <item>@string/NULL</item>
+        <item>@string/not_supported_pid_title</item>
+        <item>@string/not_supported_pid_store</item>
+        <item>@string/not_supported_pid_feedback</item>
+        <item>@string/drawer_feedback</item>
+    </string-array>
+
+    <string-array name="permission_scoped_access">
+        <item>@string/dialog_request_write_permission</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+        <item>@string/cancel</item>
+    </string-array>
+
+    <plurals name="unit_hours">
+        <item quantity="zero">@string/hour</item>
+        <item quantity="one">@string/hour</item>
+        <item quantity="other">@string/hours</item>
+    </plurals>
+
+    <plurals name="unit_minutes">
+        <item quantity="zero">@string/minute</item>
+        <item quantity="one">@string/minute</item>
+        <item quantity="other">@string/minutes</item>
+    </plurals>
+
+    <plurals name="unit_seconds">
+        <item quantity="zero">@string/second</item>
+        <item quantity="one">@string/second</item>
+        <item quantity="other">@string/seconds</item>
+    </plurals>
+
+    <string-array name="resolutions_dpb20">
+        <item>1080P</item>
+        <item>720P</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb30">
+        <item>1080P</item>
+        <item>720P</item>
+        <item>480P</item>
+    </string-array>
+
+    <string-array name="available_resolutions_dpb5031">
+        <item>1080P \n60FPS</item>
+        <item>1080P \n30FPS</item>
+        <item>720P \n30FPS</item>
+        <item>480P \n30FPS</item>
+    </string-array>
+
+    <string-array name="available_resolutions_dpb5032">
+        <item>1080P \n60FPS</item>
+        <item>1080P \n30FPS</item>
+        <item>720P \n30FPS</item>
+        <item>480P \n30FPS</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb5031">
+        <item>1080P \n60FPS</item>
+        <item>1080P \n30FPS</item>
+        <item>720P \n60FPS</item>
+        <!--Hide-->
+        <item>720P \n30FPS</item>
+        <item>480P \n30FPS</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb5032">
+        <item>1080P \n60FPS</item>
+        <item>1080P \n30FPS</item>
+        <item>720P \n60FPS</item>
+        <!--Hide-->
+        <item>720P \n30FPS</item>
+        <item>480P \n30FPS</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb52">
+        <item>1080P</item>
+        <item>720P</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb60">
+        <item>1080P</item>
+        <item>720P</item>
+        <item>480P</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb5051">
+        <item>1080P</item>
+        <item>720P</item>
+        <item>480P</item>
+    </string-array>
+
+    <string-array name="resolutions_dpb5052">
+        <item>1080P</item>
+        <item>720P</item>
+        <item>480P</item>
+    </string-array>
+
+    <string-array name="video_length">
+        <item>@string/three_minutes</item>
+        <item>@string/five_minutes</item>
+        <item>@string/ten_minutes</item>
+    </string-array>
+
+    <string-array name="buffer_length">
+        <item>30s</item>
+        <item>60s</item>
+        <item>90s</item>
+        <item>120s</item>
+    </string-array>
+
+    <string-array name="auto_record">
+        <item>@string/string_buffering_mode</item>
+        <item>@string/string_recording_mode</item>
+    </string-array>
+
+    <string-array name="auto_ir">
+        <item>@string/manual</item>
+        <item>@string/auto</item>
+    </string-array>
+
+    <string-array name="time_lapse">
+        <item>@string/string_off</item>
+        <item>@string/second5</item>
+        <item>@string/min1</item>
+        <item>@string/min5</item>
+        <item>@string/min10</item>
+        <item>@string/min60</item>
+    </string-array>
+
+    <string-array name="light_frequency">
+        <item>@string/string_50hz</item>
+        <item>@string/string_60hz</item>
+    </string-array>
+
+    <string-array name="wifi_band">
+        <item>@string/string_5G</item>
+        <item>@string/string_2_4G</item>
+    </string-array>
+
+    <string-array name="date_time">
+        <item>@string/string_y_m_d</item>
+        <item>@string/string_m_d_y</item>
+        <item>@string/string_d_m_y</item>
+        <item>@string/string_24hr</item>
+        <item>@string/string_am_pm</item>
+    </string-array>
+
+    <string-array name="dialog_about">
+        <item>@string/version_app</item>
+        <item>@string/framework_end_user_license</item>
+        <item>@string/oss</item>
+    </string-array>
+
+    <string name="connect_from_system_wifi_setting">Use your phone\'s Wi-Fi settings for a more stable connection.
+    </string>
+    <string name="recording">Recording…</string>
+    <string name="buffering">Buffering…</string>
+
+    <string name="please_connect_to_ssid">Please connect to %1$s</string>
+    <!--Need formal translation for others-->
+    <string name="default_password">Default password: %1$s</string>
+
+    <string name="sdcard">SD Card</string>
+    <string name="internal_storage">Internal storage</string>
+    <!--Need formal translation-->
+    <string name="msg_new_folder">New Folder</string>
+    <string name="untitled_folder">Untitled Folder</string>
+    <string name="toast_invalid_name">Incorrect characters</string>
+    <string name="duplicate_name">Duplicate name</string>
+    <string name="dialog_request_write_permission">Select the SD card\'s root folder and grant access.</string>
+    <string name="new_folder_name">Name</string>
+
+    <string name="second5">5 s</string>
+    <string name="min1">1 min</string>
+    <string name="min5">5 min</string>
+    <string name="min10">10 min</string>
+    <string name="min60">60 min</string>
+
+    <string name="not_supported_pid_title">Please update your App or contact us.</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">Feedback</string>
+
+    <string name="update_webview">Please update "Android System WebView"</string>
+
+    <string-array name="feedback_category_items">
+        <item>@string/feedback_wifi_problem_category</item>
+        <item>@string/feedback_live_view_category</item>
+        <item>@string/feedback_browse_file_category</item>
+        <item>@string/feedback_device_settings_category</item>
+        <item>@string/feedback_others_issues_category</item>
+    </string-array>
+
+    <string-array name="feedback_feature_items_for_live_view">
+        <item>@string/feedback_live_view_black_screen</item>
+        <item>@string/feedback_others</item>
+    </string-array>
+
+    <string-array name="feedback_feature_items_for_browse_file">
+        <item>@string/feedback_browse_file_no_files</item>
+        <item>@string/feedback_browse_file_playback_issue</item>
+        <item>@string/feedback_browse_file_download_issue</item>
+        <item>@string/feedback_browse_file_share_file</item>
+        <item>@string/feedback_others</item>
+    </string-array>
+
+    <string-array name="feedback_feature_items_for_device_settings">
+        <item>@string/feedback_device_settings_unable_to_store_settings</item>
+        <item>@string/feedback_device_settings_firmware_upgrade</item>
+        <item>@string/feedback_device_settings_date_time_issues</item>
+        <item>@string/feedback_others</item>
+    </string-array>
+
+    <string-array name="feedback_feature_items_for_others_issues">
+        <item>@string/feedback_others_issues_memory_card</item>
+        <item>@string/feedback_others_issues_file_issues</item>
+        <item>@string/feedback_others_issues_battery_issues</item>
+        <item>@string/feedback_others_issues_unable_to_power_on_off</item>
+        <item>@string/feedback_others_issues_image_quality</item>
+        <item>@string/feedback_others</item>
+    </string-array>
+
+    <string-array name="feedback_feature_items_for_wifi_problem">
+        <item>@string/feedback_wifi_problem_can_not_find_wifi</item>
+        <item>@string/feedback_wifi_problem_unable_to_make_connection</item>
+        <item>@string/feedback_others</item>
+    </string-array>
+
+    <string-array name="dialog_vpn_warning">
+        <item>@string/NULL</item>
+        <item>@string/vpn_warning</item>
+        <item>@string/NULL</item>
+        <item>@string/ok</item>
+    </string-array>
+
+    <string name="feedback_wifi_problem_category">Wi-Fi Problems</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">Can\'t find Wi-Fi</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">Unable to connect</string>
+
+    <string name="feedback_live_view_category">Live View</string>
+    <string name="feedback_live_view_black_screen">Black screen</string>
+
+    <string name="feedback_browse_file_category">File browser</string>
+    <string name="feedback_browse_file_no_files">No files</string>
+    <string name="feedback_browse_file_playback_issue">Playback issue</string>
+    <string name="feedback_browse_file_download_issue">Download issue</string>
+    <string name="feedback_browse_file_share_file">File sharing</string>
+
+    <string name="feedback_device_settings_category">Device Settings</string>
+    <string name="feedback_device_settings_unable_to_store_settings">Unable to save settings</string>
+    <string name="feedback_device_settings_firmware_upgrade">Firmware upgrade</string>
+    <string name="feedback_device_settings_date_time_issues">Date/Time issues</string>??
+
+    <string name="feedback_others_issues_category">Others issues</string>
+    <string name="feedback_others_issues_memory_card">Memory card</string>??
+    <string name="feedback_others_issues_file_issues">File issues</string>
+    <string name="feedback_others_issues_battery_issues">Battery issues</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">Unable to power on/off</string>
+    <string name="feedback_others_issues_image_quality">Image quality</string>??
+
+    <string name="feedback_others">Others</string>
+
+    <string name="feedback_title_category">Category</string>
+    <string name="feedback_title_features">Features</string>
+    <string name="feedback_title_sn" translatable="false">S/N</string>
+
+    <string name="driveprobody_model">DrivePro Body Model</string>
+
+    <string name="framework_welcome_title">Welcome to DrivePro Body</string>
+    <string name="framework_welcome_content">"To continue, you must agree to our &lt;a href="">End-User License
+        Agreement&lt;/a>."</string>
+
+    <string name="vpn_warning">If you are using a VPN, please turn it off and reconnect.</string>
+    <string name="upgrade_fw_by_toolbox">Firmware upgrade failed, please update your body camera using DrivePro Body
+        Toolbox.</string>
+
+    <string name="upgrade_epo_success">EPO update success</string>
+    <string name="upgrade_epo_fail">EPO update failed</string>
+
+    <string name="turnoffcellular">Turn off mobile data, then connect to the DrivePro Body via Wi-Fi.</string>
+
+    <string name="wifi_tutorial_power_on">1. Power on the DrivePro™ Body</string>
+    <string name="wifi_tutorial_open_wifi">2. Press and hold the button to turn on the Wi-Fi function. LED color shall
+        turn blue.</string>
+
+    <string name="please_enable_bluetooth">Please enable Bluetooth</string>
+    <!--Need formal translation-->
+
+    <string name="fw_upgrade_low_battery_level">Ensure your DrivePro Body is at least 50% charged or connected to power.
+    </string>
+
+    <string name="rename_file">Rename</string>
+    <string name="location_history">Location History</string>
+    <string name="location_history_datetime">Last Connection:</string>
+
+    <string name="sync_gps_dialog_title">GPS Sync</string>
+    <string name="sync_gps_dialog_content">Enabling GPS Sync will share your mobile device\'s location with DrivePro
+        Body via Bluetooth.</string>
+    <string name="sync_gps_dialog_not_show_again">Don\'t show again</string>
+    <string name="sync_gps_dialog_enable">Enable</string>
+
+    <string name="wearos_hint">Watch connected. Use the Wearable App to check DrivePro Body status and quick settings.
+    </string>
+    <string name="wearos_support">Only supports DrivePro Body 30/40/60/70.</string>
+    <string name="wearos_open">Open Wearable App</string>
+</resources>

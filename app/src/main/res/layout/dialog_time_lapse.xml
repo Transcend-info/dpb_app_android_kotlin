@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <!-- 間隔選擇 -->
+        <TextView
+            android:text="縮時攝影間隔"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btn_time_lapse"
+            android:text="@string/close"
+            android:layout_marginEnd="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            />
+    <LinearLayout
+        android:id="@+id/layout_time_week_group"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <!-- 時間選擇區 -->
+        <TextView
+            android:text="時間區間"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <TextView
+                    android:text=""
+                    android:textSize="12sp"
+                    android:visibility="invisible"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btn_start_time"
+                android:text="開始時間"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical" />
+
+            <!-- ✅ 新增：右側 TextView + Button -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <TextView
+                    android:id="@+id/tv_end_time_hint"
+                    android:text="次日"
+                    android:textColor="@color/textColor"
+                    android:textSize="12sp"
+                    android:visibility="invisible"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btn_end_time"
+                    android:text="結束時間"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- 星期複選 -->
+        <TextView
+            android:text="星期(請至少選擇一天)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_days"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="false"
+            app:selectionRequired="false"
+            app:chipSpacing="6dp">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_sun"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="日"
+                android:textColor="@color/clip_text_gray"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_mon"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="一"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:textColor="@color/clip_text_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_tue"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="二"
+                android:textColor="@color/clip_text_gray"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_wed"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="三"
+                android:textColor="@color/clip_text_gray"
+
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_thu"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="四"
+                android:textColor="@color/clip_text_gray"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_fri"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="五"
+                android:textColor="@color/clip_text_gray"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_sat"
+                style="@style/Widget.MaterialComponents.Chip.Filter"
+                android:text="六"
+                android:textColor="@color/clip_text_gray"
+                app:chipBackgroundColor="@color/clip_gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:checkable="false"/>
+
+
+        </com.google.android.material.chip.ChipGroup>
+    </LinearLayout>
+    </LinearLayout>
+</ScrollView>

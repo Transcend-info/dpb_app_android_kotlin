@@ -1,0 +1,58 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content" android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_dialog_rounded">
+
+    <TextView
+        android:id="@+id/tv_help1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/wearos_hint"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingBottom="8dp"/>
+    <TextView
+        android:id="@+id/tv_help2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/wearos_support"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/gray"
+        android:gravity="center"
+        android:paddingBottom="8dp"/>
+    <ImageView
+        android:id="@+id/iv_help"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/zero"
+        android:layout_marginBottom="8dp"
+        android:layout_weight="4"
+        android:gravity="center"
+        android:src="@drawable/ic_pairing_instructions_blue" />
+
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="300dp"
+        android:layout_height="400dp"
+
+        />
+    <Button
+        android:id="@+id/openWatchAppButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/wearos_open"
+        android:layout_marginTop="8dp"
+        android:textColor="@android:color/white"/>
+    <Button
+        android:id="@+id/closeButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="OK"
+        android:backgroundTint="@color/multi_device_list_item_background"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

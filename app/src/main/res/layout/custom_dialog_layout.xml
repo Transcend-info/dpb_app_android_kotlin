@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 標題 -->
+    <TextView
+        android:id="@+id/dialog_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/storage_full"
+        android:textAppearance="?attr/textAppearanceHeadline6"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <!-- 內容 -->
+    <TextView
+        android:id="@+id/dialog_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/storage_full_note"
+        android:textAppearance="?attr/textAppearanceBody2"
+        android:paddingBottom="16dp" />
+
+    <!-- 按鈕區域 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btn_open_loop_rec"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginRight="18dp"
+            android:layout_weight="1"
+            android:textSize="14sp"
+            android:text="@string/open_loop" />
+        <Button
+            android:id="@+id/btn_goto_browser"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:textSize="14sp"
+            android:text="@string/browser" />
+    </LinearLayout>
+</LinearLayout>

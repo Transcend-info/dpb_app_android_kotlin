@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:padding="6dp"
+    app:cardBackgroundColor="@color/cardBackground"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="6dp" >
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="100dp" >
+        <ImageView
+            android:id="@+id/iv_device_model"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="0.6" />
+
+        <RelativeLayout
+            android:id="@+id/view_info"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="7" >
+            <TextView
+                android:id="@+id/tv_ssid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:textStyle="bold"
+                android:textSize="18dp"
+                android:textColor="@color/c_02" />
+            <TextView
+                android:id="@+id/tv_connected"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_ssid"
+                android:text="@string/status_connected"
+                android:textSize="16dp"
+                android:textColor="#007AFF"
+                android:visibility="gone" />
+        </RelativeLayout >
+
+        <LinearLayout
+            android:id="@+id/view_remove"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1.5"
+            android:gravity="end" >
+            <RelativeLayout
+                android:id="@+id/iv_tag_layout"
+                android:layout_width="match_parent"
+                android:layout_height="50dp" >
+
+                <ImageView
+                    android:id="@+id/iv_tag"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginEnd="7dp"
+                    android:src="@drawable/ic_dpb_connected" />
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@+id/iv_tag_layout2"
+                android:layout_width="match_parent"
+                android:visibility="gone"
+                android:layout_height="50dp" >
+                <ImageView
+                    android:id="@+id/iv_radiowaves"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/radiowaves"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="7dp"
+                    android:layout_marginBottom="7dp"/>
+
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

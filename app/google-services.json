@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "504137237538",
+    "firebase_url": "https://shaped-glazing-231703.firebaseio.com",
+    "project_id": "shaped-glazing-231703",
+    "storage_bucket": "shaped-glazing-231703.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504137237538:android:57c6eaa8b638cb26",
+        "android_client_info": {
+          "package_name": "com.transcend.bcr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "504137237538-73iv86h0s115n1af1630uijmfc68vl24.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtTF_FrtNfZ1qbQV6XnrnqPMouRjZVFeE"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

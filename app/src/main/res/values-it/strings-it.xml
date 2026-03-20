@@ -1,0 +1,482 @@
+<resources>
+    <string name="browser">Sfoglia</string>
+    <string name="settings">Impostazioni</string>
+    <string name="playback">Riproduzione</string>
+    <string name="about">Circa</string>
+    <string name="storage">Memoria</string>
+    <string name="delete">Elimina</string>
+    <string name="information">Informazioni</string>
+    <string name="upload">Caricare</string>
+    <string name="share">Condividi</string>
+    <string name="download">Scarica</string>
+    <string name="open_in">Open-in</string>
+    <string name="video">Video</string>
+    <string name="resolution">Risoluzione</string>
+    <string name="video_length">Durata Video</string>
+    <string name="video_stamp">Segnale Video</string>
+    <string name="video_label">Etichetta Video</string>
+    <string name="video_loop">Registrazione loop</string>
+    <string name="video_looping">Registrazione in Loop</string>
+    <string name="device">Dispositivo</string>
+    <string name="microphone">Microfono</string>
+    <string name="date_time">Data / Ora</string>
+    <string name="wifi_band">Canale Wi-Fi</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="system">System</string>
+    <string name="format_sdcard">Formatta Scheda</string>
+    <string name="synctime">Tempo Sincronizzato</string>
+    <string name="upgrade_firmware">Aggiorna il Firmware</string>
+    <string name="download_path">Scarica in</string>
+    <string name="terms_of_use">Termini di Utilizzo</string>
+    <string name="firmware_version">Versione Firmware</string>
+    <string name="free_space">Spazio Disponibile</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi Password</string>
+    <string name="light_frequency">Frequenza Chiara</string>
+    <string name="ssid">SSID</string>
+    <string name="pass">Password</string>
+    <string name="warning">Attenzione</string>
+
+    <string name="title_photo">Foto</string>
+    <string name="title_emr_video">Emergenza</string>
+    <string name="title_audio">Registrazione audio</string>
+
+    <string name="today">Oggi</string>
+    <string name="yesterday">Ieri</string>
+
+    <string name="hr">h</string>
+    <string name="hour">%1$d Ora</string>
+    <string name="hours">%1$d Ore</string>
+    <string name="min">min</string>
+    <string name="minute">%1$d Minuto</string>
+    <string name="minutes">%1$d Minuti</string>
+    <string name="second">%1$d Secondo</string>
+    <string name="seconds">%1$d Secondi</string>
+
+    <string name="monday">Lunedì</string>
+    <string name="tuesday">Martedì</string>
+    <string name="wednesday">Mercoledì</string>
+    <string name="thursday">Giovedì</string>
+    <string name="friday">Venerdì</string>
+    <string name="saturday">Sabato</string>
+    <string name="sunday">Domenica</string>
+
+    <string name="ok">OK</string>
+    <string name="apply">Applica</string>
+    <string name="cancel">Cancella</string>
+    <string name="edit">Modifica</string>
+    <string name="back">Indietro</string>
+    <string name="parent">Indietro</string>
+    <string name="yes">Si</string>
+    <string name="no">No</string>
+    <string name="show">Mostra</string>
+    <string name="hide">Nascondi</string>
+    <string name="never">Mai</string>
+    <string name="enable">Attivare</string>
+    <string name="disable">Disattivare</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="retry">Riprovare</string>
+    <string name="ignore">Ignora</string>
+    <string name="postpone">Posticipare</string>
+
+    <string name="local">Locale</string>
+    <string name="remote">Remota</string>
+
+    <string name="power_saving_mode_1080P">1080P 30FPS (Risparmio energetico)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (Risparmio energetico)</string>
+    <string name="auto_mode_note1">È supportato solo il formato 1440P 30FPS</string>
+    <string name="auto_mode_note2">La modalità Automatica attiva automaticamente la stabilizzazione dell\'immagine o l\'HDR in base al movimento della scena.</string>
+    <string name="auto_mode_setting">Questa impostazione non può essere regolata quando la modalità Automatica è attiva.</string>
+    <string name="auto_mode">Modalità Automatica</string>
+
+    <string name="high">Alto</string>
+    <string name="medium">Medio</string>
+    <string name="low">Basso</string>
+
+    <string name="ten_seconds">10\nSecondi</string>
+    <string name="thirty_seconds">30\nSecondi</string>
+
+    <string name="one_minute">1\nMinuto</string>
+    <string name="three_minutes">3\nMinuti</string>
+    <string name="five_minutes">5\nMinuti</string>
+    <string name="ten_minutes">10\nMinuti</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string>
+    <string name="dimension_medium">1080P\n+\n720P</string>
+    <string name="dimension_low">720P\n+\n720P</string>
+
+    <string name="sdcard_used">Utente </string>
+    <string name="sdcard_available">Spazio Disponibile&#160;</string>
+    <string name="sdcard_capacity">Capacità Scheda&#160;</string>
+    <string name="sdcard_remove">La scheda non è collegata</string>
+    <string name="sdcard_error">Carta errore</string>
+    <string name="no_sdcard">Nessuna scheda inserita</string>
+
+    <string name="please_wait">Attendere prego…</string>
+    <string name="please_check_connection">Si prega di ricontrollare la propria connessione wi-fi</string>
+    <string name="disconnect_device">Impossibile connettersi al dispositivo!</string>
+    <string name="connecting_device">Connessione al dispositivo…</string>
+    <string name="sync_with_phone">Sinc. Telefono…</string>
+    <string name="getting_list">Livello Lista…</string>
+    <string name="uploading">Caricare…</string>
+    <string name="downloading">Scaricando…</string>
+    <string name="start_recording">Registrazione Iniziata…</string>
+    <string name="stop_recording">Registrazione Interrotta…</string>
+
+    <string name="limit_length_name">La lunghezza nome è compresa tra 1 e 32</string>
+    <string name="limit_length_ssid">La lunghezza SSID è compresa tra 1 e 32</string>
+    <string name="limit_length_pass">La password dovrà avere tra gli 8 e i 26 caratteri</string>
+
+    <string name="ask_exit_app">Uscire?</string>
+    <string name="ask_refresh">Desideri aggiornare?</string>
+    <string name="ask_delete">Sei sicuro di volerlo cancellare?</string>
+    <string name="ask_download">Scarica?</string>
+    <string name="ask_format_sdcard">Sei sicuro di voler formattare la scheda?</string>
+    <string name="ask_upgrade_firmware">Desideri aggiornare?</string>
+
+    <string name="confirm_exit_app">>Il dispositivo continuerà a registrare dopo l\'uscita dall\'App</string>
+    <string name="confirm_refresh">Tutte le registrazioni verranno ricaricate</string>
+    <string name="confirm_format_sdcard">Tutte le registrazioni verranno cancellate</string>
+    <string name="confirm_upgrade_firmware">Si prega di non spegnere il dispositivo durante l\'aggiornamento</string>
+
+    <string name="get_list_failed">Prendere la Lista Fallita</string>
+    <string name="get_list_canceled">Prendere la Lista Cancellata</string>
+
+    <string name="delete_done">Il file e\' stato cancellato</string>
+    <string name="delete_failed">Eliminazione fallita</string>
+    <string name="delete_canceled">Eliminazione cancellata</string>
+
+    <string name="upload_failed">Caricare fallito</string>
+    <string name="upload_canceled">Caricare cancellata</string>
+
+    <string name="download_failed">Scarica fallito</string>
+    <string name="download_canceled">Scarica cancellata</string>
+
+    <string name="settings_failed">Impostazione fallito</string>
+    <string name="settings_canceled">Impostazione cancellata</string>
+
+    <string name="format_sdcard_ok">Formattazione completata</string>
+    <string name="format_sdcard_failed">Impossibile formattare la scheda</string>
+    <string name="format_sdcard_canceled">Formattazione scheda cancellata</string>
+
+    <string name="upgrade_firmware_ok">Aggiornamento del firmware completato</string>
+    <string name="upgrade_firmware_failed">Aggiornamento del firmware non riuscito</string>
+    <string name="upgrade_firmware_canceled">Aggiornamento del firmware cancellato</string>
+    <string name="upgrade_firmware_available">È disponibile l\'ultima versione %1$s</string>
+    <string name="upgraded_firmware">La vostra DrivePro Body è aggiornata all\'ultima versione.</string>
+    <string name="upgrading_firmware">Aggiornamento firmware…</string>
+
+    <string name="epo_download_description_title">Aggiornare la DrivePro Body con i file EPO più recenti per migliorare il tempo di ricezione del segnale GPS.</string>
+    <string name="epo_upgrade_description_title">Caricare i file EPO più recenti alla DrivePro Body.</string>
+    <string name="epo_upgrade_description_content">I file Extended Prediction Orbit (EPO) permettono alla DrivePro Body di prevedere la localizzazione del satellite GPS, accellerando il posizionamento.</string>
+    <string name="epo_upgrade_title">Upload File EPO</string>
+    <string name="epo_download_title">Scarica i file EPO più recenti</string>
+
+    <string name="empty_list">Lista vuota</string>
+    <string name="select_a_folder">Selezionare una cartella</string>
+    <string name="use_default">Valore di Deafult</string>
+    <string name="not_enough_space">Lo spazio non è sufficiente!</string>
+
+    <string name="battery_is_charging">Batteria in carica…</string>
+    <string name="battery_is_exhausted">Batteria è esaurita…</string>
+    <string name="battery_is_low">La batteria della DrivePro Body è bassa.</string>
+    <string name="battery_is_exhausted_and_disconnect">@string/battery_is_low</string>
+
+    <string name="please_turn_off_dpb_wifi">Si prega di spegnere la connessione Wi-Fi della DrivePro Body.</string>
+
+    <string name="memory_is_exhausted">Memoria è esaurito…</string>
+    <string name="memory_is_low">Memoria è bassa…</string>
+
+
+    <string name="snapshot">istantanea</string>
+    <string name="filter">filtro</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">Tieni premuto il pulsante fino a quando il dispositivo non lampeggia con luce blu</string>
+    <string name="press_and_hold_button">Tenere Premuto il Bottone</string>
+    <string name="press_and_hold_the_side_button">Tenete premuto il tasto sul lato della DrivePro Body.</string>
+    <string name="please_start_connection">Si prega di connettersi</string>
+
+    <string name="home">Home</string>
+    <string name="download_storage">Il mio spazio</string>
+    <string name="live_streaming">Live View</string>
+    <string name="help">Aiuto</string>
+    <string name="feedback">Feedback</string>
+
+    <string name="name">Nome</string>
+    <string name="email">Email</string>
+    <string name="region">Regione</string>
+    <string name="deviceinfo">Informazioni del dispositivo</string>
+    <string name="question">Informazioni del dispositivo</string>
+    <string name="required">Richiesto</string>
+    <string name="send">inviato</string>
+    <string name="checkbox_license">Ho letto, capito e accetto i \"Termini e condizioni d\’uso\" e la \"Politica di Privacy\" di Transcend.</string>
+    <string name="terms_of_use_notice">Termini e condizioni d\’uso</string>
+    <string name="privacy_policy">Politica di Privacy</string>
+
+    <string name="auto_connect">Prova l\'auto connessione</string>
+    <string name="make_sure_internet">Assicurarsi di essere connessi ad internet</string>
+    <string name="make_sure_dpb_wifi_connect">Controllare la connessione Wi-Fi della DrivePro Body</string>
+    <string name="version_app">Versione della APP</string>
+    <string name="oss">Open Source Statement</string>
+
+    <string name="next">Segui</string>
+    <string name="select_your_camera">Seleziona la tua videocamera</string>
+    <string name="select_your_camera_wifi">Selezionate il network della DrivePro Body</string>
+    <string name="add_new_device">Aggiungi un nuovo dispositivo</string>
+    <string name="add_your_device_manually">Aggiungi il tuo dispositivo manualmente</string>
+    <string name="my_device">Il mio dispositivo</string>
+    <string name="power_on_device">Alimentatore sul dispositivo</string>
+    <string name="config_work_after_next_reboot">Le impostazioni si aggiorneranno dopo il prossimo riavvio</string>
+    <string name="press_btn_to_pair_device">Tieni premuto il pulsante fino a quando il dispositivo emette un segnale acustico</string>
+
+    <string name="connect">Si prega di connettersi</string> 
+     <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string> 
+     <string name="copyright_lower_line">All rights reserved.</string> 
+     <string name="date">Data</string> 
+     <string name="done">Fatto</string>
+
+    <string name="buffered_video_length">Lunghezza Video Buffered</string>
+    <string name="image_stabilization">Stabilizzazione dell\'immagine</string>
+    <string name="default_recording_mode">Modalita\' di registrazione di default</string>
+
+    <string name="infrared_led">Led ad infrarossi</string> 
+     <string name="watermark">Watermark</string> 
+     <string name="stealth_mode">Modalita\' nascosta</string>
+
+    <string name="photo">Foto</string>
+     <string name="please_check_internet">Si prega di controllare la connessione internet</string>
+     <string name="str24hr">24HR</string>
+     <string name="str50hz">50 Hz</string>
+     <string name="str60hz">60 Hz</string>
+
+    <string name="all">Tutti</string>
+     <string name="am_pm">AM/PM</string>
+     <string name="auto">Automatico</string>
+     <string name="close">Chiudi</string>
+     <string name="complete">Il backup e\' stato completato</string>
+     <string name="confirm">Conferma</string>
+
+    <string name="date_format">Formato della data</string>
+     <string name="device_settings">Impostazioni del dispositivo</string>
+     <string name="d_m_y">D/M/Y</string>
+     <string name="fhd">FHD</string>
+     <string name="hd">HD</string>
+     <string name="license">Licenza</string>
+
+    <string name="manual">Manuale</string>
+     <string name="m_d_y">M/D/Y</string>
+     <string name="mins">minuti</string>
+     <string name="success">Completato</string>
+     <string name="time_format">Formato dell\'ora</string>
+     <string name="version">Versione</string>
+     <string name="video_settings">Impostazioni Video</string>
+     <string name="y_m_d">Y/M/D</string>
+
+    <string name="time_stamp">Icona dell\'ora</string>
+     <string name="msg_thanks">La ringraziamo per il suo feedback</string>
+     <string name="msg_send_email_later">Errore nel network, il feedback verra\' spedito successivamente via mail</string> 
+    <string name="scan">Scannerizza</string> 
+    <string name="ble_not_supported">Il tuo dispositivo non supporta il Low Energy Bluetooth</string>
+
+    <string name="led_indicator">Indicatore Led</string>
+     <string name="buzzer">Buzzer</string>
+     <string name="ble_device_name">Nome del dispositivo bluetooth</string>
+     <string name="gps_data">Dati GPS</string>
+     <string name="scan_ble_device">Connetti al bluetooth</string>
+     <string name="battery">Batteria</string>
+     <string name="seconds_text">Secondi</string>
+
+    <string name="connecting">Connettendo...</string>
+     <string name="pairing_your_camera">Connettendosi alla tua videocamera</string>
+    <string name="connecting_your_camera">Connettiti con la DrivePro Body</string>
+     <string name="please_connect_to_wifi_ssid">Si prega di connettersi al DrivePro Body WiFi</string>
+     <string name="buffering_mode">Madalita\' buffering</string>
+     <string name="recording_mode">Modalita\' di registrazione</string>
+
+    <string name="wifi_ssid_connected">Il Wi-Fi SSID XXX e\' stato connesso</string>
+     <string name="invalid_mail_address">L\'indirizzo email non e\' valido</string>
+     <string name="disconnect_ble_device">Disconnettere il bluetooth</string>
+     <string name="ble_device_disconnected">Il bluetooth e\' stato disconnesso</string>
+     <string name="connected_to_pc">Connesso al computer</string>
+
+    <string name="invalid_email">indirizzo e-mail non valido</string>
+    <string name="invalid_message">La sezione commenti non può essere lasciata vuota</string>
+    <string name="invalid_name">Nome non valido</string>
+
+    <string name="opening_wifi">Abilitazione Wi-Fi…</string>
+    <string name="scanning_dpb_around">In cerca di un dispositivo BodyPro Drive</string>
+
+    <string name="gps_disable">Il GPS deve essere abilitato!</string>
+    <string name="check_gps">Si prega di verificare che il servizio GPS sia attivo</string>
+    <string name="saving_file">Salvando</string>
+
+    <string name="file_exist">Questo file esiste già</string>
+
+    <string name="deleting_file">In cancellazione</string>
+
+     <string name="download_done">Download completato</string> 
+
+    <string name="ask_sync_time">Sincronizza l\'ora del dispositivo con il mio telefono</string>
+    <string name="ask_upgrade_firmware_and_show_cur_ver">Si sta utilizzando la versione% 1 $ s. Si vuole aggiornarla ora?</string>
+
+    <string name="upgrade">Aggiornamento</string>
+
+    <string name="please_update_wifi_ssid_pass">Si prega di aggiornare la rete Wi-Fi SSID e la password</string>
+    <string name="update_new_pass">Usare una nuova password?</string>
+    <string name="set_default_device_title">Imposta come predefinito</string>
+    <string name="set_default_device_detail">Il dispositivo di default sarà connesso automaticamente dopo aver lanciato l\'applicazione.</string>
+
+    <string name="check_self_internet">Si prega di verificare la connessione Internet prima dell\'aggiornamento</string>
+
+    <string name="maximum_number_of_devices_reached_please_remove_some_devices">È stato raggiunto il numero massimo di dispositivi. Si prega di rimuovere alcuni dispositivi.</string>
+
+    <string name="please_enter_wifi_ssid_and_password">Per favore, inserisci Wi-Fi SSID e password</string>
+    <string name="please_enter_wifi_password">Inserisci la password del Wi-Fi\n(impostazione predefinita:%1$s)</string>
+
+    <string name="notification_enter_wifi_password_title">Inserisci la password del Wi-Fi</string>
+    <string name="notification_enter_wifi_password_content">impostazione predefinita:%1$s</string>
+
+    <string name="updating">In aggiornamento…</string>
+    <string name="update_failed">Aggiornamento non riuscito</string>
+    <string name="update_done">Aggiornamento completato</string>
+    <string name="update_later">Aggiornare dopo</string>
+
+    <string name="connected">Connesso</string>
+    <string name="status_connected">@string/connected</string>
+
+    <string name="update_database">Rinnovo del database</string>
+    <string name="update_database_date_time">Aggiornare la data</string>
+    <string name="whether_update_database">Ricevere l\'ultima versione?</string>
+    <string name="confirm_update_database_with_cloud">Non disconnettersi da Internet durante l\'aggiornamento</string>
+
+    <string name="return_to_the_drive_pro_body">3. Tornare alla DrivePro Body</string>
+    <string name="open_bluetooth_settings_menu">Tocca "Bluetooth" in "Impostazioni"</string>
+
+    <string name="not_now">Non ora</string>
+    <string name="more">Di Più</string>
+    <string name="firmware_update_slogan">Questo ultimo firmware ti offrirà un aggiornamento dell\'esperienza</string>
+    <string name="fw_remind_title">Notifiche</string>
+    <string name="fw_download_description_title">Informazioni sull\'aggiornamento</string>
+    <string name="fw_download_description_content">Scarica le informazioni più recenti ed il firmware della tua DrivePro Body.</string>
+    <string name="fw_download_remind_content">L\'utilizzo da parte degli Utenti del Wi-Fi durante il download degli aggiornamenti è raccomandato. Se desiderate utilizzare una connessione mobile, il download dei dati (incluso in roaming) potrebbe avere dei costi aggiuntivi. Se avete dei dubbi in merito, per favore contattate il vostro provider.</string>
+    <string name="fw_download_size_title">Dimensione del download</string>
+    <string name="fw_download_downloading">@string/downloading</string>
+    <string name="fw_download_button">Scarica</string>
+
+    <string name="fw_upgrade_version_title">@string/version</string>
+    <string name="fw_upgrade_info_title">Novità</string>
+    <string name="fw_upgrade_remind_content">La Connessione Mobile non è richiesta. Durante l\'aggiornamento del firmware della DrivePro Body, non spegnete la videocamera e non disconnettete il Wi-Fi.</string>
+    <string name="fw_upgrade_button">Aggiornare</string>
+    <string name="fw_upgrade_complete">Aggiornamento del firmware completato. Per favore, accendete la vostra DrivePro Body ed attivate di nuovo il Wi-Fi.</string>
+
+    <string name="msg_please_enable_wifi">Per favore accendete il Wi-Fi</string>
+    <string name="rate_dialog_title">Ti piace usare la DriveProBody?</string>
+    <string name="rate_dialog_ask_rate_title">Recensisci questa app sul Google Play Store!</string>
+    <string name="rate_dialog_store">Vota Ora!</string>
+    <string name="rate_dialog_later">Dopo</string>
+    <string name="settings_video_label_subtitle">Solo consentiti solo lettere e numeri.</string>
+
+    <string name="default_password">Password predefinita: %1$s</string><!--Need formal translation-->
+
+    <string name="recording">Registrazione…</string>
+    <string name="buffering">Buffering…</string><!--Need formal translation-->
+
+    <string name="auto_shutdown">La drivePro Body si spegnerà automaticamente</string>
+    <string name="battery_is_exhausted_wifi_disconnect">Il Wi-Fi della DrivePro Body verrà spento</string>
+    <string name="media_selected">%1$d selezionato</string>
+    <string name="select">Seleziona</string>
+    <string name="select_all">Seleziona tutto</string>
+    <string name="deselect_all">Deseleziona Tutto</string>
+
+    <string name="memory_is_exhausted_no_liveview">Streaming Liveview non disponibile.</string>
+    <string name="memory_is_exhausted_stop_recording">Archivio quasi pieno. La registrazione è stata interrotta.</string>
+    <string name="msg_memory_is_exhausted">Archivio quasi pieno.</string>
+
+    <string name="not_supported_pid_title">Per favore aggiornate la vostra App oppure contattateci</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">Feedback</string>
+
+    <string name="feedback_wifi_problem_category">Problematiche Wi-Fi</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">Impossibile trovare rete Wi-Fi</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">Impossibile connettersi</string>
+
+    <string name="feedback_live_view_category">Live View</string>
+    <string name="feedback_live_view_black_screen">Schermo nero</string>
+
+    <string name="feedback_browse_file_category">Sfoglia file</string>
+    <string name="feedback_browse_file_no_files">Nessun file</string>
+    <string name="feedback_browse_file_playback_issue">Problemi di playback</string>
+    <string name="feedback_browse_file_download_issue">Problemi di download</string>
+    <string name="feedback_browse_file_share_file">Condivisione file</string>
+
+    <string name="feedback_device_settings_category">Impostazioni del dispositivo</string>
+    <string name="feedback_device_settings_unable_to_store_settings">Impossibile salvare le impostazioni</string>
+    <string name="feedback_device_settings_firmware_upgrade">Aggiornamento firmware</string>
+    <string name="feedback_device_settings_date_time_issues">Problemi data/ora</string>
+
+    <string name="feedback_others_issues_category">Altre problematiche</string>
+    <string name="feedback_others_issues_memory_card">Scheda di memoria</string>
+    <string name="feedback_others_issues_file_issues">Problemi di file</string>
+    <string name="feedback_others_issues_battery_issues">Problemi di batteria</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">Impossibile accendere/spegnere</string>
+    <string name="feedback_others_issues_image_quality">Qualità dell\'immagine</string>
+
+    <string name="feedback_others">Altro</string>
+
+    <string name="driveprobody_model">>Modèle DrivePro Body</string>
+    <string name="feedback_title_category">Categoria</string>
+    <string name="feedback_title_features">Caratteristiche</string>
+
+    <string name="refresh">Aggiornare</string>
+    <string name="loading">In preparazione</string>
+
+    <string name="toast_not_support_share">Questo file non supporta la funzione Share</string>
+
+    <string name="msg_new_folder">Crea Nuova Cartella</string>
+    <string name="duplicate_name">Il nome e\' doppio</string>
+    <string name="untitled_folder">Cartella senza titolo</string>
+    <string name="toast_invalid_name">Carattere non corretto</string>
+    <string name="sdcard">Scheda SD</string>
+    <string name="new_folder_name">Nome</string>
+    <string name="dialog_request_write_permission">Per favore selezionate il livello più esterno della scheda SD e consentite l\\\'accesso.</string>
+    <string name="internal_storage">Locale</string>
+
+    <string name="framework_welcome_title">Benvenuti a DrivePro Body</string>
+    <string name="framework_welcome_content">"Per continuare, è necessario accettare il nostro &lt;a href="">Contratto di licenza utente&lt;/a>."</string>
+
+    <string name="connect_from_system_wifi_setting">Per assicurare una connessione Wi-Fi stabile, per favore effettuate la connessione dalle impostazioni Wi-Fi del vostro telefono.</string>
+    <string name="please_connect_to_ssid">Per favore connettete a %1$s</string>
+    <string name="to_reset_bluetooth">Per resettare la Bluetooth</string>
+    <string name="tap_bluetooth_in_settings">1. Clicca "Bluetooth" su "Impostazioni"</string>
+    <string name="forget_bluetooth_pairing_with_the_camera">2. Clicca sulla videocamera per dimenticare la connessione.</string>
+    <string name="vpn_warning">Se state utilizzando una VPN, per favore disconnettetevi e provate nuovamente.</string>
+
+    <string name="trim_video_mute">Volete rimuovere le tracce audio?</string>
+    <string name="trim_video_10s">10 Secondi</string>
+    <string name="trim_video_20s">20 Secondi</string>
+    <string name="trim_video_30s">30 Secondi</string>
+
+    <string name="turnoffcellular">Si prega di disattivare i dati mobili prima di effettuare una connessione Wi-Fi con DrivePro Body.</string>
+    <string name="upgrade_fw_by_toolbox">Aggiornamento del firmware non riuscito, aggiorna la fotocamera del corpo utilizzando DrivePro Body Toolbox.</string>
+    <string name="for_search_around_device_request_location_permission">Ricerca di dispositivi nelle vicinanze, per favore abilitate i permessi di localizzazione</string>
+
+    <string name="about_enduser">Contratto di licenza utente</string>
+
+    <string name="wifi_tutorial_power_on">1. Accendere la DrivePro™ Body</string>
+    <string name="wifi_tutorial_open_wifi">2. Tenere premuto il pulsante per accendere la funzione Wi-Fi. Il LED diventerà blu.</string>
+
+    <string name="please_enable_bluetooth">Si prega di abilitare il Bluetooth</string> <!--Need formal translation-->
+    <string name="framework_agree">Concordare</string> <!--Need formal translation-->
+
+    <string name="incorrect_password">La password non e\'corretta</string>
+    <string name="unlock_device">Sblocco dispotivo</string>
+    <string name="password_hint">8~16 caratteri senza spazio</string>
+
+    <string name="eis_note">Con la stabilizzazione basata sull\'accelerometro, le vibrazioni della fotocamera rilevate vengono corrette spostando l\'immagine nella direzione opposta, garantendo video più fluidi con meno sfocatura. Tuttavia, questo adattamento potrebbe influenzare la qualità dell\'immagine a causa del riposizionamento, dello zoom o del ritaglio.</string>
+    <string name="eis_support">Sono supportati solo 1440P/30FPS e 1080P/30FPS.</string>
+
+    <string name="wearos_hint">L\'orologio è connesso. Usa l\'app per smartwatch per visualizzare lo stato del DrivePro Body e accedere alle impostazioni rapide.</string>
+    <string name="wearos_support">Supporta solo DrivePro Body 40/70/30/60.</string>
+    <string name="wearos_open">Apri l\'app per smartwatch.</string>
+</resources>

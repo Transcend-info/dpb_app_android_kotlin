@@ -1,0 +1,581 @@
+<resources>
+    <string name="browser">瀏覽</string>
+    <string name="settings">設定</string>
+    <string name="playback">播放</string>
+    <string name="about">關於</string>
+    <string name="storage">儲存空間</string>
+    <string name="delete">刪除</string>
+    <string name="information">資訊</string>
+    <string name="upload">上傳</string>
+    <string name="download">下載</string>
+    <string name="open_in">遠端開啟</string>
+    <string name="video">影片</string>
+    <string name="resolution">解析度</string>
+    <string name="video_length">影片長度</string>
+    <string name="video_stamp">影片標記</string>
+    <string name="video_label">影片標籤</string>
+    <string name="video_loop">循環錄影</string>
+    <string name="device">裝置</string>
+    <string name="microphone">麥克風</string>
+    <string name="date_time">日期 / 時間</string>
+    <string name="wifi_band">Wi-Fi頻道</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="system">系統</string>
+    <string name="format_sdcard">格式化</string>
+    <string name="synctime">時間同步</string>
+    <string name="upgrade_firmware">韌體更新</string>
+    <string name="download_path">下載路徑</string>
+    <string name="terms_of_use">使用條款</string>
+    <string name="firmware_version">韌體版本</string>
+    <string name="free_space">可用空間</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi 密碼</string>
+    <string name="light_frequency">光源頻率</string>
+    <string name="ssid">SSID</string>
+    <string name="pass">密碼</string>
+    <string name="warning">警告</string>
+    <string name="share">分享</string>
+    <string name="select">選取</string>
+    <string name="select_all">選取全部</string>
+    <string name="deselect_all">取消選取</string>
+    <string name="led">LED 指示燈</string>
+
+    <string name="title_photo">照片</string>
+    <string name="title_emr_video">緊急錄影</string>
+    <string name="title_audio">錄音</string>
+
+    <string name="media_selected">%1$d 選取</string>
+
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+
+    <string name="hr"> 小時</string>
+    <string name="hour">%1$d 小時</string>
+    <string name="hours">%1$d 小時</string>
+    <string name="min"> 分</string>
+    <string name="minute">%1$d 分</string>
+    <string name="minutes">%1$d 分</string>
+    <string name="second">%1$d 秒</string>
+    <string name="seconds">%1$d 秒</string>
+
+    <string name="monday">星期一</string>
+    <string name="tuesday">星期二</string>
+    <string name="wednesday">星期三</string>
+    <string name="thursday">星期四</string>
+    <string name="friday">星期五</string>
+    <string name="saturday">星期六</string>
+    <string name="sunday">星期日</string>
+
+    <string name="s_sunday">日</string>
+    <string name="s_monday">一</string>
+    <string name="s_tuesday">二</string>
+    <string name="s_wednesday">三</string>
+    <string name="s_thursday">四</string>
+    <string name="s_friday">五</string>
+    <string name="s_saturday">六</string>
+    <string name="time_lapse_hint">確定切換到縮時攝影模式?\n縮時攝影開啟時,部分設定無效</string>
+    <string name="normal_mode">一般錄影</string>
+    <string name="time_lapse_interval">縮時攝影間隔</string>
+    <string name="time_range">排程</string>
+    <string name="next_day">次日</string>
+
+    <string name="start">起始</string>
+    <string name="end">結束</string>
+
+    <string name="local">本機</string>
+    <string name="remote">遠端</string>
+    <string name="reset">格式化</string>
+
+    <string name="ok">OK</string>
+    <string name="apply">套用</string>
+    <string name="cancel">取消</string>
+    <string name="edit">編輯</string>
+    <string name="back">返回</string>
+    <string name="parent">上一層</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="show">顯示</string>
+    <string name="hide">隱藏</string>
+    <string name="never">從不</string>
+    <string name="enable">開啟</string>
+    <string name="disable">關閉</string>
+    <string name="on">開啟</string>
+    <string name="off">關閉</string>
+    <string name="retry">重試</string>
+    <string name="ignore">不再提醒</string>
+    <string name="postpone">稍晚</string>
+    <string name="time_lapse">縮時攝影</string>
+    <string name="shake">電源管理</string>
+    <string name="transcoding">轉碼中...</string>
+    <string name="week_select">請至少選擇一天</string>
+
+    <string name="upgrade">更新</string>
+
+    <string name="high">高</string>
+    <string name="medium">中</string>
+    <string name="low">低</string>
+
+    <string name="ten_seconds">10\n秒鐘</string>
+    <string name="thirty_seconds">30\n秒鐘</string>
+
+    <string name="one_minute">1\n分鐘</string>
+    <string name="three_minutes">3\n分鐘</string>
+    <string name="five_minutes">5\n分鐘</string>
+    <string name="ten_minutes">10\n分鐘</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string>
+    <string name="dimension_medium">1080P\n+\n720P</string>
+    <string name="dimension_low">720P\n+\n720P</string>
+
+    <string name="sdcard_used">已使用&#160;</string>
+    <string name="sdcard_available">可用空間&#160;</string>
+    <string name="sdcard_capacity">記憶卡容量&#160;</string>
+    <string name="sdcard_remove">請插入記憶卡</string>
+    <string name="sdcard_error">記憶卡格式錯誤</string>
+    <string name="no_sdcard">無記憶卡</string>
+
+    <string name="please_wait">請稍候…</string>
+    <string name="please_check_connection">請檢查無線網路</string>
+    <string name="disconnect_device">無法與裝置連接！</string>
+    <string name="connecting_device">連線裝置中…</string>
+    <string name="sync_with_phone">與手機同步中…</string>
+    <string name="getting_list">取得清單中…</string>
+    <string name="uploading">上傳中…</string>
+    <string name="downloading">下載中…</string>
+    <string name="start_recording">錄影已啟動…</string>
+    <string name="stop_recording">錄影已停止…</string>
+
+    <string name="limit_length_name">名稱長度介於 1 和 32 個字元</string>
+    <string name="limit_length_ssid">SSID長度介於 1 和 32 個字元</string>
+    <string name="limit_length_pass">密碼長度介於 8 和 26 個字元</string>
+
+    <string name="ask_exit_app">離開 App？</string>
+    <string name="ask_refresh">更新？</string>
+    <string name="ask_delete">確定刪除？</string>
+    <string name="ask_download">下載？</string>
+    <string name="ask_format_sdcard">格式化？</string>
+    <string name="ask_upgrade_firmware">升級？</string>
+    <string name="ask_sync_time">與手機時間同步</string>
+
+    <string name="please_update_wifi_ssid_pass">請更新Wi-Fi SSID及密碼</string>
+    <string name="update_new_pass">是否變更預設密碼?</string>
+    <string name="set_default_device_title">設定為預設裝置</string>
+    <string name="set_default_device_detail">App啟動後會自動連接預設裝置。</string>
+
+    <string name="confirm_exit_app">離開後，裝置將持續錄影</string>
+    <string name="confirm_refresh">所有記錄將重新載入</string>
+    <string name="confirm_format_sdcard">所有記錄將被清除</string>
+    <string name="confirm_upgrade_firmware">過程中，請勿關閉裝置電源</string>
+
+    <string name="get_list_failed">取得清單失敗</string>
+    <string name="get_list_canceled">取得清單取消</string>
+
+    <string name="delete_done">檔案已刪除</string>
+    <string name="delete_failed">刪除失敗</string>
+    <string name="delete_canceled">刪除取消</string>
+
+    <string name="upload_failed">上傳失敗</string>
+    <string name="upload_canceled">上傳取消</string>
+
+    <string name="download_failed">下載失敗</string>
+    <string name="download_canceled">下載取消</string>
+
+    <string name="settings_failed">設定失敗</string>
+    <string name="settings_canceled">設定取消</string>
+
+    <string name="format_sdcard_ok">格式化成功</string>
+    <string name="format_sdcard_failed">格式化失敗</string>
+    <string name="format_sdcard_canceled">格式化取消</string>
+
+    <string name="upgrade_firmware_ok">韌體升級完成</string>
+    <string name="upgrade_firmware_failed">韌體升級失敗</string>
+    <string name="upgrade_firmware_canceled">韌體升級取消</string>
+    <string name="upgrade_firmware_available">現在有最新版本 %1$s \n請至設定頁面進行升級</string>
+    <string name="upgraded_firmware">您的DrivePro Body已是最新版本。</string>
+    <string name="upgrading_firmware">更新中…\n更新時請勿離開App</string>
+
+    <string name="epo_download_description_title">下載最新的EPO檔案至DrivePro Body，來提升裝置的GPS定位速度。</string>
+    <string name="epo_upgrade_description_title">上傳最新的EPO檔案至DrivePro Body。</string>
+    <string name="epo_upgrade_description_content">EPO (Extended Prediction Orbit) 可幫助您的 DrivePro Body找到空中的 GPS
+        衛星，可以快速連結到衛星。</string>
+    <string name="epo_upgrade_title">更新EPO檔案</string>
+    <string name="epo_download_title">下載最新的EPO檔案</string>
+    <string name="change_password">首次連線時，請變更DrivePro的WiFi密碼，以便下次重啟DrivePro後使用。</string>
+
+    <string name="empty_list">無檔案</string>
+    <string name="select_a_folder">請選擇一個資料夾</string>
+    <string name="use_default">預設值</string>
+    <string name="not_enough_space">儲存空間容量不足！</string>
+
+    <string name="battery_is_charging">充電中…</string>
+    <string name="battery_is_exhausted">電量耗盡…</string>
+    <string name="battery_is_low">DrivePro Body 電量不足，請進行充電</string>
+    <string name="battery_is_exhausted_and_disconnect">電量不足，無法連線</string>
+    <!--Need formal translation-->
+    <string name="battery_is_exhausted_wifi_disconnect">DrivePro Body Wi-Fi即將中斷連線</string>
+
+    <string name="please_turn_off_dpb_wifi">請關閉您的DrivePro Body Wi-Fi</string>
+
+    <string name="device_not_found">未找到裝置</string>
+    <string name="device_not_found_detail">請開啟裝置電源，並確認裝置靠近手機。</string>
+
+    <string name="memory_is_exhausted">記憶卡容量耗盡…</string>
+    <string name="msg_memory_is_exhausted">記憶卡容量耗盡</string>
+    <string name="memory_is_low">低記憶卡容量…</string>
+    <string name="memory_is_exhausted_no_liveview">目前無法開啟即時影像</string>
+    <string name="memory_is_exhausted_stop_recording">因記憶卡容量耗盡, 已停止錄影</string>
+    <string name="auto_shutdown">DrivePro Body即將自動關機</string>
+    <string name="stop_recording_mode">已停止錄影</string>
+
+
+    <string name="snapshot">拍照</string>
+    <string name="filter">篩選</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">請長按按鍵直到裝置藍燈閃爍</string>
+    <string name="press_and_hold_button">按住按鈕</string>
+    <string name="press_and_hold_the_side_button">按住攝影機側邊的按鈕</string>
+    <string name="please_start_connection">連接到裝置</string>
+
+    <string name="home">首頁</string>
+    <string name="download_storage">下載</string>
+    <string name="live_streaming">即時影像</string>
+    <string name="help">說明</string>
+    <string name="feedback">意見回饋</string>
+
+    <string name="name">姓名</string>
+    <string name="email">信箱</string>
+    <string name="region">地區</string>
+    <string name="deviceinfo">裝置資訊</string>
+    <string name="question">問題描述</string>
+    <string name="required">必填</string>
+    <string name="send">發送</string>
+    <string name="checkbox_license">我已閱讀、瞭解並同意接受創見「使用條款」、創見「隱私權政策」</string>
+    <string name="terms_of_use_notice">使用條款</string>
+    <string name="privacy_policy">隱私權政策</string>
+
+    <string name="auto_connect">自動連線中</string>
+    <string name="make_sure_internet">請確認您的網路連線正常!</string>
+    <string name="make_sure_dpb_wifi_connect">請確認您的DrivePro Body Wi-Fi連線正常</string>
+    <string name="eis_note">使用加速度計來檢測相機抖動，會將圖像向相反方向移動，以消除拍攝中產生的模糊，使影片更加流暢。涉及重新定位、縮放或裁剪，因此成像的品質可能會降低。</string>
+    <string name="eis_support">僅支援1440P/30FPS及1080P/30FPS</string>
+
+    <string name="version_app">App 版本</string>
+    <string name="oss">開源軟體聲明</string>
+
+    <string name="next">下一步</string>
+    <string name="select_your_camera">選擇您的DrivePro Body</string>
+    <string name="select_your_camera_wifi">選擇您的DrivePro Body網路</string>
+    <string name="add_new_device">新增裝置</string>
+    <string name="add_your_device_manually">手動新增裝置</string>
+    <string name="my_device">我的裝置</string>
+    <string name="power_on_device">開啟裝置電源</string>
+    <string name="config_work_after_next_reboot">設定將於下次重啟後生效</string>
+    <string name="press_btn_to_pair_device">請長按按鍵直到裝置發出嗶聲</string>
+    <string name="refresh">更新</string>
+
+    <string name="connect">連接到裝置</string>
+    <string name="plug_in_dpb">請連接 DrivePro Body 10</string>
+
+    <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string>
+    <string name="copyright_lower_line">All rights reserved.</string>
+    <string name="date">日期</string>
+    <string name="done">完成</string>
+
+    <string name="download_done">下載完成</string>
+
+    <string name="video_looping">循環錄影</string>
+
+    <string name="buffered_video_length">緩錄影片長度</string>
+    <string name="image_stabilization">影像穩定</string>
+    <string name="default_recording_mode">預設錄影模式</string>
+
+    <string name="infrared_led">紅外線LED燈</string>
+    <string name="watermark">浮水印</string>
+    <string name="stealth_mode">隱密模式</string>
+
+    <string name="photo">快照</string>
+    <string name="please_check_internet">請確認網路連線</string>
+    <string name="str24hr">24HR</string>
+    <string name="str50hz">50 Hz</string>
+    <string name="str60hz">60 Hz</string>
+
+    <string name="all">全部</string>
+    <string name="am_pm">AM/PM</string>
+    <string name="auto">自動</string>
+    <string name="close">關閉</string>
+    <string name="complete">備份完成</string>
+    <string name="confirm">確認</string>
+
+    <string name="date_format">日期格式</string>
+    <string name="device_settings">裝置設定</string>
+    <string name="d_m_y">日/月/年</string>
+    <string name="fhd">FHD</string>
+    <string name="hd">HD</string>
+    <string name="license">License</string>
+
+    <string name="manual">手動</string>
+    <string name="m_d_y">月/日/年</string>
+    <string name="mins">分鐘</string>
+    <string name="success">成功</string>
+    <string name="time_format">時間格式</string>
+    <string name="version">版本</string>
+    <string name="video_settings">影片設定</string>
+    <string name="y_m_d">年/月/日</string>
+
+    <string name="time_stamp">時間標籤</string>
+    <string name="msg_thanks">感謝您的回覆</string>
+    <string name="msg_send_email_later">網路連線錯誤，稍後寄出</string>
+    <string name="scan">搜尋</string>
+    <string name="ble_not_supported">您的裝置不支援低功秏藍牙</string>
+
+    <string name="led_indicator">LED指示燈</string>
+    <string name="buzzer">蜂鳴器</string>
+    <string name="ble_device_name">藍牙裝置名稱</string>
+    <string name="gps_data">GPS資料</string>
+    <string name="scan_ble_device">連接藍牙</string>
+    <string name="battery">電池</string>
+    <string name="seconds_text">秒</string>
+
+    <string name="connecting">連接中...</string>
+    <string name="pair">連接到裝置</string>
+    <string name="pair_to_device">連線 %1$s</string>
+    <string name="pairing_your_camera">與DrivePro Body配對</string>
+    <string name="connecting_your_camera">與DrivePro Body連線</string>
+    <string name="please_connect_to_wifi_ssid">請連接無線網路至DrivePro Body</string>
+    <string name="buffering_mode">緩錄模式</string>
+    <string name="recording_mode">錄影模式</string>
+
+    <string name="wifi_ssid_connected">WiFi SSID XXX 已連線</string>
+    <string name="invalid_mail_address">Email格式錯誤</string>
+    <string name="disconnect_ble_device">中斷藍牙連線</string>
+    <string name="ble_device_disconnected">藍牙連線已中斷</string>
+    <string name="connected_to_pc">已連接至電腦</string>
+
+    <string name="invalid_email">無效的電子信箱</string>
+    <string name="invalid_message">意見欄位不能為空</string>
+    <string name="invalid_name">無效的名稱</string>
+
+    <string name="opening_wifi">開啟Wifi中…</string>
+    <string name="scanning_dpb_around">搜尋DrivePro Body裝置</string>
+
+    <string name="gps_disable">GPS未開啟！</string>
+    <string name="check_gps">請檢查GPS是否開啟</string>
+    <string name="saving_file">存檔中…</string>
+
+    <string name="file_exist">該檔案已存在於下載</string>
+
+    <string name="deleting_file">刪除中…</string>
+
+    <string name="sync_with_cloud">資料同步中…</string>
+    <string name="sync_with_cloud_ok">資料同步完成</string>
+    <string name="sync_with_cloud_failed">資料同步失敗</string>
+
+    <string name="update_database">資料更新</string>
+    <string name="update_database_date_time">更新日期</string>
+    <string name="whether_update_database">是否更新資料庫？</string>
+    <string name="confirm_update_database_with_cloud">更新時，請勿中斷網際網路連線</string>
+
+    <string name="ask_upgrade_firmware_and_show_cur_ver">目前版本為 %1$s，是否升級？</string>
+
+    <string name="check_self_internet">請確認您的網際網路狀態後進行資料庫更新</string>
+
+    <string name="maximum_number_of_devices_reached_please_remove_some_devices">超過裝置數量上限，請移除裝置</string>
+
+    <string name="please_enter_wifi_ssid_and_password">請輸入Wi-Fi SSID及密碼</string>
+    <string name="please_enter_wifi_password">請輸入Wi-Fi密碼\n(預設密碼：%1$s)</string>
+
+    <string name="notification_enter_wifi_password_title">請輸入Wi-Fi密碼</string>
+    <string name="notification_enter_wifi_password_content">預設密碼：%1$s</string>
+
+    <string name="updating">更新中…</string>
+    <string name="update_failed">更新失敗</string>
+    <string name="update_done">更新完成</string>
+    <string name="update_later">稍後更新</string>
+
+    <string name="connected">連接成功</string>
+    <string name="status_connected">已連接</string>
+
+    <string name="to_reset_bluetooth">解除或清除已配對的攝影機:</string>
+    <string name="tap_bluetooth_in_settings">1. 進入設定中的藍牙選單</string>
+    <string name="forget_bluetooth_pairing_with_the_camera">2. 點擊已配對的攝影機後進行"解除配對"或"清除"</string>
+    <string name="return_to_the_drive_pro_body">3. 回到DrivePro Body</string>
+    <string name="open_bluetooth_settings_menu">進入設定中的藍牙選單</string>
+
+    <string name="not_now">暫時不要</string>
+    <string name="more">更多</string>
+    <string name="firmware_update_slogan">最新的韌體將為您帶來更好的體驗</string>
+
+    <string name="title_switch_wifi_band">未搜尋到DrivePro Body的Wi-Fi</string>
+    <!--Wait for formal translation-->
+    <string name="ask_switch_wifi_band">切換至2.4GHz頻段並重新連線</string>
+    <!--Wait for formal translation-->
+
+    <string name="msg_please_enable_wifi">請開啟Wifi</string>
+    <!--Wait for formal translation-->
+    <string name="rate_dialog_title">喜歡DrivePro Body嗎?</string>
+    <string name="rate_dialog_ask_rate_title">前往 Google Play Store評分!</string>
+    <string name="rate_dialog_store">現在去評分!</string>
+    <string name="rate_dialog_later">下次再說</string>
+    <string name="settings_video_label_subtitle">只能輸入英文字母與數字</string>
+
+    <string name="fw_remind_title">通知</string>
+    <string name="fw_download_description_title">更新說明</string>
+    <string name="fw_download_description_content">從網路下載最新資訊及DrivePro Body的韌體。</string>
+    <string name="fw_download_remind_content">使用手機資料傳輸(包括漫遊)下載更新版本可能會產生額外的費用，建議您在WiFi環境下進行更新。如果您有任何疑問，請與您的網路服務供應商聯繫。
+    </string>
+    <string name="fw_download_size_title">下載大小</string>
+    <string name="fw_download_downloading">正在下載並更新中…</string>
+    <string name="fw_download_button">開始下載</string>
+
+    <string name="fw_upgrade_version_title">更新資訊</string>
+    <string name="fw_upgrade_info_title">最新資訊</string>
+    <string name="fw_upgrade_remind_content">不需使用網際網路\n韌體更新時，請勿關閉DrivePro Body的電源及Wi-Fi功能。</string>
+    <string name="fw_upgrade_button">開始更新</string>
+    <string name="fw_upgrade_complete">韌體升級完成\n請重新開啟DrivePro Body電源並啟動Wi-Fi</string>
+
+    <string name="loading">載入中…</string>
+
+
+
+    <string name="toast_not_support_share">此檔案不支援分享功能</string>
+
+    <string name="connect_from_system_wifi_setting">為確保連線品質，建議從系統WiFi設定與裝置進行連線。</string>
+    <string name="recording">錄影中…</string>
+    <string name="buffering">緩錄中…</string>
+
+    <string name="please_connect_to_ssid">請連接無線網路至%1$s</string>
+    <string name="default_password">預設密碼: %1$s</string>
+
+    <string name="sdcard">SD卡</string>
+    <string name="internal_storage">內部共用儲存空間</string>
+    <!--Need formal translation-->
+    <string name="msg_new_folder">新建資料夾</string>
+    <string name="untitled_folder">未命名資料夾</string>
+    <string name="toast_invalid_name">不正確的字元</string>
+    <string name="duplicate_name">重複名稱</string>
+    <string name="dialog_request_write_permission">請您選取SD卡的最外層並允許存取。</string>
+    <string name="new_folder_name">名稱</string>
+
+    <string name="not_supported_pid_title">請更新App或與我們聯絡。</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">意見回饋</string>
+
+    <string name="feedback_wifi_problem_category">Wi-Fi問題</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">找不到Wi-Fi</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">無法建立連線</string>
+
+    <string name="feedback_live_view_category">即時影像</string>
+    <string name="feedback_live_view_black_screen">無畫面</string>
+
+    <string name="feedback_browse_file_category">檔案瀏覽</string>
+    <string name="feedback_browse_file_no_files">沒有檔案</string>
+    <string name="feedback_browse_file_playback_issue">播放問題</string>
+    <string name="feedback_browse_file_download_issue">下載問題</string>
+    <string name="feedback_browse_file_share_file">檔案分享</string>
+
+    <string name="feedback_device_settings_category">裝置設定</string>
+    <string name="feedback_device_settings_unable_to_store_settings">設定無法保存</string>
+    <string name="feedback_device_settings_firmware_upgrade">韌體更新</string>
+    <string name="feedback_device_settings_date_time_issues">日期/時間問題</string>
+
+    <string name="feedback_others_issues_category">其他問題</string>
+    <string name="feedback_others_issues_memory_card">記憶卡問題</string>
+    <string name="feedback_others_issues_file_issues">檔案問題</string>
+    <string name="feedback_others_issues_battery_issues">電池問題</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">無法開機/關機</string>
+    <string name="feedback_others_issues_image_quality">影像品質</string>
+
+    <string name="feedback_others">其他</string>
+
+    <string name="driveprobody_model">DrivePro Body型號</string>
+    <string name="feedback_title_category">分類</string>
+    <string name="feedback_title_features">功能</string>
+
+    <string name="framework_welcome_title">歡迎使用 DrivePro Body</string>
+    <string name="framework_welcome_content">"為了使用軟體，需要您同意我們的&lt;a href="">使用者授權合約&lt;/a>。"</string>
+    <string name="vpn_warning">如果手機使用VPN，請先關閉VPN再重新連線。</string>
+
+    <string name="update_webview">請更新"Android System WebView"</string>
+    <string name="view_as_list">列表顯示</string>
+    <string name="view_as_icons">圖像顯示</string>
+
+    <string name="trim_video_mute">是否要移除音軌?</string>
+    <string name="trim_video_10s">10 秒</string>
+    <string name="trim_video_20s">20 秒</string>
+    <string name="trim_video_30s">30 秒</string>
+
+    <string name="framework_agree">同意</string>
+
+    <string name="turnoffcellular">在與DrivePro Body連線前，請關閉您的行動數據。</string>
+    <string name="upgrade_fw_by_toolbox">韌體升級失敗，請使用 DrivePro Body Toolbox 更新您的裝置。</string>
+    <string name="for_search_around_device_request_location_permission">尋找附近裝置，請開啟位置權限</string>
+
+    <string name="about_enduser">使用者授權合約</string>
+    <string name="framework_product_intro_title">產品序號位置</string>
+    <string name="framework_done">完成</string>
+
+    <string name="wifi_tutorial_power_on">1. 開啟DrivePro™ Body的電源。</string>
+    <string name="wifi_tutorial_open_wifi">2. 開啟裝置Wi-Fi, 請長按按鍵直到裝置藍燈閃爍。</string>
+
+    <string name="please_enable_bluetooth">請開啟手機藍芽</string>
+    <!--Need formal translation-->
+
+    <string name="fw_upgrade_low_battery_level">請確認DrivePro Body已充電至少50%以上或是請連接電源線。</string>
+
+    <string name="rename_file">重新命名</string>
+    <string name="location_history">定位記錄</string>
+    <string name="location_history_datetime">最後連線時間:</string>
+
+    <string name="power_saving_mode_1080P">1080P 30FPS (省電模式)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (省電模式)</string>
+    <string name="auto_mode_note1">僅支援1440P/30FPS</string>
+    <string name="auto_mode_note2">自動模式會依據場景自動套用影像穩定或HDR功能。</string>
+    <string name="auto_mode_setting">開啟自動模式時，無法調整此設定。</string>
+    <string name="auto_mode">自動模式</string>
+
+    <string name="storage_full">儲存空間已滿</string>
+    <string name="storage_full_note">您可以開啟循環錄影或在"瀏覽"中刪除檔案</string>
+    <string name="open_loop">開啟循環錄影</string>
+
+    <string name="sync_gps_dialog_title">同步GPS</string>
+    <string name="sync_gps_dialog_content">啟用時，將使用行動裝置定位功能，並透過藍牙傳送至DrivePro Body。</string>
+    <string name="sync_gps_dialog_not_show_again">不再提醒</string>
+    <string name="sync_gps_dialog_enable">啟用</string>
+
+    <string name="q_otg_permission_remind">DrivePro Body App尚未獲取此裝置的權限，請您選取裝置的最外層並允許存取。</string>
+    <string name="incorrect_password">密碼錯誤</string>
+    <string name="unlock_device">解鎖裝置</string>
+    <string name="password_hint">8~16個字母 (無空白符號)</string>
+
+    <string name="not_supported_content">不支援的裝置.</string>
+
+    <string name="permission_disable">請前往系統設定找到 DrivePro Body 進行關閉</string>
+    <string name="permission_bottom_title">使用 DrivePro Body 需要以下權限</string>
+    <string name="permission_enter">進入 App</string>
+    <string name="permission_location_hint">即時紀錄使用 App 時的位置</string>
+    <string name="permission_nearby">搜尋附近的裝置</string>
+    <string name="permission_bluetooth">藍牙權限</string>
+    <string name="permission_location">位置權限</string>
+    <string name="permission_all">您需要同意所有權限，才可以使用 DrivePro Body</string>
+    <string name="permission_dialog_location">允許DrivePro Body App存取您的位置資訊嗎？</string>
+    <string name="permission_dialog_bluetooth">請確認允許DrivePro Body App搜尋附近裝置的權限</string>
+
+    <string name="delete_file_dialog">建議刪除3GB以上的檔案</string>
+    <string name="full_card">卡片已滿</string>
+    <string name="already_delete">已刪除: </string>
+    <string name="continue_recording">已可繼續錄影</string>
+    <string name="soft_decode">目前使用軟體解碼，可能導致播放不流暢.</string>
+    <string name="wearos_hint">您已連接手錶，使用穿戴版應用程式查看DrivePro Body狀態與使用快速設定的功能</string>
+    <string name="wearos_support">僅支援DrivePro Body 40/70/30/60</string>
+    <string name="wearos_open">打開穿戴版應用程式</string>
+    <string name="reset_dialog">所有資料將立即被消除.\n你確定要繼續嗎?</string>
+    <string name="eis_not_supported">60FPS無法開啟影像穩定</string>
+    <string name="time_lapse_mode">縮時攝影</string>
+
+
+    <string name="second5">5 秒</string>
+    <string name="min1">1 分鐘</string>
+    <string name="min5">5 分鐘</string>
+    <string name="min10">10 分鐘</string>
+    <string name="min60">60 分鐘</string>
+</resources>

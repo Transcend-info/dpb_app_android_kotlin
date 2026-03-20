@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable name="fileInfo" type="com.transcend.bcr.data.FileInfo" />
+        <variable name="actionMode" type="boolean" />
+        <variable name="isDownload" type="boolean"/>
+    </data>
+
+    <LinearLayout
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:itemBackground="@{fileInfo.selected}">
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/img"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_margin="10dp"
+                android:scaleType="centerCrop"
+                app:imgSrc="@{fileInfo}"
+                app:isDownload="@{isDownload}"/>
+            <ImageView
+                android:id="@+id/status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_backup_unselection_gray"
+                app:visible="@{actionMode}"
+                app:selectStatus="@{fileInfo.selected}"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:orientation="vertical"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:textColor="@color/mtextColorPrimary"
+                android:textSize="16sp"
+                android:text="@{fileInfo.displayName}"
+                android:singleLine="true"/>
+            <TextView
+                android:id="@+id/subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:textColor="@color/mtextColorPrimary"
+                android:textSize="16sp"
+                android:text="@{fileInfo.getModifiedDateTime}"
+                android:singleLine="true"/>
+        </LinearLayout>
+    </LinearLayout>
+</layout>
+

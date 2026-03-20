@@ -1,0 +1,257 @@
+<resources>
+    <string name="please_start_connection">POŁĄCZ</string>
+
+    <string name="upgrade_firmware">Aktualizacja oprogramowania</string>
+    <string name="upgrading_firmware">Aktualizowanie oprogramowania...</string>
+    <string name="home">Ekran główny</string>
+    <string name="download_storage">Mój magazyn</string>
+    <string name="live_streaming">Podgląd na żywo</string>
+    <string name="video_loop">Nagrywaj w pętli</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="please_wait">Czekaj</string>
+    <string name="oss">Oświadczenie o licencjach open source</string>
+    <string name="pass">Hasło</string>
+    <string name="limit_length_pass">Hasło powinno składać się z minimum 8, a maksimum 26 znaków.</string>
+    <string name="please_make_sure_connect_with_device_wifi">DrivePro Body musi zostać sparowane z inteligentnym urządzeniem</string>
+    <string name="ssid">SSID</string>
+    <string name="limit_length_ssid">Nazwa SSID powinna składać się z minimum 1 znaku, a maksimum 32 znaków.</string>
+    <string name="press_and_hold_button">Przytrzymaj przycisk</string>
+    <string name="press_and_hold_the_side_button">Naciśnij i przytrzymaj przycisk znajdujący się z boku obudowy DrivePro Body.</string>
+    <string name="set_default_device_title">Ustaw jako urządzenie domyślne.</string>
+    <string name="set_default_device_detail">Urządzenie domyślne zostanie podłączone automatycznie po uruchomieniu aplikacji.</string>
+
+    <string name="power_saving_mode_1080P">1080P 30FPS (Oszczędzanie energii)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (Oszczędzanie energii)</string>
+    <string name="auto_mode_note1">Obsługiwane jest tylko 1440P 30FPS</string>
+    <string name="auto_mode_note2">Tryb automatyczny automatycznie aktywuje stabilizację obrazu lub HDR w oparciu o ruch sceny.</string>
+    <string name="auto_mode_setting">Nie można zmienić tego ustawienia, gdy tryb automatyczny jest włączony.</string>
+    <string name="auto_mode">Tryb automatyczny</string>
+
+    <string name="title_photo">Zdjęcia</string>
+    <string name="title_emr_video">Tryb awaryjny</string>
+    <string name="title_audio">Nagrywanie audio</string>
+
+    <string name="cancel">Anuluj</string>
+    <string name="ok">OK</string>
+    <string name="device">URZĄDZENIE</string>
+    <string name="light_frequency">Częstotliwość odświeżania</string>
+    <string name="firmware_version">Wersja oprogramowania</string>
+    <string name="video_looping">Nagrywanie w pętli</string>
+    <string name="manual">Ustawienie manualne</string>
+    <string name="m_d_y">M/D/R</string>
+    <string name="mins">minut</string>
+    <string name="off">Wyłącz</string>
+    <string name="on">Włącz</string>
+    <string name="resolution">Rozdzielczość</string>
+    <string name="settings">Ustawienia</string>
+    <string name="success">Sukces</string>
+    <string name="time_format">Format czasu</string>
+    <string name="version">Wersja</string>
+    <string name="video_settings">Ustawienia wideo</string>
+    <string name="y_m_d">Rok/Miesiąc/Dzień</string>
+    <string name="time_stamp">Data i czas</string>
+    <string name="synctime">Czas zsynchronizowany</string>
+    <string name="today">Dziś"</string>
+    <string name="video_label">Video Label</string>
+    <string name="video_length">Długość wideo</string>
+    <string name="video_stamp">Oznakowanie wideo</string>
+    <string name="short_hour"> Hr</string>
+    <string name="short_minute"> Min</string>
+    <string name="hr">h</string>
+    <string name="hour">%1$d Godzina</string>
+    <string name="hours">%1$d Godzin</string>
+    <string name="min">min</string>
+    <string name="minute">%1$d Minuta</string>
+    <string name="minutes">%1$d Minut</string>
+    <string name="second">%1$d Sekunda</string>
+    <string name="seconds">%1$d Sekund</string>
+    <string name="yesterday">Wczoraj</string>
+    <string name="msg_thanks">Dziękujemy za opinię.</string>
+    <string name="msg_send_email_later">Błąd sieci, opinia zostanie wysłana później przez email.</string>
+    <string name="scan">Skanuj</string>
+    <string name="ble_not_supported">To urządzenie nie wspiera Bluetooth Low Energy</string>
+    <string name="led_indicator">Wskaźnik LED</string>
+    <string name="buzzer">Głośniczek</string>
+    <string name="ble_device_name">Nazwa urządzenia Bluetooth</string>
+    <string name="gps_data">Dane GPS</string>
+    <string name="select_your_camera">Wybierz kamerę</string>
+    <string name="power_on_device">Włącz urządzenie</string>
+    <string name="scan_ble_device">Połącz się z Bluetooth</string>
+    <string name="press_btn_to_pair_device">Przytrzymaj przycisk, do momentu usłyszenia sygnału dźwiękowego</string>
+    <string name="battery">Bateria</string>
+    <string name="storage">Magazyn danych</string>
+    <string name="seconds_text">Sekundy</string>
+    <string name="connecting">Łączenie...</string>
+    <string name="pairing_your_camera">Parowanie kamery</string>
+    <string name="please_connect_to_wifi_ssid">Ligue-se ao WiFi com DrivePro Body</string>
+    <string name="buffering_mode">Tryb buforowania</string>
+    <string name="recording_mode">Tryb nagrywania</string>
+    <string name="wifi_ssid_connected">Podłączono do sieci Wi-Fi o SSID</string>
+    <string name="snapshot">Zdjęcie</string>
+    <string name="add_new_device">Dodaj nowe urządzenie</string>
+    <string name="next">Dalej</string>
+    <string name="invalid_mail_address">Niewłaściwy adres email</string>
+    <string name="disconnect_ble_device">Rozłącz z Bluetooth</string>
+    <string name="ble_device_disconnected">Bluetooth odłączony</string>
+    <string name="connected_to_pc">Połączony z komputerem</string>
+
+    <string name="browser">Przeglądarka</string>
+    <string name="connect">POŁĄCZ</string>
+    <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string>
+    <string name="copyright_lower_line">Wszelkie prawa zastrzeżone.</string>
+    <string name="date">Data</string>
+    <string name="done">Gotowe</string>
+
+    <string name="buffered_video_length">Długość buforowanego materiału wideo</string>
+    <string name="image_stabilization">Stabilizacja obrazu</string>
+    <string name="default_recording_mode">Domyślny tryb nagrywania</string>
+
+    <string name="toast_not_support_share">Ten plik nie obsługuje funkcji udostępniania</string>
+
+    <string name="infrared_led">Dioda podczerwieni</string> 
+     <string name="watermark">Znak wodny</string> 
+     <string name="stealth_mode">Tryb cichy</string>
+
+    <string name="photo">Zdjęcia</string>
+     <string name="please_check_internet">Sprawdź połączenie z internetem</string>
+     <string name="str24hr">24h</string>
+     <string name="str50hz">50 Hz</string>
+     <string name="str60hz">60 Hz</string>
+
+    <string name="all">Wszystko</string>
+     <string name="am_pm">AM/PM</string>
+     <string name="auto">Automatyczne</string>
+     <string name="close">Zamknij</string>
+     <string name="complete">Kopia zapasowa ukończona</string>
+     <string name="confirm">OK</string>
+
+    <string name="date_format">Format daty</string>
+     <string name="device_settings">Ustawienia urządzenia</string>
+     <string name="d_m_y">D/M/R</string>
+     <string name="fhd">FHD</string>
+     <string name="hd">HD</string>
+     <string name="license">Licencja</string>
+
+    <string name="downloading">Pobieranie…</string>
+
+    <string name="battery_is_low">Niski poziom naładowania baterii DrivePro Body.</string>
+
+    <string name="ask_delete">Czy na pewno chcesz to usunąć?</string>
+
+    <string name="delete_done">Plik usunięty</string>
+
+    <string name="invalid_email">Niepoprawny adres email</string>
+    <string name="invalid_message">Sekcja komentarzy nie może być pusta</string>
+    <string name="invalid_name">Niewłaściwa nazwa</string>
+
+    <string name="opening_wifi">Aktywuję Wi-Fi…</string>
+    <string name="scanning_dpb_around">Szukam DrivePro Body</string>
+
+    <string name="gps_disable">GPS musi być aktywny!</string>
+    <string name="check_gps">Sprawdź czy GPS jest aktywny.</string>
+    <string name="saving_file">Zapisuję</string>
+
+    <string name="file_exist">Ten plik już istnieje</string>
+
+    <string name="deleting_file">Usuwanie</string>
+
+     <string name="download_done">Pobieranie zakończone</string> 
+
+    <string name="sync_with_cloud">Trwa synchronizacja danych…</string>
+    <string name="sync_with_cloud_ok">Synchronizacja danych ukończona</string>
+    <string name="sync_with_cloud_failed">Błąd synchronizacji danych</string>
+
+    <string name="ask_sync_time">Czy synchronizować zegar z urządzeniem mobilnym?</string>
+
+    <string name="make_sure_dpb_wifi_connect">Sprawdź połączenie Wi-Fi DrivePro Body</string>
+    <string name="ask_upgrade_firmware_and_show_cur_ver">Korzystasz z wersji %1$s. Czy chcesz zaktualizować teraz?</string>
+
+    <string name="check_self_internet">Sprawdź połączenie sieciowe przed rozpoczęciem aktualizacji</string>
+
+    <string name="updating">Aktualizowanie…</string>
+    <string name="update_failed">Aktualizacja zakończona niepowodzeniem</string>
+    <string name="update_done">Aktualizacja zakończona</string>
+    <string name="update_later">Zaktualizuj później</string>
+
+    <string name="update_database">Odnowienie bazy danych</string>
+    <string name="update_database_date_time">Zaktualizuj datę</string>
+    <string name="whether_update_database">Czy chcesz uzyskać najnowszą wersję?</string>
+    <string name="confirm_update_database_with_cloud">Nie przerywaj połączenia z Internetem w czasie aktualizacji</string>
+    <string name="fw_remind_title">Powiadomienie</string>
+    <string name="fw_download_description_title">Informacje o aktualizacji</string>
+    <string name="fw_download_description_content">Pobierz najnowsze informacje i oprogramowanie wewnętrzne DrivePro Body z Internetu</string>
+    <string name="fw_download_remind_content">Zaleca się, aby użytkownicy w miarę możliwości korzystali z Wi-Fi w celu pobierania jakichkolwiek aktualizacji. Jeśli chcesz korzystać z transmisji danych w telefonie, pamiętaj, że pobieranie danych za pomocą sieci komórkowej (w tym w Roamingu) może wiązać się z dodatkowymi opłatami - w razie wątpliwości skontaktuj się z dostawcą sieci.</string>
+    <string name="fw_download_size_title">Rozmiar pobierania</string>
+    <string name="fw_download_downloading">@string/downloading</string>
+    <string name="fw_download_button">Pobierz</string>
+
+    <string name="fw_upgrade_version_title">@string/version</string>
+    <string name="fw_upgrade_info_title">Co nowego</string>
+    <string name="fw_upgrade_remind_content">Transmisja danych komórkowych nie jest wymagana. Nie wyłączaj Wi-Fi i nie odłączaj DrivePro Body od zasilania w trakcie aktualizacji oprogramowania.</string>
+    <string name="fw_upgrade_button">Aktualizacja oprogramowania</string>
+    <string name="fw_upgrade_complete">Uruchom DrivePro Body i ponownie włącz Wi-Fi</string>
+
+    <string name="msg_please_enable_wifi">Włącz sieć Wi-Fi.</string>
+    <string name="rate_dialog_title">Czy lubisz używać DriveProBody?</string>
+    <string name="rate_dialog_ask_rate_title">Oceń aplikację w Sklepie Google Play!</string>
+    <string name="rate_dialog_store">Oceń teraz!</string>
+    <string name="rate_dialog_later">Później</string>
+    <string name="settings_video_label_subtitle">Tylko litery i cyfry są dozwolone.</string>
+
+    <string name="recording">Nagrywanie…</string>
+    <string name="buffering">Buforowania…</string><!--Need formal translation-->
+
+    <string name="auto_shutdown">DrivePro Body wyłączy się automatycznie.</string>
+    <string name="battery_is_exhausted_wifi_disconnect">Moduł Wi-Fi DrivePro Body zostanie wyłączony.</string>
+
+    <string name="connected">Połączony</string>
+    <string name="media_selected">%1$d wybrane</string>
+    <string name="select">Wybierz</string>
+    <string name="select_all">Wybierz wszystko</string>
+
+    <string name="memory_is_exhausted_no_liveview">Transmisja na żywo nie jest dostępna.</string>
+    <string name="memory_is_exhausted_stop_recording">Karta SD jest pełna. Nagrywanie zostało zakończone.</string>
+    <string name="msg_memory_is_exhausted">Karta SD jest pełna.</string>
+
+    <string name="not_supported_pid_title">Zaktualizuj aplikację lub skontaktuj się z nami.</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">Informacje zwrotne</string>
+    <string name="vpn_warning">Jeśli korzystasz z VPN, wyłącz go i spróbuj połączyć ponownie.</string>
+
+    <string name="trim_video_mute">Czy chcesz usunąć ścieżki audio?</string>
+    <string name="trim_video_10s">10 Sekundy</string>
+    <string name="trim_video_20s">20 Sekundy</string>
+    <string name="trim_video_30s">30 Sekundy</string>
+
+    <string name="turnoffcellular">Spróbuj wyłączyć dane komórkowe przed nawiązaniem połączenia Wi-Fi z DrivePro Body.</string>
+    <string name="for_search_around_device_request_location_permission">Wyszukaj pobliskie urządzenia, włącz zezwolenie na lokalizację</string>
+
+    <string name="about_enduser">Umowa licencyjna użytkownika końcowego</string>
+
+    <string name="please_enable_bluetooth">Proszę włączyć Bluetooth</string> <!--Need formal translation-->
+    <string name="framework_agree">Zgadzać się</string> <!--Need formal translation-->
+
+    <string name="incorrect_password">Nieprawidłowe hasło</string>
+    <string name="unlock_device">Odblokuj urządzenie</string>
+    <string name="password_hint">8 ~ 16 znaków bez spacji</string>
+
+    <string name="eis_note">Dzięki stabilizacji opartej na akcelerometrze, wykryte wibracje aparatu są korygowane poprzez przesunięcie obrazu w przeciwnym kierunku, zapewniając płynniejsze filmy z mniejszym rozmyciem. Jednakże ta regulacja może wpłynąć na jakość obrazu poprzez przesunięcie, zbliżenie lub przycięcie.</string>
+    <string name="eis_support">Obsługiwane są tylko 1440P/30FPS i 1080P/30FPS.</string>
+
+    <string name="permission_disable">Pumunta sa mga setting ng system at hanapin ang DrivePro Body upang patayin ito.</string>
+    <string name="permission_bottom_title">Kailangan ng DrivePro Body ang mga sumusunod na pahintulot</string>
+    <string name="permission_enter">Pumasok sa App</string>
+    <string name="permission_location_hint">I-record ang lokasyon habang ginagamit ang app</string>
+    <string name="permission_nearby">Maghanap ng mga kagamitan sa paligid</string>
+    <string name="permission_bluetooth">Bluetooth</string>
+    <string name="permission_location">Lokasyon</string>
+    <string name="permission_all">Kailangan mong tanggapin ang lahat ng pahintulot upang magamit ang DrivePro Body.</string>
+    <string name="permission_dialog_location">Pahintulutan ba ang DrivePro Body App na ma-access ang iyong lokasyon?</string>
+    <string name="permission_dialog_bluetooth">Mangyaring bigyan ng pahintulot ang DrivePro Body App upang mag-scan para sa mga malapit na device.</string>
+
+    <string name="delete_file_dialog">Inirerekomenda na tanggalin ang mga file na mas malaki sa 3GB.</string>
+    <string name="already_delete">Tinanggal: </string>
+    <string name="full_card">Puno na ang card.</string>
+
+
+</resources>

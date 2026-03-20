@@ -1,0 +1,24 @@
+image: opdnjdk11
+
+before_script:
+  #- sdkmanager --version
+  #- gradle wrapper
+  # Not necessary, but just for surity
+  - chmod +x ./gradlew
+
+# Make Project
+assembleDebug:
+  interruptible: true
+  only:
+    - merge_requests
+    - tags
+    - web
+    - schedules
+  stage: build
+  script:
+    - ./gradlew assembleDebug
+  artifacts:
+    paths:
+      - app/build/outputs/
+  tags:
+    - android

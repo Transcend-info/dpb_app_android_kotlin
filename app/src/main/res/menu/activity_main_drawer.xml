@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group
+        android:id="@+id/action_global_to_home"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_history"
+            android:icon="@drawable/ic_drawer_home_grey"
+            android:title="@string/drawer_home" />
+    </group>
+
+    <group
+        android:id="@+id/menu_liveview"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_liveview"
+            android:icon="@drawable/ic_drawer_liveview_grey"
+            android:title="@string/live_streaming"/>
+        <item
+            android:id="@+id/nav_liveview_tutorial"
+            android:icon="@drawable/ic_drawer_liveview_grey"
+            android:title="@string/live_streaming"
+            android:visible="false"/>
+    </group>
+
+    <item android:title="@string/browser">
+        <menu>
+            <group
+                android:id="@+id/menu_browser"
+                android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_browser"
+                    android:icon="@drawable/ic_drawer_dpb_grey"
+                    android:title="DrivePro™ Body"/>
+                <item
+                    android:id="@+id/nav_download"
+                    android:icon="@drawable/ic_drawer_download_grey"
+                    android:title="@string/download" />
+
+            </group>
+        </menu>
+    </item>
+
+    <group
+        android:id="@+id/menu_other"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_drawer_settings_grey"
+            android:title="@string/settings" />
+        <item
+            android:id="@+id/nav_dpb_list"
+            android:icon="@drawable/ic_tab_device_grey"
+            android:title="@string/location_history" />
+        <item
+            android:id="@+id/nav_help"
+            android:icon="@drawable/ic_drawer_help_grey"
+            android:title="@string/help" />
+        <item
+            android:id="@+id/nav_feedback"
+            android:icon="@drawable/ic_drawer_feedback_grey"
+            android:title="@string/feedback" />
+        <item
+            android:id="@+id/nav_about"
+            android:icon="@drawable/ic_setting_info_grey"
+            android:title="@string/about" />
+    </group>
+</menu>

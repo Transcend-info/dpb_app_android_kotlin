@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" >
+    <item
+        android:id="@+id/menu_browser"
+        android:icon="@drawable/ic_navi_more_android_white"
+        android:title=""
+        app:showAsAction="always" >
+        <menu>
+            <item
+                android:id="@+id/action_delete"
+                android:icon="@drawable/ic_tab_delete_grey"
+                android:title="@string/action_delete"
+                android:visible="false"
+                app:iconTint="@color/menuIconColor"/>
+            <item
+                android:id="@+id/action_select"
+                android:icon="@drawable/ic_tab_select_grey"
+                android:title="@string/select"
+                android:enabled="true"
+                app:iconTint="@color/menuIconColor"/>
+            <item
+                android:id="@+id/action_select_all"
+                android:icon="@drawable/ic_tab_select_all_grey"
+                android:title="@string/select_all"
+                android:enabled="true"
+                app:iconTint="@color/menuIconColor"/>
+            <item
+                android:id="@+id/action_download"
+                android:icon="@drawable/ic_drawer_download_grey"
+                android:visible="false"
+                android:title="@string/download"
+                app:iconTint="@color/menuIconColor"/>
+            <item
+                android:id="@+id/action_deselect_all"
+                android:icon="@drawable/ic_toolbar_close_gray"
+                android:title="@string/deselect_all"
+                android:visible="false"
+                android:enabled="true"
+                app:iconTint="@color/menuIconColor"/>
+            <item
+                android:id="@+id/action_display_type"
+                android:icon="@drawable/ic_toolbar_list_gray"
+                android:title="@string/view_as_list"
+                android:enabled="true"
+                app:iconTint="@color/menuIconColor"/>
+        </menu>
+    </item>
+</menu>

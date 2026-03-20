@@ -1,0 +1,85 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="actionModeBackground">@color/transcend_red</item>
+    </style>
+    <style name="CustomProgressBar" parent="@android:style/Widget.ProgressBar.Small">
+        <item name="android:indeterminateDrawable">@drawable/custom_progress_drawable</item>
+    </style>
+    <style name="MyAlertTheme" parent="@style/Theme.AppCompat.Light.Dialog">
+        <item name="android:textColorPrimary">@color/colorButton</item>
+        <item name="android:windowBackground">@drawable/dialog_card</item>
+        <item name="android:textColor">@color/colorBlackWhite</item>
+    </style>
+    <style name="AppAlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/alertDialogBackgroundColor</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Alert.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Alert.Button</item>
+    </style>
+
+    <style name="Alert.Button" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="rippleColor">@color/colorAccent</item>
+        <item name="android:textColor">@color/dialogTextColor</item>
+    </style>
+
+<!--    <style name="DialogTitle" parent="TextAppearance.AppCompat.Large">-->
+<!--        <item name="android:textSize">22sp</item>-->
+<!--    </style>-->
+
+    <style name="SeekbarTheme">
+        <item name="colorAccent">@color/colorWhite</item>
+    </style>
+
+    <style name="DpSwitch" parent="Theme.AppCompat.Light">
+        <item name="colorControlActivated">@color/colorControlActivated</item>
+        <item name="colorSwitchThumbNormal">@color/colorSwitchThumbNormal</item>
+        <item name="android:colorForeground">@color/colorSwitchForeground</item>
+    </style>
+
+    <style name="ProgressBar" parent="Widget.AppCompat.ProgressBar">
+        <item name="colorAccent">@color/c_06</item>
+    </style>
+
+    <style name="welcome_eula" parent="ThemeOverlay.AppCompat.Dark.ActionBar" >
+        <item name="colorPrimary">@color/color_dark</item>
+        <item name="colorPrimaryDark">@color/color_dark</item>
+    </style>
+
+    <style name="customMenuTextAppearance" parent="@android:style/TextAppearance.Widget.IconMenu.Item">
+        <item name="android:textColor">@color/menuIconColor</item>
+        <item name="android:textSize">18dp</item>
+    </style>
+
+    <style name="NavigationDrawerStyle" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:textSize">18dp</item>
+        <item name="colorPrimary">@color/dialogTextColor</item>
+        <item name="android:textColorSecondary">@color/drawerTextColor</item>
+        <item name="android:textAppearanceMedium">@style/TextAppearance.AppCompat.Small</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:listPreferredItemHeightSmall">48dp</item>
+        <item name="listPreferredItemHeightSmall">48dp</item>
+        <item name="android:fontFamily">"sans-serif-light"</item>
+    </style>
+
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/gray_home_divider</item>
+    </style>
+
+    <style name="FastPairDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/bottomSheetStyleWrapper</item>
+    </style>
+    <style name="bottomSheetStyleWrapper" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

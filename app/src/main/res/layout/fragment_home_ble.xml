@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="viewModel"
+            type="com.transcend.bcr.home.BLEHomeViewModel" />
+    </data>
+
+    <LinearLayout
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/light_gray_background"
+        tools:context=".home.BLEHomeFragment">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintlayout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zero"
+            android:layout_weight="2.5"
+            android:orientation="horizontal">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintGuide_percent="0.55"
+                android:orientation="vertical" />
+
+            <ImageView
+                android:id="@+id/iv_model"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="34dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="18dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/guideline_vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:productSrc="@{viewModel.productName}"/>
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_up"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="222dp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_middle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_end="122dp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_down"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="20dp" />
+
+            <ImageView
+                android:id="@+id/iv_battery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toTopOf="@+id/guideline_middle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.14"
+                app:layout_constraintStart_toStartOf="@+id/guideline_vertical"
+                app:layout_constraintTop_toTopOf="@+id/guideline_down"
+                app:layout_constraintVertical_bias="0.5"
+                app:srcCompat="@drawable/img_dpb_homepag_batteryoutline" />
+
+            <ProgressBar
+                android:id="@+id/battery_level"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="42dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="0.5dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="15dp"
+                android:max="100"
+                android:scaleY="5.2"
+                android:progress="@{viewModel.battery}"
+                app:batteryColor="@{viewModel.battery}"
+                app:layout_constraintBottom_toBottomOf="@+id/iv_battery"
+                app:layout_constraintEnd_toEndOf="@+id/iv_battery"
+                app:layout_constraintStart_toStartOf="@+id/iv_battery"
+                app:layout_constraintTop_toTopOf="@+id/iv_battery" />
+
+            <TextView
+                android:id="@+id/tv_battery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="4dp"
+                android:text="@string/battery"
+                android:textColor="@color/c_02"
+                android:textSize="14dp"
+                app:layout_constraintStart_toStartOf="@+id/iv_battery"
+                app:layout_constraintTop_toBottomOf="@+id/iv_battery" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_vertical2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="244dp" />
+
+            <TextView
+                android:id="@+id/text_remaining_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/c_05"
+                android:textSize="26dp"
+                android:text="@{viewModel.storage}"
+                app:layout_constraintBottom_toTopOf="@+id/guideline_up"
+                app:layout_constraintStart_toStartOf="@+id/tv_battery"
+                app:layout_constraintTop_toTopOf="@+id/guideline_middle"
+                app:layout_constraintVertical_bias="0.3" />
+
+            <TextView
+                android:id="@+id/text_storage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/storage"
+                android:textColor="@color/c_02"
+                android:textSize="14dp"
+                app:layout_constraintStart_toStartOf="@+id/text_remaining_time"
+                app:layout_constraintTop_toBottomOf="@+id/text_remaining_time" />
+
+            <TextView
+                android:id="@+id/text_loop_recording"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/video_loop"
+                android:textColor="@color/c_05"
+                android:textSize="16dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toTopOf="@+id/guideline_up"
+                app:layout_constraintStart_toStartOf="@+id/tv_battery"
+                app:layout_constraintTop_toTopOf="@+id/guideline_middle"
+                app:layout_constraintVertical_bias="0.43" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_loop_recording"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="168dp" />
+
+            <TextView
+                android:id="@+id/text_battery_level"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@{viewModel.battery.toString()+'%'}"
+                android:textColor="@color/c_05"
+                android:textSize="22dp"
+                android:visibility="invisible"
+                app:layout_constraintBottom_toBottomOf="@+id/iv_battery"
+                app:layout_constraintStart_toEndOf="@+id/iv_battery"
+                app:layout_constraintTop_toTopOf="@+id/iv_battery" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View style="@style/Divider"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zero"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:background="@color/light_gray_background">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingEnd="5dp">
+
+                <TextView
+                    android:id="@+id/value_video_length"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1.2"
+                    android:gravity="bottom|center_horizontal"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:textColor="@color/c_05"
+                    android:textSize="@dimen/ble_entrance_settings_text_size"
+                    android:textStyle="bold"
+                    android:text="@{viewModel.videoLength}"/>
+                <TextView
+                    android:id="@+id/title_video_length"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.6"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:text="@string/video_length"
+                    android:textColor="@color/c_02"
+                    android:textSize="@dimen/ble_entrance_settings_title_size"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingEnd="5dp">
+                <TextView
+                    android:id="@+id/value_resolution"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1.2"
+                    android:gravity="bottom|center_horizontal"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:textColor="@color/c_05"
+                    android:textSize="@dimen/ble_entrance_settings_text_size"
+                    android:textStyle="bold"
+                    android:text="@{viewModel.resolution}"/>
+                <ImageView
+                    android:id="@+id/iv_power"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.5"
+                    app:visible="@{viewModel.isPowerSavingMode()}"
+                    android:src="@drawable/img_dpb_powersave_green"
+                   />
+                <TextView
+                    android:id="@+id/title_resolution"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.6"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:text="@string/resolution"
+                    android:textColor="@color/c_02"
+                    android:textSize="@dimen/ble_entrance_settings_title_size"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/value_mic"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1.2"
+                    android:gravity="bottom|center_horizontal"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:textColor="@color/c_05"
+                    android:textSize="@dimen/ble_entrance_settings_text_size"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:text="@{viewModel.microphone}"/>
+                <TextView
+                    android:id="@+id/title_mic"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.6"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:text="@string/microphone"
+                    android:textColor="@color/c_02"
+                    android:textSize="@dimen/ble_entrance_settings_title_size"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <View style="@style/Divider"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/zero"
+            android:layout_weight="2.9"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@color/light_gray_background">
+            <androidx.cardview.widget.CardView
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                app:cardBackgroundColor="@color/c_05"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="6dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:id="@+id/view_recording_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="0.84"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+                        <androidx.cardview.widget.CardView
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            app:visible="@{viewModel.isRecordMode()}"
+                            app:cardBackgroundColor="#8E8E93"
+                            app:cardCornerRadius="18dp">
+                            <ImageView
+                                android:id="@+id/iv_recording_dot"
+                                android:layout_width="@dimen/ble_entrance_recording_dot_width"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginEnd="8dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_recording_dot_white" />
+                            <TextView
+                                android:id="@+id/iv_recording_tv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginBottom="2dp"
+                                android:textColor="@color/c_05"
+                                android:textSize="@dimen/ble_entrance_settings_text_size"
+                                android:text="@{viewModel.recordingState}">
+                            </TextView>
+                        </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1.16"
+                        android:minHeight="50dp"
+                        android:gravity="bottom|center_horizontal"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:id="@+id/iv_stealth_mode"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginEnd="10dp"
+                            android:onClick="@{() -> viewModel.setStealthMode()}"
+                            app:stealthMode="@{viewModel.isStealthMode()}"/>
+                        <ImageView
+                            android:id="@+id/iv_mic"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginEnd="10dp"
+                            android:onClick="@{() -> viewModel.setMicrophone()}"
+                            app:microphone="@{viewModel.microphone}"/>
+                        <ImageView
+                            android:id="@+id/iv_gps"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/ic_dpb_homepage_locationoff_grey"
+                            app:gps="@{viewModel.isGPSEnabled}"/>
+                        <ImageView
+                            android:id="@+id/iv_snapshot"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/ic_dpb_homepage_photo_grey"
+                            android:onClick="@{() -> viewModel.snapShot()}"/>
+                        <FrameLayout
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:onClick="@{() -> viewModel.setModeChange()}">
+                            <ImageView
+                                android:id="@+id/iv_camera"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_dpb_homepage_video_grey"/>
+                            <ImageView
+                                android:id="@+id/ic_recording_dot"
+                                android:layout_width="@dimen/ble_entrance_recording_dot_width"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="18dp"
+                                android:visibility="visible"
+                                android:src="@drawable/ic_recording_dot_white"
+                                app:recordStatus="@{viewModel.isRecordMode() || viewModel.isAutoRec()}"/>
+                        </FrameLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/text_ble_cmd_notification"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="0.7"
+                        android:gravity="center"
+                        android:textSize="@dimen/ble_entrance_hint_text_size"
+                        android:textColor="@color/light_gray"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="2.6"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+                        <LinearLayout
+                            android:layout_width="120dp"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="top|center_horizontal"
+                            android:layout_marginEnd="4dp">
+                            <ImageView
+                                android:id="@+id/iv_browser"
+                                android:layout_width="70dp"
+                                android:layout_height="70dp"
+                                android:layout_gravity="center_horizontal"
+                                app:browserStatus="@{viewModel.isDPBWifiConnected()}"/>
+                            <TextView
+                                android:id="@+id/tv_browser"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:text="@string/browser"
+                                android:textSize="@dimen/ble_entrance_settings_text_size"
+                                app:connectStatus="@{viewModel.isDPBWifiConnected()}" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="120dp"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="top|center_horizontal">
+                            <ImageView
+                                android:id="@+id/iv_liveview"
+                                android:layout_width="70dp"
+                                android:layout_height="70dp"
+                                app:liveViewStatus="@{viewModel.isDPBWifiConnected()}"/>
+                            <TextView
+                                android:id="@+id/tv_liveview"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:layout_marginTop="5dp"
+                                android:text="@string/live_streaming"
+                                android:textSize="@dimen/ble_entrance_settings_text_size"
+                                app:connectStatus="@{viewModel.isDPBWifiConnected()}"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </LinearLayout>
+</layout>

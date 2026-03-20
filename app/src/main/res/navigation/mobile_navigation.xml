@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_fw_sync">
+
+    <fragment
+        android:id="@+id/nav_fw_sync"
+        android:name="com.transcend.bcr.firmware.FirmwareSyncFragment"
+        tools:layout="@layout/fragment_firmware_sync"/>
+
+    <fragment
+        android:id="@+id/nav_fw_download"
+        android:name="com.transcend.bcr.firmware.FirmwareDownloadFragment"
+        tools:layout="@layout/fragment_firmware_download"/>
+
+    <fragment
+        android:id="@+id/nav_fw_upgrade"
+        android:name="com.transcend.bcr.firmware.FirmwareUpgradeFragment"
+        tools:layout="@layout/fragment_firmware_upgrade"/>
+
+    <fragment
+        android:id="@+id/nav_epo_upgrade"
+        android:name="com.transcend.bcr.epo.EpoUpgradeFragment"
+        tools:layout="@layout/fragment_epo_upgrade"/>
+
+    <fragment
+        android:id="@+id/nav_history"
+        android:name="com.transcend.bcr.home.HistoryFragment"
+        tools:layout="@layout/fragment_history"/>
+
+    <fragment
+        android:id="@+id/nav_product_list"
+        android:name="com.transcend.bcr.setup.ProductListFragment"
+        android:label="@string/select_your_camera"
+        tools:layout="@layout/fragment_product_list"/>
+
+    <fragment
+        android:id="@+id/nav_home_wifi"
+        android:name="com.transcend.bcr.home.WifiHomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home_wifi"/>
+
+    <fragment
+        android:id="@+id/nav_epo_download"
+        android:name="com.transcend.bcr.epo.EpoDownloadFragment"
+        tools:layout="@layout/fragment_epo_download"/>
+
+    <fragment
+        android:id="@+id/nav_home_ble"
+        android:name="com.transcend.bcr.home.BLEHomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home_ble"/>
+
+    <action
+        android:id="@+id/action_global_to_home"
+        app:destination="@+id/nav_home_ble"
+        app:popUpTo="@+id/nav_home_ble"
+        app:popUpToInclusive="false"
+        app:launchSingleTop="true" />
+
+    <fragment
+        android:id="@+id/nav_home_scsi"
+        android:name="com.transcend.bcr.home.ScsiHomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home_scsi"/>
+
+    <fragment
+        android:id="@+id/nav_tutorial_ble_on"
+        android:name="com.transcend.bcr.setup.BLETutorialOnFragment"
+        android:label="@string/pairing_your_camera"
+        tools:layout="@layout/fragment_ble_tutorial_on"/>
+
+    <fragment
+        android:id="@+id/nav_tutorial_type_c"
+        android:name="com.transcend.bcr.setup.TypeCTutorialOnFragment"
+        android:label="@string/pairing_your_camera"
+        tools:layout="@layout/fragment_ble_tutorial_on"/>
+
+    <fragment
+        android:id="@+id/nav_tutorial_ble_pair"
+        android:name="com.transcend.bcr.setup.BLETutorialPairFragment"
+        android:label="@string/pairing_your_camera"
+        tools:layout="@layout/fragment_ble_tutorial_pair"/>
+
+    <fragment
+        android:id="@+id/nav_tutorial_wifi_on"
+        android:name="com.transcend.bcr.setup.WiFiTutorialOnFragment"
+        android:label="@string/pairing_your_camera"
+        tools:layout="@layout/fragment_wifi_tutorial_on"/>
+
+    <fragment
+        android:id="@+id/nav_tutorial_wifi_pair"
+        android:name="com.transcend.bcr.setup.WiFiTutorialPairFragment"
+        android:label="@string/pairing_your_camera"
+        tools:layout="@layout/fragment_wifi_tutorial_pair"/>
+
+    <fragment
+        android:id="@+id/nav_liveview"
+        android:name="com.transcend.bcr.liveview.LiveViewFragment"
+        android:label="@string/live_streaming"
+        tools:layout="@layout/fragment_liveview" />
+
+    <fragment
+        android:id="@+id/nav_landliveview"
+        android:name="com.transcend.bcr.liveview.LandLiveViewFragment"
+        android:label="@string/live_streaming"
+        tools:layout="@layout/fragment_landliveview" />
+
+    <fragment
+        android:id="@+id/nav_browser"
+        android:name="com.transcend.bcr.browser.BrowserFragment"
+        android:label="@string/remote"/>
+
+    <action
+        android:id="@+id/action_global_to_browser"
+        app:destination="@+id/nav_browser"
+        app:popUpTo="@+id/nav_browser"
+        app:popUpToInclusive="false"
+        app:launchSingleTop="true" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.transcend.bcr.settings.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/nav_wifi_list"
+        android:name="com.transcend.bcr.setup.WifiListFragment"
+        tools:layout="@layout/fragment_wifi_list"/>
+
+    <fragment
+        android:id="@+id/nav_player"
+        android:name="com.transcend.bcr.browser.PlayerFragment"
+        tools:layout="@layout/fragment_player" />
+
+    <fragment
+        android:id="@+id/nav_download"
+        android:name="com.transcend.bcr.browser.LocalFragment"
+        android:label="@string/download"
+        tools:layout="@layout/fragment_browser" />
+
+    <fragment
+        android:id="@+id/nav_dpb10"
+        android:name="com.transcend.bcr.browser.OTGFragment"
+        android:label="@string/download"
+        tools:layout="@layout/fragment_browser" />
+
+    <fragment
+        android:id="@+id/nav_photo_viewer"
+        android:name="com.transcend.bcr.browser.PhotoViewerFragment"
+        tools:layout="@layout/fragment_photo_viewer"/>
+
+    <fragment
+        android:id="@+id/nav_trim_video"
+        android:name="com.transcend.bcr.browser.TrimVideoFragment"
+        tools:layout="@layout/fragment_trim_video" />
+
+    <fragment
+        android:id="@+id/nav_feedback"
+        android:name="com.transcend.bcr.support.FeedbackFragment"
+        tools:layout="@layout/fragment_feedback" />
+
+    <fragment
+        android:id="@+id/nav_eula"
+        android:name="com.transcend.bcr.support.EULAFragment"
+        tools:layout="@layout/fragment_webview" />
+
+    <fragment
+        android:id="@+id/nav_welcome"
+        android:name="com.transcend.bcr.setup.WelcomeFragment"
+        tools:layout="@layout/fragment_welcome"/>
+
+    <fragment
+        android:id="@+id/nav_help"
+        android:name="com.transcend.bcr.support.HelpFragment"
+        tools:layout="@layout/fragment_webview" />
+
+    <fragment
+        android:id="@+id/nav_open_source"
+        android:name="com.transcend.bcr.support.OpenSourceFragment"
+        tools:layout="@layout/fragment_webview" />
+
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="com.transcend.bcr.support.AboutFragment"
+        tools:layout="@layout/fragment_about" />
+
+    <fragment
+        android:id="@+id/nav_tutorial_ble_reset"
+        android:name="com.transcend.bcr.setup.BLETutorialResetFragment"
+        tools:layout="@layout/fragment_ble_tutorial_reset" />
+
+    <fragment
+        android:id="@+id/nav_dpb_list"
+        android:name="com.transcend.bcr.support.DeviceListFragment"
+        tools:layout="@layout/fragment_device_list" />
+
+    <fragment
+        android:id="@+id/nav_find_dpb"
+        android:name="com.transcend.bcr.support.FindDeviceFragment"
+        tools:layout="@layout/fragment_find_device" />
+</navigation>

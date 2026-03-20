@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="drawerTextColor">#FFFFFF</color>
+    <color name="alertDialogBackgroundColor">#272727</color>
+    <color name="textColor">#F3F3F3</color>
+    <color name="menuItemDisableColor">#545454</color>
+    <color name="feedbackBackgroundColor">#000000</color>
+    <color name="feedbackEditTextColor">#272727</color>
+    <color name="itemTextColor">#545454</color>
+    <color name="itemTextLightColor">#F3F3F3</color>
+    <color name="menuIconColor">#FFFFFF</color>
+    <color name="clip_gray">#F3F3F3</color>
+    <color name="clip_text_gray">#000000</color>
+
+    <color name="colorControlActivated">#EA0000</color>
+    <color name="colorSwitchThumbNormal">@color/colorLightLightGray</color>
+    <color name="colorSwitchForeground">#A6A6A6</color>
+    <color name="splashBackground">@color/color_dark</color>
+    <color name="dialogPrimaryColor">@color/colorWhite</color>
+    <color name="settingsIconColor">@color/colorWhite</color>
+    <color name="settingsTextColor">#F3F3F3</color>
+    <color name="dialogTextColor">#0584ff</color>
+    <color name="resolutionBackground">#424242</color>
+    <color name="fwVersion">#0584ff</color>
+
+</resources>

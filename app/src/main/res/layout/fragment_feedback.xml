@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/feedbackBackgroundColor">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottom_layout">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/text_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/name" />
+
+            <EditText
+                android:id="@+id/input_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_name"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="center_vertical"
+                android:hint="@string/required"
+                android:inputType="textLongMessage"
+                android:maxLines="1"
+                android:textColorHint="@color/c_04" />
+
+            <TextView
+                android:id="@+id/text_email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/input_name"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/email" />
+
+            <EditText
+                android:id="@+id/input_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_email"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="center_vertical"
+                android:hint="@string/required"
+                android:inputType="textEmailAddress"
+                android:textColorHint="@color/c_04"/>
+
+            <TextView
+                android:id="@+id/text_sn_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/input_message"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/framework_sn_number" />
+
+            <ImageView
+                android:id="@+id/sn_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/text_sn_number"
+                android:layout_toEndOf="@+id/text_sn_number"
+                android:src="@drawable/ic_feedback_sn_info_grey" />
+
+            <EditText
+                android:id="@+id/input_sn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_sn_number"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="center_vertical"
+                android:textColorHint="@color/c_04" />
+
+            <TextView
+                android:id="@+id/text_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/input_email"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/feedback_title_category" />
+
+            <Spinner
+                android:id="@+id/spinner_category"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_category"
+                android:background="@color/feedbackEditTextColor"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/text_feature"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/spinner_category"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/feedback_title_features" />
+
+            <Spinner
+                android:id="@+id/spinner_feature"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_feature"
+                android:background="@color/feedbackEditTextColor"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/text_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/spinner_feature"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/question" />
+
+            <EditText
+                android:id="@+id/input_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_message"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="left"
+                android:hint="@string/required"
+                android:inputType="textMultiLine"
+                android:lines="10"
+                android:textColorHint="@color/c_04"/>
+
+            <TextView
+                android:id="@+id/text_device"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/input_sn"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/device" />
+
+            <Spinner
+                android:id="@+id/spinner_device"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_device"
+                android:background="@color/feedbackEditTextColor"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/text_drive_pro_model"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/spinner_device"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/driveprobody_model" />
+
+            <EditText
+                android:id="@+id/input_drive_pro_model"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_drive_pro_model"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="center_vertical"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/text_fw_ver"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/input_drive_pro_model"
+                android:gravity="bottom"
+                android:textColor="@color/feedbackTextColor"
+                android:text="@string/firmware_version" />
+
+            <EditText
+                android:id="@+id/input_fw_ver"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/text_fw_ver"
+                android:background="@color/feedbackEditTextColor"
+                android:gravity="center_vertical"
+                android:maxLines="1" />
+        </RelativeLayout>
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@id/bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center">
+
+        <android.widget.Button
+            android:id="@+id/btn_send"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_red"
+            android:text="@string/send"
+            android:textAllCaps="false"
+            android:textColor="@color/colorWhite" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/feedback_progress_bar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:visibility="invisible">
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:theme="@style/ProgressBar" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,526 @@
+<resources>
+    <string name="browser">브라우저</string>
+    <string name="settings">설정</string>
+    <string name="playback">재생</string>
+    <string name="about">정보</string>
+    <string name="storage">저장 폴더</string>
+    <string name="delete">삭제</string>
+    <string name="information">정보</string>
+    <string name="upload">업로드</string>
+    <string name="download">다운로드</string>
+    <string name="open_in">기타</string>
+    <string name="video">동영상</string>
+    <string name="resolution">해상도</string>
+    <string name="video_length">비디오 저장 단위</string>
+    <string name="video_stamp">시간 입력</string>
+    <string name="video_label">비디오 라벨</string>
+    <string name="video_loop">덮어 쓰기</string>
+    <string name="video_looping">덮어쓰기</string>
+    <string name="device">제품</string>
+    <string name="microphone">마이크</string>
+    <string name="date_time">날짜 / 시간</string>
+    <string name="wifi_band">Wi-Fi 채널</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="system">시스템</string>
+    <string name="format_sdcard">메모리 카드 포맷</string>
+    <string name="synctime">시간 동기화</string>
+    <string name="upgrade_firmware">펌웨어 업그레이드</string>
+    <string name="download_path">다운로드 위치</string>
+    <string name="terms_of_use">사용 약관</string>
+    <string name="firmware_version">펌웨어 버전</string>
+    <string name="free_space">사용가능 공간</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi 비밀번호</string>
+    <string name="light_frequency">주사율</string>
+    <string name="ssid">SSID</string>
+    <string name="pass">비밀번호</string>
+    <string name="warning">경고</string>
+    <string name="share">공유</string>
+
+    <string name="title_photo">사진</string>
+    <string name="title_emr_video">이벤트 비디오</string>
+    <string name="title_audio">오디오 레코딩</string>
+
+    <string name="media_selected">%1$d 파일 선택</string>
+    <string name="select">선택</string>
+    <string name="select_all">모두 선택</string>
+    <string name="deselect_all">모두 해제</string>
+
+    <string name="today">오늘</string>
+    <string name="yesterday">어제</string>
+
+    <string name="hr"> 시간</string>
+    <string name="hour">%1$d 시간</string>
+    <string name="hours">%1$d 시간</string>
+    <string name="min"> 분</string>
+    <string name="minute">%1$d 분</string>
+    <string name="minutes">%1$d 분</string>
+    <string name="second">%1$d 초</string>
+    <string name="seconds">%1$d 초</string>
+
+    <string name="monday">월요일</string>
+    <string name="tuesday">화요일</string>
+    <string name="wednesday">수요일</string>
+    <string name="thursday">목요일</string>
+    <string name="friday">금요일</string>
+    <string name="saturday">토요일</string>
+    <string name="sunday">일요일</string>
+
+    <string name="ok">OK</string>
+    <string name="apply">적용</string>
+    <string name="cancel">취소</string>
+    <string name="edit">편집</string>
+    <string name="back">뒤로</string>
+    <string name="parent">뒤로</string>
+    <string name="yes">예</string>
+    <string name="no">아니오</string>
+    <string name="show">표시함</string>
+    <string name="hide">표시하지 않음</string>
+    <string name="never">해제</string>
+    <string name="enable">사용</string>
+    <string name="disable">사용안함</string>
+    <string name="on">사용</string>
+    <string name="off">사용안함</string>
+    <string name="retry">재시도</string>
+    <string name="ignore">무시</string>
+    <string name="postpone">연기</string>
+
+    <string name="upgrade">업그레이드</string>
+
+    <string name="local">로컬 저장장치</string>
+    <string name="remote">기타 저장장치</string>
+
+    <string name="high">높음</string>
+    <string name="medium">중간</string>
+    <string name="low">낮음</string>
+
+    <string name="ten_seconds">10\n초</string>
+    <string name="thirty_seconds">30\n초</string>
+
+    <string name="one_minute">1\n분</string>
+    <string name="three_minutes">3\n분</string>
+    <string name="five_minutes">5\n분</string>
+    <string name="ten_minutes">10\n분</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string>
+    <string name="dimension_medium">1080P\n+\n720P</string>
+    <string name="dimension_low">720P\n+\n720P</string>
+
+    <string name="sdcard_used">사용 중&#160;</string>
+    <string name="sdcard_available">사용가능 공간&#160;</string>
+    <string name="sdcard_capacity">메모리 카드 용량&#160;</string>
+    <string name="sdcard_remove">메모리카드를 삽입해주십시오</string>
+    <string name="sdcard_error">메모리카드 에러가 발생하였습니다</string>
+    <string name="no_sdcard">메모리카드 없음</string>
+
+    <string name="please_wait">잠시만 기다려 주십시오…</string>
+    <string name="please_check_connection">Wi-Fi 연결상태를 확인하십시오</string>
+    <string name="disconnect_device">기기와 연결할 수 없습니다!</string>
+    <string name="connecting_device">연결 중…</string>
+    <string name="sync_with_phone">휴대폰 동기화…</string>
+    <string name="getting_list">진행중…</string>
+    <string name="uploading">업로드…</string>
+    <string name="downloading">다운로드중입니다…</string>
+    <string name="start_recording">녹화가 시작되었습니다…</string>
+    <string name="stop_recording">녹화가 중단되었습니다…</string>
+
+    <string name="limit_length_name">이름는 1~32자 이내로 입력하셔야 합니다</string>
+    <string name="limit_length_ssid">SSID는 1~32자 이내로 입력하셔야 합니다</string>
+    <string name="limit_length_pass">비밀번호는 8~26자 이내로 입력하셔야 합니다</string>
+
+    <string name="ask_exit_app">종료하시겠습니까?</string>
+    <string name="ask_refresh">파일 목록을 다시 불러오시겠습니까?</string>
+    <string name="ask_delete">정말로 삭제하시겠습니까?</string>
+    <string name="ask_download">다운로드?</string>
+    <string name="ask_format_sdcard">포맷을 실행하시곘습니까?</string>
+    <string name="ask_upgrade_firmware">업그레이드를 실행하시겠습니까?</string>
+    <string name="ask_sync_time">휴대폰과 기기 시간 동기화</string>
+
+    <string name="please_update_wifi_ssid_pass">Wi-Fi SSID 및 비밀번호를 업데이트하세요.</string>
+    <string name="update_new_pass">새로운 암호를 사용하시겠습니까?</string>
+    <string name="set_default_device_title">기본 장치로 설정</string>
+    <string name="set_default_device_detail">기본 장치는 앱 실행 후 자동으로 연결됩니다.</string>
+
+    <string name="confirm_exit_app">앱 종료 후에도 촬영이 계속됩니다</string>
+    <string name="confirm_refresh">파일 목록이 재생성됩니다</string>
+    <string name="confirm_format_sdcard">모든 파일이 삭제됩니다</string>
+    <string name="confirm_upgrade_firmware">업그레이드 중 전원을 끄지 마십시오</string>
+
+    <string name="get_list_failed">리스트 가져오기 실패</string>
+    <string name="get_list_canceled">리스트 가져오기 취소</string>
+
+    <string name="delete_done">이미 지워진 파일 입니다.</string>
+    <string name="delete_failed">삭제 에러</string>
+    <string name="delete_canceled">삭제 취소</string>
+
+    <string name="upload_failed">업로드 에러</string>
+    <string name="upload_canceled">업로드 취소</string>
+
+    <string name="download_failed">다운로드 에러</string>
+    <string name="download_canceled">다운로드 취소</string>
+
+    <string name="settings_failed">설정 에러</string>
+    <string name="settings_canceled">설정 취소</string>
+
+    <string name="format_sdcard_ok">완료되었습니다</string>
+    <string name="format_sdcard_failed">오류가 발생하였습니다</string>
+    <string name="format_sdcard_canceled">취소되었습니다</string>
+
+    <string name="upgrade_firmware_ok">완료되었습니다</string>
+    <string name="upgrade_firmware_failed">오류가 발생하였습니다</string>
+    <string name="upgrade_firmware_canceled">취소되었습니다</string>
+    <string name="upgrade_firmware_available">최신 버전 %1$s 을 사용할 수 있습니다</string>
+    <string name="upgraded_firmware">현재의 펌웨어가 최신 버전입니다</string>
+    <string name="upgrading_firmware">펌웨어 업그레이드 중…</string>
+
+    <string name="epo_download_description_title">GPS 신호 수신 시간을 향상하려면 DrivePro Body를 최신 EPO 파일로 업데이트하세요.</string>
+    <string name="epo_upgrade_description_title">최신 EPO 파일을 DrivePro Body에 업로드하세요.</string>
+    <string name="epo_upgrade_description_content">EPO 파일을 사용하면 DrivePro Body가 GPS 위성 위치를 예측하여 위치 확인 속도를 높일 수 있습니다.</string>
+    <string name="epo_upgrade_title">EPO 파일 업로드</string>
+    <string name="epo_download_title">최신 EPO 파일을 다운로드하세요</string>
+
+    <string name="empty_list">파일 없음</string>
+    <string name="select_a_folder">폴더를 선택하십시오</string>
+    <string name="use_default">기본값</string>
+    <string name="not_enough_space">저장 공간이 부족합니다!</string>
+
+    <string name="battery_is_charging">충전 배터리…</string>
+    <string name="battery_is_exhausted">다 쓴 배터리…</string>
+    <string name="battery_is_low">배터리 부족</string>
+    <string name="battery_is_exhausted_wifi_disconnect">DrivePro Body Wi-Fi가 꺼집니다</string>
+    <string name="battery_is_exhausted_and_disconnect">@string/battery_is_low</string>
+
+    <string name="please_turn_off_dpb_wifi">DrivePro Body Wi-Fi를 끄세요.</string>
+
+    <string name="device_not_found">장치를 찾을 수 없음</string>
+    <string name="device_not_found_detail">기기의 전원을 켜고 기기가 휴대폰 근처에 있는지 확인하세요.</string>
+
+    <string name="memory_is_exhausted">지친 메모리…</string>
+    <string name="memory_is_low">메모리 부족…</string>
+
+
+    <string name="snapshot">스냅 사진</string>
+    <string name="filter">필터</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">장치가 녹색으로 깜박일 때까지 버튼을 눌러주시기 바랍니다.</string>
+    <string name="press_and_hold_button">홀드 버튼</string>
+    <string name="press_and_hold_the_side_button">DrivePro Body 측면에 있는 버튼을 길게 누릅니다.</string>
+    <string name="please_start_connection">연결 중</string>
+
+    <string name="home">홈</string>
+    <string name="download_storage">내 저장장치</string>
+    <string name="live_streaming">라이브 보기</string>
+    <string name="help">도움말</string>
+    <string name="feedback">사용자 피드백</string>
+
+    <string name="name">이름</string>
+    <string name="email">이메일</string>
+    <string name="region">지역</string>
+    <string name="deviceinfo">기기 정보</string>
+    <string name="question">기기 정보</string>
+    <string name="required">필수 입력</string>
+    <string name="send">전송</string>
+    <string name="checkbox_license">트랜센드의 \"이용 약관\"및 \"개인정보취급(처리)방침\"을 잘 확인하였으며 이에 동의합니다.</string>
+    <string name="terms_of_use_notice">이용 약관</string>
+    <string name="privacy_policy">개인정보취급(처리)방침</string>
+
+    <string name="auto_connect">자동 연결</string>
+    <string name="make_sure_internet">인터넷에 연결되었는지 확인해 주시기 바랍니다.</string>
+    <string name="make_sure_dpb_wifi_connect">Wi-Fi 연결 확인</string>
+
+    <string name="version_app">어플리케이션 버젼</string>
+    <string name="oss">오픈 소스 상태</string>
+
+    <string name="next">다음</string>
+    <string name="select_your_camera">카메라 선택하기</string>
+    <string name="select_your_camera_wifi">DrivePro Body네트워크 선택</string>
+    <string name="add_new_device">새 장치 추가</string>
+    <string name="add_your_device_manually">수동으로 장치 추가</string>
+    <string name="my_device">내 장치</string>
+    <string name="power_on_device">기기 전원</string>
+    <string name="config_work_after_next_reboot">다음 재부팅 후 설정이 작동합니다.</string>
+    <string name="press_btn_to_pair_device">장치에서 신호음이 들릴 때까지 버튼을 계속 눌러주시기 바랍니다.</string>
+
+    <string name="power_saving_mode_1080P">1080P 30FPS (절전)</string>
+    <string name="power_saving_mode_720P">720P 30FPS (절전)</string>
+    <string name="auto_mode_note1">오토 모드는 해상도가 1440P 30FPS일때만 지원됩니다.</string>
+    <string name="auto_mode_note2">오토 모드는 이미지의 움직임에 따라 자동으로 손떨림 보정 또는 HDR을 활성화합니다.</string>
+    <string name="auto_mode_setting">오토 모드가 켜져 있는 동안에는 이 설정을 조정할 수 없습니다.</string>
+    <string name="auto_mode">오토 모드</string>
+
+    <string name="connect">연결 중</string> 
+     <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string> 
+     <string name="copyright_lower_line">All rights reserved.</string> 
+     <string name="date">날짜</string> 
+     <string name="done">완료</string>
+
+    <string name="buffered_video_length">버퍼모드 녹화 시간</string>
+    <string name="image_stabilization">이미지 안정화</string>
+    <string name="default_recording_mode">녹화 모드 초기화</string>
+
+    <string name="infrared_led">적외선 LED</string> 
+     <string name="watermark">워터마크</string> 
+     <string name="stealth_mode">스텔스 모드</string>
+
+    <string name="photo">사진</string>
+     <string name="please_check_internet">인터넷 상태를 확인해 주십시오.</string>
+     <string name="str24hr">24시간</string>
+     <string name="str50hz">50 Hz</string>
+     <string name="str60hz">60 Hz</string>
+
+    <string name="all">모두</string>
+     <string name="am_pm">AM/PM</string>
+     <string name="auto">자동</string>
+     <string name="close">닫기</string>
+     <string name="complete">백업이 완료되었습니다.</string>
+     <string name="confirm">확인</string>
+
+    <string name="date_format">날짜 표시</string>
+     <string name="device_settings">제품 설정</string>
+     <string name="d_m_y">D/M/Y</string>
+     <string name="fhd">FHD</string>
+     <string name="hd">HD</string>
+     <string name="license">License</string>
+
+    <string name="manual">수동</string>
+     <string name="m_d_y">M/D/Y</string>
+     <string name="mins">분</string>
+     <string name="success">성공</string>
+     <string name="time_format">시간 표시</string>
+     <string name="version">버전</string>
+     <string name="video_settings">동영상 설정</string>
+     <string name="y_m_d">Y/M/D</string>
+
+    <string name="time_stamp">타임 스탬프</string>
+     <string name="msg_thanks">소중한 의견 감사합니다.</string>
+     <string name="msg_send_email_later">네트워크 에러, 피드백은 잠시 후 메일로 발신됩니다.</string> 
+    <string name="scan">스캔</string> 
+    <string name="ble_not_supported">블루투스를 연결하기에 배터리가 부족합니다.</string>
+
+    <string name="led_indicator">LED 표시등</string>
+     <string name="buzzer">비프음</string>
+     <string name="ble_device_name">블루투스 장치 이름</string>
+     <string name="gps_data">GPS 데이터</string>
+     <string name="scan_ble_device">블루투스 연결하기</string>
+     <string name="battery">배터리</string>
+     <string name="seconds_text">초</string>
+
+    <string name="connecting">연결중…</string>
+     <string name="pairing_your_camera">카메라 연결</string>
+    <string name="connecting_your_camera">DrivePro Body 연결</string>
+     <string name="please_connect_to_wifi_ssid">에 연결해주세요 DrivePro Body WiFi</string>
+     <string name="buffering_mode">버퍼 모드</string>
+     <string name="recording_mode">녹화 모드</string>
+
+    <string name="wifi_ssid_connected">Wi-Fi SSID XXX에 연결 되었습니다.</string>
+     <string name="invalid_mail_address">사용할 수 없는 메일 주소입니다.</string>
+     <string name="disconnect_ble_device">블루투스 연결 해제하기</string>
+     <string name="ble_device_disconnected">블루투스가 연결이 끊겼습니다.</string>
+     <string name="connected_to_pc">PC에 연결되었습니다.</string>
+
+    <string name="invalid_email">유효하지 않은 이메일 주소</string>
+    <string name="invalid_message">댓글 섹션은 비워 둘 수 없습니다.</string>
+    <string name="invalid_name">유효하지 않은 이름</string>
+
+    <string name="opening_wifi">Wi-Fi 사용 설정 중…</string>
+    <string name="scanning_dpb_around">DrivePro Body 장치 검색</string>
+
+    <string name="gps_disable">GPS를 활성화 해야 합니다!</string>
+    <string name="check_gps">GPS 서비스가 켜져 있는지 확인하십시오.</string>
+    <string name="saving_file">복구 중</string>
+
+    <string name="file_exist">파일이 이미 존재합니다.</string>
+
+    <string name="deleting_file">삭제 중</string>
+
+    <string name="download_done">다운로드 완료</string>
+
+    <string name="update_database">데이터 업데이트</string>
+    <string name="update_database_date_time">날짜 업데이트</string>
+    <string name="whether_update_database">최신 버전을 입니까？</string>
+    <string name="confirm_update_database_with_cloud">업데이트하는 동안 인터넷 연결을 끊지 마세요.</string>
+
+    <string name="ask_upgrade_firmware_and_show_cur_ver">%1$s 버전을 실행 중입니다. 지금 업데이트 하시겠습니까？</string>
+
+    <string name="check_self_internet">업데이트하기 전에 인터넷이 연결 되었는지 확인하세요.</string>
+
+    <string name="maximum_number_of_devices_reached_please_remove_some_devices">최대 장치 수에 도달했습니다. 일부 기기를 제거하시기 바랍니다.</string>
+
+    <string name="please_enter_wifi_ssid_and_password">Wi-Fi SSID와 비밀번호를 입력하세요.</string>
+    <string name="please_enter_wifi_password">Wi-Fi 비밀번호를 입력하십시오. (기본값: %1$s)</string>
+
+    <string name="notification_enter_wifi_password_title">Wi-Fi 비밀번호를 입력하십시오.</string>
+    <string name="notification_enter_wifi_password_content">기본값: %1$s</string>
+
+    <string name="to_reset_bluetooth">블루투스 리셋하기:</string>
+    <string name="tap_bluetooth_in_settings">1. \"설정\" 메뉴에서 \"Bluetooth\"를 선택하세요.</string>
+    <string name="forget_bluetooth_pairing_with_the_camera">2. 페어링 된 바디캠을 선택 후 연결 해제 혹은 이 기기 지우기를 선택하세요.</string>
+    <string name="return_to_the_drive_pro_body">3. DrivePro Body  앱으로 돌아오세요.</string>
+    <string name="open_bluetooth_settings_menu">\"설정\" 메뉴에서 \"Bluetooth\"를 선택하세요</string>
+
+    <string name="updating">업데이트 중…</string>
+    <string name="update_failed">업데이트 실패</string>
+    <string name="update_done">업데이트 완료</string>
+    <string name="update_later">나중에 업데이트</string>
+
+    <string name="connected">연결됨</string>
+    <string name="status_connected">@string/connected</string>
+
+    <string name="not_now">지금이 아닙니다</string>
+    <string name="more">파일 더보기</string>
+    <string name="firmware_update_slogan">최신 펌웨어는 성능 업그레이드를 보장합니다</string>
+    <string name="fw_remind_title">알림</string>
+    <string name="fw_download_description_title">정보 업데이트</string>
+    <string name="fw_download_description_content">인터넷에서 최신 정보와 DrivePro Body 펌웨어를 다운로드하세요.</string>
+    <string name="fw_download_remind_content">업데이트를 다운로드하려면 가능하면 Wi-Fi를 사용하는 것이 좋습니다. Cellular Mobile 연결을 사용하려면 로밍 환경에있을 때를 포함하여 Cellular Mobile Network로 데이터를 다운로드 할 경우 추가 요금이 발생할 수 있습니다. 더 많은 정보는 네트워크 공급자에게 문의하시기 바랍니다.</string>
+    <string name="fw_download_size_title">다운로드 크기</string>
+    <string name="fw_download_downloading">@string/downloading</string>
+    <string name="fw_download_button">다운로드</string>
+
+    <string name="fw_upgrade_version_title">@string/version</string>
+    <string name="fw_upgrade_info_title">새로운 정보</string>
+    <string name="fw_upgrade_remind_content">셀룰러 모바일 네트워크는 필요하지 않습니다. 펌웨어를 업그레이드 할 때 Wi-Fi를 끄거나 DrivePro Body의 전원을 끄지 마세요.</string>
+    <string name="fw_upgrade_button">업데이</string>
+    <string name="fw_upgrade_complete">완료되었습니다. DrivePro Body의 전원을 켜고 Wi-Fi를 다시 켜세요.</string>
+
+    <string name="msg_please_enable_wifi">Wi-Fi를 활성화하세요</string>
+    <string name="rate_dialog_title">DrivePro Body가 만족스러우십니까?</string>
+    <string name="rate_dialog_ask_rate_title">Google Play 스토어에서 이 앱을 평가하세요</string>
+    <string name="rate_dialog_store">평가</string><!--Need formal translation-->
+    <string name="rate_dialog_later">지금은 아닙니다</string>
+
+    <string name="default_password">임시 비밀번호: %1$s</string><!--Need formal translation-->
+
+    <string name="recording">녹화중…</string>
+    <string name="buffering">버퍼…</string><!--Need formal translation-->
+
+    <string name="auto_shutdown">저장 공간 거의 가득 참</string><!--Need formal translation-->
+    <string name="msg_memory_is_exhausted">저장 공간 거의 가득 참</string><!--Need formal translation-->
+
+    <string name="sdcard">SD 카드</string>
+    <string name="internal_storage">내부 저장소</string><!--Need formal translation-->
+    <string name="msg_new_folder">폴더 추가</string>
+    <string name="untitled_folder">새 폴더</string>
+    <string name="toast_invalid_name">사용 가능한 문자로 파일명을 설정해 주십시오</string>
+    <string name="duplicate_name">중복된 이름</string>
+    <string name="dialog_request_write_permission">SD 카드의 가장 바깥 쪽 레이어를 선택하고 액세스를 허용하세요.</string>
+    <string name="new_folder_name">이름</string>
+
+    <string name="not_supported_pid_title">앱을 업데이트하거나 문의하시기 바랍니다.</string>
+    <string name="not_supported_pid_store">앱 스토어</string>
+    <string name="not_supported_pid_feedback">피드백</string>
+
+    <string name="feedback_wifi_problem_category">Wi-Fi 문제</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">Wi-Fi를 찾을 수 없습니다</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">연결할 수 없습니다</string>
+
+    <string name="feedback_live_view_category">라이브 뷰</string>
+    <string name="feedback_live_view_black_screen">블랙 스크린 현상</string>
+
+    <string name="feedback_browse_file_category">파일 찾아보기</string>
+    <string name="feedback_browse_file_no_files">파일이 없습니다</string>
+    <string name="feedback_browse_file_playback_issue">재생 문제</string>
+    <string name="feedback_browse_file_download_issue">다운로드 문제</string>
+    <string name="feedback_browse_file_share_file">파일 공유</string>
+
+    <string name="feedback_device_settings_category">기기 설정</string>
+    <string name="feedback_device_settings_unable_to_store_settings">설정을 저장할 수 없습니다</string>
+    <string name="feedback_device_settings_firmware_upgrade">펌웨어 업그레이드</string>
+    <string name="feedback_device_settings_date_time_issues">날짜/시간 문제</string>
+
+    <string name="feedback_others_issues_category">기타 문제</string>
+    <string name="feedback_others_issues_memory_card">메모리 카드</string>
+    <string name="feedback_others_issues_file_issues">파일 문제</string>
+    <string name="feedback_others_issues_battery_issues">배터리 문제</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">전원을 켜거나 끌 수 없습니다</string>
+    <string name="feedback_others_issues_image_quality">화질</string>
+
+    <string name="feedback_others">기타</string>
+
+    <string name="driveprobody_model">DrivePro Body 모델</string>
+    <string name="feedback_title_category">카테고리</string>
+    <string name="feedback_title_features">주요 특징</string>
+
+    <string name="refresh">업데이</string>
+    <string name="loading">준비중…</string>
+
+    <string name="toast_not_support_share">공유 기능을 지원하지 않는 파일입니다.</string>
+
+    <string name="settings_video_label_subtitle">문자와 숫자만 허용됩니다.</string>
+
+    <string name="memory_is_exhausted_stop_recording">저장 공간이 부족합니다. 녹음이 종료되었습니다.</string>
+    <string name="memory_is_exhausted_no_liveview">저장 공간이 부족합니다. 라이브 스트리밍을 사용할 수 없습니다.</string>
+
+    <string name="framework_welcome_title">DrivePro Body에 오신 것을 환영합니다</string>
+    <string name="framework_welcome_content">"계속하려면&lt;a href="">사용자 라이센스 계약서&lt;/a>에 동의해야합니다."</string>
+
+    <string name="connect_from_system_wifi_setting">Wi-Fi 연결을 안정적으로 유지하려면 휴대폰의 Wi-Fi 연결 양식을 연결하세요.</string>
+    <string name="please_connect_to_ssid">%1$s에 연결하세요</string>
+    <string name="vpn_warning">VPN을 사용하는 경우 VPN을 끄고 다시 연결하세요.</string>
+
+    <string name="pair_to_device">%1$s에 연결</string>
+
+    <string name="trim_video_mute">오디오 트랙을 제거할까요?</string>
+    <string name="trim_video_10s">10 초</string>
+    <string name="trim_video_20s">20 초</string>
+    <string name="trim_video_30s">30 초</string>
+
+    <string name="view_as_list">리스트로 보기</string>
+    <string name="view_as_icons">아이콘으로 보기</string>
+
+    <string name="turnoffcellular">DrivePro Body와 Wi-Fi 연결을 설정하기 전에 먼저 모바일 데이터를 끄십시오.</string>
+    <string name="upgrade_fw_by_toolbox">펌웨어 업그레이드에 실패했습니다. DrivePro Body Toolbox를 사용하여 바디 카메라를 업데이트하십시오.</string>
+    <string name="for_search_around_device_request_location_permission">주변 기기를 검색하고 위치 권한을 활성화하세요</string>
+
+    <string name="about_enduser">사용자 라이센스 계약서</string>
+
+    <string name="wifi_tutorial_power_on">1. DrivePro™ Body 제품의 전원을 켭니다.</string>
+    <string name="wifi_tutorial_open_wifi">2. 버튼을 길게 눌러 Wi-Fi를 켭니다. LED 색상이 파란색으로 바뀝니다.</string>
+
+    <string name="please_enable_bluetooth">블루투스를 활성화하십시오</string> <!--Need formal translation-->
+    <string name="framework_agree">동의하다</string> <!--Need formal translation-->
+
+    <string name="fw_upgrade_low_battery_level">바디캠이 50% 이상 충전되어 있는지 확인하거나 전원을 연결하시기 바랍니다.</string>
+
+    <string name="rename_file">파일 이름 재설정</string>
+    <string name="location_history">위치 기록</string>
+    <string name="location_history_datetime">마지막 연결:</string>
+
+    <string name="sync_gps_dialog_title">GPS 동기화</string>
+    <string name="sync_gps_dialog_content">GPS 동기화를 활성화하면 모바일 기기의 위치가 Bluetooth를 통해 DrivePro Body와 공유됩니다.</string>
+    <string name="sync_gps_dialog_not_show_again">다시 표시하지 않음</string>
+    <string name="sync_gps_dialog_enable">활성화</string>
+
+    <string name="q_otg_permission_remind">DrivePro Body App이 아직 이 기기의 권한을 얻지 못했습니다. 기기의 가장 바깥쪽 레이어를 선택하고 액세스를 허용해 주시기 바랍니다.</string>
+
+    <string name="incorrect_password">비밀번호가 정확하지 않습니다</string>
+    <string name="unlock_device">장치 잠금 해제</string>
+    <string name="password_hint">띄어쓰기 없이 8~16 자리의 비밀번호를 입력하시기 바랍니다</string>
+
+    <string name="eis_note">가속도 센서를 기반으로 하는 손떨림 보정은 카메라의 진동을 감지하고 이미지를 역방향으로 움직여 영상을 부드럽고 원활하게 만들어줍니다. 하지만 사이즈 조정, 재배치, 자르기로 인해 화질에 영향을 줄 수 있습니다.</string>
+    <string name="eis_support">1440P/30FPS 와 1080P/30FPS 만 지원됩니다.</string>
+
+    <string name="storage_full">저장 공간이 가득 찼습니다</string>
+    <string name="storage_full_note">"브라우저"에서 파일을 삭제하거나 루프 녹화를 활성화할 수 있습니다.</string>
+    <string name="open_loop">루프 녹화를 활성화합니다</string>
+
+    <string name="permission_disable">시스템 설정으로 이동하여 DrivePro Body를 찾아 끄세요.</string>
+    <string name="permission_bottom_title">DrivePro Body는 다음 권한이 필요합니다</string>
+    <string name="permission_enter">앱 시작</string>
+    <string name="permission_location_hint">앱을 사용할 때 위치 기록</string>
+    <string name="permission_nearby">근처 기기 검색</string>
+    <string name="permission_bluetooth">Bluetooth</string>
+    <string name="permission_location">위치</string>
+    <string name="permission_all">DrivePro Body를 사용하려면 모든 권한에 동의해야 합니다.</string>
+    <string name="permission_dialog_location">DrivePro Body 앱이 위치에 접근하는 것을 허용하시겠습니까?</string>
+    <string name="permission_dialog_bluetooth">DrivePro Body 앱에 근처 기기 검색 권한을 부여해주세요.</string>
+
+    <string name="delete_file_dialog">3GB 이상의 파일을 삭제하는 것이 좋습니다.</string>
+    <string name="already_delete">삭제: </string>
+    <string name="full_card">카드가 가득 찼습니다.</string>
+    <string name="continue_recording">녹화를 계속할 수 있습니다</string>
+    <string name="soft_decode">현재 소프트웨어 디코딩을 사용 중이며, 재생이 원활하지 않을 수 있습니다.</string>
+    <string name="wearos_hint">스마트워치가 연결되었습니다. DrivePro Body 상태를 확인하고 빠른 설정 기능을 사용하려면 워치 앱을 이용하세요.</string>
+    <string name="wearos_support">DrivePro Body 40/70/30/60만 지원됩니다.</string>
+    <string name="wearos_open">워치 앱 열기</string>
+</resources>

@@ -1,0 +1,347 @@
+<resources>
+
+    <string name="browser">Göz Atıcısı</string>
+    <string name="settings">Ayarlar</string>
+    <string name="playback">Playback</string>
+    <string name="about">Yaklaşık</string>
+    <string name="storage">Depolama</string>
+    <string name="delete">Sil</string>
+    <string name="information">Bilgi</string>
+    <string name="upload">Yükleme</string>
+    <string name="download">Yükle</string>
+    <string name="open_in">Aç</string>
+    <string name="video">Video</string>
+    <string name="resolution">Çözünürlük</string>
+    <string name="video_length">Video Süresi</string>
+    <string name="video_stamp">Video Damgası</string>
+<string name="video_label">Video Etiketi</string>
+    <string name="video_loop">Döngü kaydı</string>
+    <string name="video_looping">Döngü Kaydı</string>
+    <string name="device">Cihaz</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="date_time">Tarih / Saat</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="system">Sistem</string>
+    <string name="format_sdcard">Kartı Biçimlendir</string>
+    <string name="synctime">Zaman Senkronize Edildi</string>
+    <string name="upgrade_firmware">Firmware Güncelle</string>
+    <string name="download_path">Yükleneceği yer</string>
+    <string name="terms_of_use">Kullanım Şartları</string>
+    <string name="firmware_version">Fırmware Sürümü</string>
+    <string name="free_space">Mevcut Alan</string>
+    <string name="wifi_ssid">Wi-Fi SSID</string>
+    <string name="wifi_pass">Wi-Fi Şifre</string>
+    <string name="light_frequency">Işık Frekansı</string>
+    <string name="ssid">SSID</string>
+    <string name="pass">Şifre</string>
+    <string name="warning">Uyarı</string>
+
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+
+    <string name="hr">s</string>
+    <string name="hour">%1$d Saat</string>
+    <string name="hours">%1$d Saat</string>
+    <string name="min">d</string>
+    <string name="minute">%1$d Dakika</string>
+    <string name="minutes">%1$d Dakika</string>
+    <string name="second">%1$d Saniye</string>
+    <string name="seconds">%1$d Saniye</string>
+
+    <string name="monday">Pazartesi</string>
+    <string name="tuesday">Salı</string>
+    <string name="wednesday">Çarşamba</string>
+    <string name="thursday">Perşembe</string>
+    <string name="friday">Cuma</string>
+    <string name="saturday">Cumartesi</string>
+    <string name="sunday">Pazar</string>
+
+    <string name="ok">Tamam</string>
+    <string name="apply">Uygula</string>
+    <string name="cancel">İptal Et</string>
+    <string name="edit">Düzenle</string>
+    <string name="back">Geri</string>
+    <string name="parent">Geri</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="show">Göster</string>
+    <string name="hide">Gizle</string>
+    <string name="never">Asla</string>
+    <string name="enable">Etkinleştir</string>
+    <string name="disable">Devreden Çıkar</string>
+    <string name="on">Çalıştır</string>
+    <string name="off">Kapat</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="ignore">Ihmal et</string>
+    <string name="postpone">Ertelemek</string>
+
+    <string name="local">Yerel</string>
+    <string name="remote">Uzak</string>
+
+    <string name="high">Yüksek</string>
+    <string name="medium">Orta</string>
+    <string name="low">Düşük</string>
+
+    <string name="ten_seconds">10\nSaniye</string>
+    <string name="thirty_seconds">30\nSaniye</string>
+
+    <string name="one_minute">1\nDakika</string>
+    <string name="three_minutes">3\nDakika</string>
+    <string name="five_minutes">5\nDakika</string>
+    <string name="ten_minutes">10\nDakika</string>
+
+    <string name="dimension_high">FHD\n+\n480P</string>
+    <string name="dimension_medium">1080P\n+\n720P</string>
+    <string name="dimension_low">720P\n+\n720P</string>
+
+    <string name="sdcard_used">Kullanılmış&#160;</string>
+    <string name="sdcard_available">Mevcut Alan&#160;</string>
+    <string name="sdcard_capacity">Kart kapasitesi&#160;</string>
+    <string name="sdcard_remove">Kart takılı değil</string>
+    <string name="sdcard_error">Kart hatası</string>
+
+    <string name="please_wait">Lütfen işlem tamamlanana kadar bekleyin…</string>
+    <string name="please_check_connection">Lütfen Wi-Fi bağlantınızı tekrar kontrol ediniz</string>
+    <string name="disconnect_device">Cihaza bağlanmak olamaz!</string>
+    <string name="connecting_device">Cihaza bağlanıyor…</string>
+    <string name="sync_with_phone">Telefonla eşzamanla…</string>
+    <string name="getting_list">Listesi alınıyor…</string>
+    <string name="uploading">Yükleme…</string>
+    <string name="downloading">İndiriyor…</string>
+    <string name="start_recording">Kayıt başladı…</string>
+    <string name="stop_recording">Kayıt durdu…</string>
+
+    <string name="limit_length_name">Isim uzunluğu 1 ile 32 karakter arası olmalı</string>
+    <string name="limit_length_ssid">SSID uzunluğu 1 ile 32 karakter arası olmalı</string>
+    <string name="limit_length_pass">Şifre uzunluğu 8 ile 26 karakter arası olmalı</string>
+
+    <string name="ask_exit_app">Uygulamadan çıkarmak mı istiyorsunuz?</string>
+    <string name="ask_refresh">Yenile?</string>
+    <string name="ask_delete">Sil?</string>
+    <string name="ask_download">Yükle?</string>
+    <string name="ask_format_sdcard">Biçimlendir?</string>
+    <string name="ask_upgrade_firmware">Güncelle?</string>
+
+    <string name="confirm_exit_app">Cihaz uygulamadan çıkardıktan sonra kaydetmeye devam edecektir</string>
+    <string name="confirm_refresh">Bütün kayıtlar tekrar yüklenecek</string>
+    <string name="confirm_format_sdcard">Bütün kayıtlar silinecek</string>
+    <string name="confirm_upgrade_firmware">Güncelleme sırasında lütfen cihazınızı kapatmayınız</string>
+
+    <string name="get_list_failed">Get liste başarısız</string>
+    <string name="get_list_canceled">Get liste iptal edilir</string>
+
+    <string name="delete_done">Dosya silindi</string>
+    <string name="delete_failed">Silinme başarısız oldu</string>
+    <string name="delete_canceled">Silinme iptal edildi</string>
+
+    <string name="upload_failed">Yükleme başarısız oldu</string>
+    <string name="upload_canceled">Yükleme iptal edildi</string>
+
+    <string name="download_failed">Yükle başarısız oldu</string>
+    <string name="download_canceled">Yükle iptal edildi</string>
+
+    <string name="settings_failed">Ayarlar başarısız oldu</string>
+    <string name="settings_canceled">Ayarlar iptai edildi</string>
+
+    <string name="format_sdcard_ok">Kart biçimlendirme başarılı</string>
+    <string name="format_sdcard_failed">Kart biçimlendirme başarısız</string>
+    <string name="format_sdcard_canceled">Kart biçimlendirme iptal edildi</string>
+
+    <string name="upgrade_firmware_ok">Yazılım güncelleme başarılı</string>
+    <string name="upgrade_firmware_failed">Yazılım güncelleme başarısız</string>
+    <string name="upgrade_firmware_canceled">Yazılım güncelleme iptal edildi</string>
+    <string name="upgrade_firmware_available">Son sürümü %1$s artık kullanılabilir</string>
+    <string name="upgraded_firmware">Son yazılım zaten</string>
+    <string name="upgrading_firmware">Yazılım yükseltme…</string>
+
+    <string name="empty_list">Boş Liste</string>
+    <string name="select_a_folder">Lütfen bir klasör seçin</string>
+    <string name="use_default">Varsayılan</string>
+    <string name="not_enough_space">Alan yeterli değil!</string>
+
+    <string name="battery_is_charging">Şarj pil…</string>
+    <string name="battery_is_exhausted">Bitkin pil…</string>
+    <string name="battery_is_low">Düşük Pil</string>
+
+    <string name="memory_is_exhausted">Bitkin bellek…</string>
+    <string name="memory_is_low">Düşük bellek…</string>
+
+
+    <string name="snapshot">enstantane fotoğraf</string>
+    <string name="filter">filtre</string>
+
+    <string name="please_make_sure_connect_with_device_wifi">Lütfen bağlantıyı kontrol edin.</string>
+    <string name="please_start_connection">Bağlanmak</string>
+
+    <string name="home">Anasayfa</string>
+    <string name="download_storage">Depolamam</string>
+    <string name="live_streaming">Canlı Görüş</string>
+    <string name="help">Yardım</string>
+    <string name="feedback">Geri Bildirim</string>
+
+    <string name="name">İsim</string>
+    <string name="email">E-posta</string>
+    <string name="region">Bölge</string>
+    <string name="deviceinfo">Cihaz bilgisi</string>
+    <string name="question">Problem açıklaması</string>
+    <string name="required">Gerekli</string>
+    <string name="send">Gönder</string>
+    <string name="checkbox_license">\"Kullanım Şartları\" ve Transcend \"Gizlilik Politikası\" bilgilerini okudum, anladım ve kabul ediyorum.</string>
+    <string name="terms_of_use_notice">Kullanım Şartları</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+
+    <string name="auto_connect">Auto connecting</string>
+    <string name="make_sure_internet">Lütfen İnternete bağlanmayı kontrol edin.</string>
+    <string name="version_app">Uygulama Versiyonu</string>
+    <string name="oss">Kaynak Açıklamasını açın</string>
+
+    <string name="select_your_camera">Kameranızı seçin</string>
+    <string name="select_your_camera_wifi">DrivePro Body ağınızı seçin</string>
+    <string name="power_on_device">Cihazı aç</string>
+    <string name="press_btn_to_pair_device">Bip sesini duyduğunuza kadar düğmeye basın</string>
+
+    <string name="toast_not_support_share">Dosya paylaşma fonksiyonu desteklenmez</string>
+
+    <string name="connect">Bağlanmak</string>
+    <string name="copyright_upper_line">Copyright © %1$s Transcend Information, Inc.</string> 
+    <string name="copyright_lower_line">All rights reserved.</string>
+    <string name="date">Tarih</string>
+    <string name="done">Bitti</string>
+
+    <string name="buffered_video_length">Tampon Video Uzunluğu</string>
+    <string name="image_stabilization">Varsayılan kayıt modu</string>
+    <string name="default_recording_mode">Görüntü Stabilizasyonu</string>
+
+    <string name="infrared_led">Infrared LED</string> 
+    <string name="watermark">Filigran</string> 
+    <string name="stealth_mode">Gizlilik Modu</string>
+
+    <string name="photo">Fotoğraf</string>
+    <string name="please_check_internet">Lüften İnterneti kontrol edin</string>
+    <string name="str24hr">24Saat</string>
+    <string name="str50hz">50 Hz</string>
+    <string name="str60hz">60 Hz</string>
+
+    <string name="all">Bütün</string>
+    <string name="am_pm">AM/PM</string>
+    <string name="auto">Otomatik</string>
+    <string name="close">Kapat</string>
+    <string name="complete">Yedeleme tamamlandı</string>
+    <string name="confirm">Doğrula</string>
+
+    <string name="date_format">Saat Biçimi</string>
+    <string name="device_settings">Cihaz Ayarlama</string>
+    <string name="d_m_y">Gün/Ay/Yıl</string>
+    <string name="fhd">FHD</string>
+    <string name="hd">HD</string>
+    <string name="license">Lisans</string>
+
+    <string name="manual">Manuel</string>
+    <string name="m_d_y">Ay/Gün/Yıl</string>
+    <string name="mins">dakika</string>
+    <string name="success">Başarılı</string>
+    <string name="time_format">Saat Biçimi</string>
+    <string name="version">Versiyon</string>
+    <string name="video_settings">Video Ayarlar</string>
+    <string name="y_m_d">Yıl/Ay/Gün</string>
+
+    <string name="time_stamp">Zaman Damgası</string>
+    <string name="msg_thanks">Geri bildiriminiz için teşekkür ederiz</string>
+    <string name="msg_send_email_later">İnternet hata çıktı, email ile geri bildirim sonra gönderilecek</string> 
+    <string name="scan">Tara</string> 
+    <string name="ble_not_supported">Cihazınız Bluetooth Low Energy desteklemez</string>
+
+    <string name="led_indicator">LED işareti</string>
+    <string name="buzzer">Vızlayıcı</string>
+    <string name="ble_device_name">Bluetooth Cihazı Adı</string>
+    <string name="gps_data">GPD veri</string>
+    <string name="scan_ble_device">Bluetooth\'e bağlan</string>
+    <string name="battery">Batarya</string>
+    <string name="seconds_text">Saniye</string>
+
+    <string name="connecting">Bağlanıyor...</string>
+    <string name="pairing_your_camera">Kameranızı eşleştiriyor</string>
+    <string name="please_connect_to_wifi_ssid">Lütfen DrivePro Body WiFi bağlayın</string>
+    <string name="buffering_mode">Tampon modu</string>
+    <string name="recording_mode">Kayıt modu</string>
+
+    <string name="add_new_device">Yeni Cihazı Ekle</string>
+    <string name="next">Sonra</string>
+
+    <string name="wifi_ssid_connected">Wi-Fi SSID XXX bağlantı</string>
+    <string name="invalid_mail_address">Gereksiz email adresi</string>
+    <string name="disconnect_ble_device">Bluetooth bağlantısını kes</string>
+    <string name="ble_device_disconnected">Bluetooth bağlantısını kesildi</string>
+    <string name="connected_to_pc">Bilgisayara bağlandı</string>
+
+    <string name="fw_remind_title">bilgi vermek</string>
+    <string name="fw_download_description_title">Talimatları güncelle</string>
+    <string name="fw_download_description_content">İnternetten en son haberleri ve DrivePro Body ürün yazılımını indirin.</string>
+    <string name="fw_download_remind_content">Herhangi bir güncellemeyi indirmek için Kullanıcıların mümkün olan her yerde Wi-Fi kullanmaları önerilir. Hücresel Mobil bağlantı kullanmak istiyorsanız, Cep Cep Telefonu ile veri indirmenin (Dolaşım ortamındayken de dahil olmak üzere) ek ücrete tabi olabileceğini lütfen unutmayın - herhangi bir endişeniz olursa Şebeke Sağlayıcınıza danışın.</string>
+    <string name="fw_download_size_title">İndirme boyutu</string>
+    <string name="fw_download_downloading">@string/downloading</string>
+    <string name="fw_download_button">İndirmeye başla</string>
+
+    <string name="fw_upgrade_version_title">@string/version</string>
+    <string name="fw_upgrade_info_title">En son haberler</string>
+    <string name="fw_upgrade_remind_content">Hücresel Mobil Şebeke gerekli değildir. Bellenimi yükseltirken Wi-Fi\'yi kapatmayın veya DrivePro Body\'den gücü kesmeyin.</string>
+    <string name="fw_upgrade_button">Yenile</string>
+    <string name="fw_upgrade_complete">Yazılım güncelleme başarılı. Lütfen DrivePro Body cihazınızı açın ve Wi-Fi\'yi tekrar açın.</string>
+
+    <string name="recording">Kayıt…</string><!--Need formal translation-->
+    <string name="buffering">Tampon…</string><!--Need formal translation-->
+
+    <string name="not_supported_pid_title">Lütfen uygulamayı güncelleyin veya bize ulaşın.</string>
+    <string name="not_supported_pid_store">App Store</string>
+    <string name="not_supported_pid_feedback">Geribildirim</string>
+
+    <string name="feedback_wifi_problem_category">Kablosuz sorunları</string>
+    <string name="feedback_wifi_problem_can_not_find_wifi">Kablosuz bulunamadı</string>
+    <string name="feedback_wifi_problem_unable_to_make_connection">Bağlantı kurulamıyor</string>
+
+    <string name="feedback_live_view_category">Canlı görüntü</string>
+    <string name="feedback_live_view_black_screen">Görüntü yok</string>
+
+    <string name="feedback_browse_file_category">Dosya tarama</string>
+    <string name="feedback_browse_file_no_files">Dosya yok</string>
+    <string name="feedback_browse_file_playback_issue">Oynatma sorunları</string>
+    <string name="feedback_browse_file_download_issue">İndirme sorunları</string>
+    <string name="feedback_browse_file_share_file">Dosya paylaşımı</string>
+
+    <string name="feedback_device_settings_category">Cihaz ayarları</string>
+    <string name="feedback_device_settings_unable_to_store_settings">Ayarlar kaydedilemiyor</string>
+    <string name="feedback_device_settings_firmware_upgrade">Yazılım güncellemesi</string>
+    <string name="feedback_device_settings_date_time_issues">Tarih / saat sorunları</string>
+
+    <string name="feedback_others_issues_category">Diğer sorular</string>
+    <string name="feedback_others_issues_memory_card">Bellek kartı sorunları</string>
+    <string name="feedback_others_issues_file_issues">Dosya sorunları</string>
+    <string name="feedback_others_issues_battery_issues">Pil sorunları</string>
+    <string name="feedback_others_issues_unable_to_power_on_off">Açılamıyor / kapatılamıyor</string>
+    <string name="feedback_others_issues_image_quality">Görüntü kalitesi</string>
+
+    <string name="feedback_others">Diğer</string>
+
+    <string name="driveprobody_model">DrivePro Body Modeli</string>
+    <string name="feedback_title_category">sınıflandırma</string>
+    <string name="feedback_title_features">fonksiyon</string>
+
+    <string name="framework_welcome_title">DrivePro Body kullanmayı hoş geldiniz </string>
+    <string name="framework_welcome_content">"Devam etmek için &lt;a href="">Son Kullanıcı Lisans Sözleşmelerini&lt;/a> kabul etmelisiniz."</string>
+    <string name="vpn_warning">VPN kullanıyorsanız, lütfen VPN\'yi kapatın ve tekrar bağlanmayı deneyin.</string>
+    <string name="turnoffcellular">Lütfen DrivePro Body ile Wi-Fi bağlantısı kurmadan önce mobil verilerinizi kapatmayı deneyin.</string>
+    <string name="for_search_around_device_request_location_permission">Yakındaki cihazları arayın, lütfen konum iznini etkinleştirin</string>
+
+    <string name="about_enduser">Son Kullanıcı Lisans Anlaşması</string>
+    <string name="please_enable_bluetooth">Lütfen Bluetooth\'u etkinleştirin</string> <!--Need formal translation-->
+    <string name="framework_agree">Katılıyorum</string> <!--Need formal translation-->
+
+    <string name="q_otg_permission_remind">DrivePro Body App bu Cihaz\'nin izinlerini henüz almadı. Lütfen en dıştaki Cihaz katmanını seçin ve erişime izin verin.</string>
+
+    <string name="incorrect_password">Şifre Yanlıştır</string>
+    <string name="unlock_device">Cihazın kilidini aç</string>
+    <string name="password_hint">Boşluk olmayan 8~16 karakter</string>
+
+    <string name="eis_note">Kamera sarsıntısını tespit etmek için bir ivmeölçer kullanılarak, çekimdeki bulanıklığın ortadan kaldırılması ve videonun daha düzgün hale getirilmesi için görüntü ters yönde hareket ettirilecektir. Yeniden konumlandırmayı, ölçeklendirmeyi veya kırpmayı içerdiğinden görüntü kalitesi düşebilir.</string>
+    <string name="eis_support">Yalnızca 1440P/30FPS ve 1080P/30FPS\'yi destekler.</string>
+</resources>

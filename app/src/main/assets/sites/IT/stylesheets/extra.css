@@ -1,0 +1,24 @@
+[data-md-color-scheme="transcend"]  {
+  --md-primary-fg-color:               #960014;
+  --md-primary-fg-color--light:        #ECB7B7;
+  --md-primary-fg-color--dark:        #90030C;
+  --md-typeset-a-color:                #4F56B8;
+}
+
+.md-typeset h2 {
+  font-weight: 400;
+  font-size: min(max(14px, 5vw), 24px);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  margin: 1.6em 0 0.64em;
+}
+
+.md-content__inner {
+  margin: 0 0.8rem 1.2rem;
+  margin-top: -40px;
+}
+
+.md-main__inner {
+  display: flex;
+  height: 100%;
+}

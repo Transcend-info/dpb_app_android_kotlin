@@ -1,0 +1,137 @@
+image: opdnjdk11
+
+variables:
+  SONAR_TOKEN: $SONAR_TOKEN
+  SONAR_HOST_URL: $SONAR_HOST_URL
+  SONAR_PROJECT_KEY: 'drivepro-body-android'
+  SONAR_PROJECT_NAME: 'DrivePro Body App Android'  
+  BUNDLE_RELEASE_FOLDER: 'app/build/outputs/bundle/release'
+  APK_RELEASE_FOLDER: 'app/build/outputs/apk/release'
+  APP_NAME: 'DriveProBodyAndroid'  
+
+.before_script_build:
+  before_script:
+    #- sdkmanager --version
+    #- gradle wrapper
+    # Not necessary, but just for surity
+    - chmod +x ./gradlew
+    - echo "$KEYSTORE_FILE" | base64 -d > app/transcend.keystore
+    - ls -l app/transcend.keystore
+    - chmod 644 app/transcend.keystore 
+    - echo "$GOOGLE_PLAY_JSON_KEY" | base64 -d > app/google-play-key.json
+    - ls -l app/google-play-key.json
+    - chmod 644 app/google-play-key.json 
+
+stages:
+  - code_qc
+  - build
+  - deploy
+
+
+
+assembleRelease:
+  extends: .before_script_build
+  stage: build
+  interruptible: true
+  script:
+    - echo "$GOOGLE_PLAY_JSON_KEY" | base64 -d > app/google-play-key.json
+    - chmod 600 app/google-play-key.json
+    - ./gradlew --no-daemon clean
+    - ./gradlew --no-daemon assembleRelease
+  artifacts:
+    paths:
+      - "${APK_RELEASE_FOLDER}/"
+  tags:
+    - android
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      when: always
+    - if: $CI_PIPELINE_SOURCE == 'web'
+  when: manual 
+
+bundleRelease:
+  extends: .before_script_build
+  stage: build
+  interruptible: true
+  script:
+    - ./gradlew bundleRelease
+    - ./gradlew publishReleaseBundle
+  variables:
+    GOOGLE_PLAY_JSON_KEY: $GOOGLE_PLAY_JSON_KEY
+    PACKAGE_NAME: com.transcend.bcr
+    APP_BUNDLE_PATH: ${BUNDLE_RELEASE_FOLDER}/app-release.aab
+  artifacts:
+    paths:
+      - "${BUNDLE_RELEASE_FOLDER}/"
+  tags:
+    - android
+  rules:
+    - if: $CI_COMMIT_TAG     
+  when: manual
+
+debug-deploy:
+  stage : deploy
+  variables:
+    GIT_STRATEGY: none   
+  after_script:
+    - echo "Cleaning up the directory..."
+    - rm -rf ./*
+  script:
+    - pwd    
+    - sh /home/gitlab-runner/packages/PublishScript/android.sh
+  needs:
+    - job: assembleRelease
+      artifacts: true       
+  tags:
+    - gitlab-main      
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      when: always
+    - if: $CI_PIPELINE_SOURCE == 'web'
+  when: manual
+
+sonarqube-check:
+  stage: code_qc
+  variables:
+    SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar"  # Defines the location of the analysis task cache
+    GIT_DEPTH: "0"  # Tells git to fetch all the branches of the project, required by the analysis task
+  cache:
+    key: "${CI_JOB_NAME}"
+    paths:
+      - .sonar/cache
+  before_script:
+    - chmod +x ./gradlew
+  script:
+    - ./gradlew sonar
+       -Dsonar.projectKey="${SONAR_PROJECT_KEY}"
+       -Dsonar.host.url="${SONAR_HOST_URL}"
+       -Dsonar.projectName="${SONAR_PROJECT_NAME}"
+       -Dsonar.login="${SONAR_TOKEN}"
+  #allow_failure: true
+  tags:
+    - android
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event' 
+      when: always
+    - if: $CI_PIPELINE_SOURCE == 'web'       
+  when: manual
+
+sonarqube-report:
+  stage : code_qc
+  after_script:
+    - echo "Cleaning up the directory..."
+    - rm -rf ./*
+  variables:
+    GIT_STRATEGY: none   
+  script:
+    - pwd
+    - sh /home/gitlab-runner/packages/SonarQube/mailNotify.sh
+  needs:
+    - job: sonarqube-check
+  tags:
+    - gitlab-main
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      when: always
+    - if: $CI_PIPELINE_SOURCE == 'web'       
+  when: manual
